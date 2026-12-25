@@ -1,0 +1,185 @@
+{
+  "caso": {
+    "impulsoM": 2.4,
+    "intervalloCampioniS": 0.25,
+    "prove": {
+      "mezzoMetroDt001": {
+        "passoSpazialeM": 0.5,
+        "passoTemporaleS": 0.01
+      },
+      "mezzoMetroDt0005": {
+        "passoSpazialeM": 0.5,
+        "passoTemporaleS": 0.005
+      },
+      "quartoMetroDt0005": {
+        "passoSpazialeM": 0.25,
+        "passoTemporaleS": 0.005
+      }
+    }
+  },
+  "impronteSHA256": {
+    "sorgentePubblicato": "0f5a4df2f966778ee82e3eaa1372d2d6f6fa4af34a53c75001d5825cd0732815",
+    "replicaFineIdenticaAiPubblicatiDecompressi": {
+      "bore": "db798028166ce48669df0e2b103483fb203640822cd1c8b7f40c61314f1e9f63",
+      "flow": "8c06a516d249a7d6a0364ddb5646fab138b355563a52fe1e0fb4ebb3fa93b686"
+    },
+    "varianti": {
+      "mezzoMetroDt0005": {
+        "sorgente": "53e10764857f190852a8415b265fa6824ecb594a6b03bd50d5d2b2e54fc5da58",
+        "profondita": "ebce53a55a5a0286c9f701ae3ff3e9d31a93cb9e9e1e461da2910a336a988588"
+      },
+      "quartoMetroDt0005": {
+        "sorgente": "ca1b434737f131cc339ef25b338786d05cee4edbd03d8af50f4154a8ebf3a1d1",
+        "profondita": "2945cb6ad6b0a44eb92befe37ae3783b4ecdeed7e5659f9d209dd583f2a065a3"
+      }
+    }
+  },
+  "fronti": [
+    {
+      "sogliaMm": 20,
+      "estensioneRiferimentoComune257Transetti": {
+        "mezzoMetroDt001": {
+          "medianaM": 97.0,
+          "massimoM": 109.5
+        },
+        "mezzoMetroDt0005": {
+          "medianaM": 97.0,
+          "massimoM": 109.0
+        },
+        "quartoMetroDt0005": {
+          "medianaM": 99.5,
+          "massimoM": 110.5
+        },
+        "quartoMetroDt0005CampionatoA0p5m": {
+          "medianaM": 99.5,
+          "massimoM": 110.5
+        }
+      },
+      "deltaZFrontiPerTransetto": {
+        "dimezzamentoDtAMezzoMetro": {
+          "medianaM": 0.0,
+          "mediaAssolutaM": 0.093,
+          "massimoAssolutoM": 0.5
+        },
+        "dimezzamentoDxADt0005": {
+          "medianaM": -2.5,
+          "mediaAssolutaM": 2.665,
+          "massimoAssolutoM": 4.75
+        },
+        "dimezzamentoDxADt0005StessiCentri": {
+          "medianaM": -2.5,
+          "mediaAssolutaM": 2.568,
+          "massimoAssolutoM": 4.5
+        }
+      },
+      "transettiAlBordoTerrestre": {
+        "mezzoMetroDt001": 0,
+        "mezzoMetroDt0005": 0,
+        "quartoMetroDt0005": 0
+      }
+    },
+    {
+      "sogliaMm": 50,
+      "estensioneRiferimentoComune257Transetti": {
+        "mezzoMetroDt001": {
+          "medianaM": 95.5,
+          "massimoM": 108.0
+        },
+        "mezzoMetroDt0005": {
+          "medianaM": 95.5,
+          "massimoM": 108.0
+        },
+        "quartoMetroDt0005": {
+          "medianaM": 98.0,
+          "massimoM": 109.0
+        },
+        "quartoMetroDt0005CampionatoA0p5m": {
+          "medianaM": 98.0,
+          "massimoM": 109.0
+        }
+      },
+      "deltaZFrontiPerTransetto": {
+        "dimezzamentoDtAMezzoMetro": {
+          "medianaM": 0.0,
+          "mediaAssolutaM": 0.099,
+          "massimoAssolutoM": 0.5
+        },
+        "dimezzamentoDxADt0005": {
+          "medianaM": -2.5,
+          "mediaAssolutaM": 2.533,
+          "massimoAssolutoM": 4.75
+        },
+        "dimezzamentoDxADt0005StessiCentri": {
+          "medianaM": -2.5,
+          "mediaAssolutaM": 2.434,
+          "massimoAssolutoM": 4.5
+        }
+      },
+      "transettiAlBordoTerrestre": {
+        "mezzoMetroDt001": 0,
+        "mezzoMetroDt0005": 0,
+        "quartoMetroDt0005": 0
+      }
+    },
+    {
+      "sogliaMm": 100,
+      "estensioneRiferimentoComune257Transetti": {
+        "mezzoMetroDt001": {
+          "medianaM": 93.0,
+          "massimoM": 105.5
+        },
+        "mezzoMetroDt0005": {
+          "medianaM": 93.0,
+          "massimoM": 105.5
+        },
+        "quartoMetroDt0005": {
+          "medianaM": 95.5,
+          "massimoM": 106.5
+        },
+        "quartoMetroDt0005CampionatoA0p5m": {
+          "medianaM": 95.5,
+          "massimoM": 106.5
+        }
+      },
+      "deltaZFrontiPerTransetto": {
+        "dimezzamentoDtAMezzoMetro": {
+          "medianaM": 0.0,
+          "mediaAssolutaM": 0.091,
+          "massimoAssolutoM": 0.5
+        },
+        "dimezzamentoDxADt0005": {
+          "medianaM": -2.25,
+          "mediaAssolutaM": 2.419,
+          "massimoAssolutoM": 4.5
+        },
+        "dimezzamentoDxADt0005StessiCentri": {
+          "medianaM": -2.0,
+          "mediaAssolutaM": 2.317,
+          "massimoAssolutoM": 4.5
+        }
+      },
+      "transettiAlBordoTerrestre": {
+        "mezzoMetroDt001": 0,
+        "mezzoMetroDt0005": 0,
+        "quartoMetroDt0005": 0
+      }
+    }
+  ],
+  "carreggiataCentro": {
+    "mezzoMetroDt001": {
+      "piccoM": 2.953,
+      "tempoPiccoS": 31.5,
+      "primi50mmS": 25.75
+    },
+    "mezzoMetroDt0005": {
+      "piccoM": 2.952,
+      "tempoPiccoS": 31.5,
+      "primi50mmS": 25.75
+    },
+    "quartoMetroDt0005": {
+      "piccoM": 2.894,
+      "tempoPiccoS": 31.25,
+      "primi50mmS": 25.5
+    }
+  }
+}

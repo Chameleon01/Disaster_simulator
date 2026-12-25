@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="it">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Strata · L’acqua oltre i negozi</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f7f6f1;color:#142c34;font:16px/1.45 system-ui,sans-serif}
+main{max-width:1344px;margin:auto;padding:clamp(20px,4vw,58px)}
+header,.tools,footer,.reading,.key,.top{display:flex;align-items:center;gap:14px;justify-content:space-between}
+header{border-bottom:1px solid #bfccc6;padding-bottom:15px;font-size:14px}
+b.mark{letter-spacing:.14em;font-size:13px}b.mark:before{content:"";display:inline-block;background:#e8622d;width:10px;height:10px;border-radius:50%;margin-right:9px}
+h1{font-size:clamp(30px,4vw,53px);line-height:1.1;letter-spacing:-.04em;margin:24px 0 10px}
+p{margin:0;color:#43606a}.top{gap:24px;align-items:baseline}output{font-variant-numeric:tabular-nums;white-space:nowrap;font-size:clamp(24px,3.2vw,42px);letter-spacing:-.04em;font-weight:540}
+.maps{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin:25px 0 22px}figure{margin:0;min-width:0}h2{font-size:20px;font-weight:600;letter-spacing:-.02em;margin:0 0 10px}
+canvas{display:block;width:100%;aspect-ratio:145/81;cursor:crosshair;border-radius:5px;touch-action:manipulation}
+.reading{border-bottom:1px solid #c2ccc8;padding:11px 0;font-size:15px}.value{font:600 18px ui-monospace,monospace}
+.tools{background:#e9ece8;padding:12px 15px;border-radius:8px;margin-top:24px}button{font:600 14px system-ui;color:#fff;border:0;background:#16343e;border-radius:5px;padding:10px 14px;cursor:pointer;min-width:88px}
+button:hover{background:#225566}input{flex:1;accent-color:#e8622d;min-width:60px;cursor:pointer}
+small,.key,footer{font-size:13px;color:#455d62}footer,.key{justify-content:flex-start;gap:22px;flex-wrap:wrap}
+.key span:before{display:inline-block;content:"";vertical-align:-2px;width:14px;height:14px;border-radius:2px;background:var(--c);margin-right:6px}
+footer{border-top:1px solid #c2ccc8;margin-top:20px;padding-top:14px;justify-content:space-between}
+@media(max-width:760px){.maps{grid-template-columns:1fr;gap:16px}.key{gap:10px}.top{display:block}.tools{gap:6px;padding:9px}header,footer{font-size:12px}.reading{font-size:14px}header{flex-wrap:wrap}output{display:block;margin:10px 0 0}h2{font-size:17px}}
+</style>
+<main>
+<header><b class="mark">STRATA</b><span>Kuta · Esperimento sintetico · Impulso di 2,4 m</span></header>
+<div class="top"><h1>L’acqua oltre i negozi</h1><output id="time" for="seek">31,50 s</output></div>
+<p>Il mare è in basso. Seleziona un punto per confrontare la profondità dell’acqua nei due calcoli.</p>
+<section class="maps">
+<figure><h2>Facciate sempre chiuse</h2><canvas aria-label="Campo idraulico con muri rigidi"></canvas><div class="reading"><span></span><b class="value"></b></div></figure>
+<figure><h2>Varchi dopo il cedimento</h2><canvas aria-label="Campo idraulico con varchi passanti"></canvas><div class="reading"><span></span><b class="value"></b></div></figure>
+</section>
+<div class="key"><span style="--c:#333e46">Muri</span><span style="--c:#e1d7c2">Meno di 5 cm</span><span style="--c:#b3e3db">5–25 cm</span><span style="--c:#61c2c4">25–50 cm</span><span style="--c:#219aaa">0,5–1 m</span><span style="--c:#166290">1–2 m</span><span style="--c:#10385c">2 m o più</span></div>
+<div class="tools"><button id="play" disabled>Avvia</button><small>0 s</small><input id="seek" type="range" min="0" max="240" value="126" step="1" aria-label="Tempo della simulazione" disabled><small>60 s</small></div>
+<footer><span>7 negozi centrali su 25 · Griglia da 0,5 m · Campioni ogni 0,25 s</span><span>Varchi di 4,5 m · Attrito di Manning delle macerie 0,10</span></footer>
+</main>
+<script type="module">
+const packed=Uint8Array.from(atob('__FIELDS__'),c=>c.charCodeAt(0))
+const raw=await new Response(new Blob([packed]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer()
+const W=145,H=81,N=W*H,scale=10,mask=new Uint8Array(raw,0,N),data=new DataView(raw,N)
+if(data.byteLength!==241*2*N*2)throw Error('Campi mancanti')
+const maps=[...document.querySelectorAll('canvas')],seek=document.querySelector('#seek'),play=document.querySelector('#play')
+let x=92,y=34,tick
+const number=(n,p=1)=>n.toFixed(p).replace('.',',')
+const color=d=>d<50?'#e1d7c2':d<250?'#b3e3db':d<500?'#61c2c4':d<1000?'#219aaa':d<2000?'#166290':'#10385c'
+function draw(){
+ const frame=+seek.value
+ document.querySelector('#time').value=number(frame/4,2)+' s'
+ maps.forEach((canvas,caseId)=>{
+  const c=canvas.getContext('2d')
+  const depth=i=>data.getInt16(2*((caseId*241+frame)*N+i),true)
+  const solid=i=>mask[i]!==0&&(!caseId||frame+1<mask[i])
+  for(let k=0;k<N;k++){
+   c.fillStyle=solid(k)?'#333e46':color(depth(k))
+   c.fillRect(k%W*scale,Math.floor(k/W)*scale,scale,scale)
+  }
+  c.save()
+  c.font='600 27px system-ui'
+  c.fillStyle='#263e45';c.fillText('↑  INTERNO',26,47)
+  c.fillStyle='#fff';c.shadowColor='#10283b';c.shadowBlur=6;c.fillText('↓  MARE',26,H*scale-28)
+  c.fillRect(W*scale-236,H*scale-36,200,5);c.fillText('10 m',W*scale-174,H*scale-55)
+  c.restore()
+  c.beginPath();c.arc((x+.5)*scale,(y+.5)*scale,15,0,Math.PI*2)
+  c.fillStyle='#ee642b';c.fill();c.strokeStyle='#fff';c.lineWidth=5;c.stroke()
+  const row=canvas.nextElementSibling
+  row.querySelector('span').textContent='Punto · x '+number((x-72)/2)+' m  /  z '+number((y-68)/2)+' m'
+  row.querySelector('b').textContent=solid(y*W+x)?'Muro':number(depth(y*W+x)/1000,3)+' m'
+ })
+}
+for(const m of maps){
+ m.width=W*scale;m.height=H*scale
+ m.onclick=e=>{const rect=m.getBoundingClientRect();x=Math.min(W-1,Math.floor((e.clientX-rect.left)/rect.width*W));y=Math.min(H-1,Math.floor((e.clientY-rect.top)/rect.height*H));draw()}
+}
+function stop(){clearInterval(tick);tick=undefined;play.textContent='Avvia'}
+seek.oninput=()=>{stop();draw()}
+play.onclick=()=>{
+ if(tick)return stop()
+ if(+seek.value>=240)seek.value=0
+ play.textContent='Pausa'
+ tick=setInterval(()=>{seek.value=+seek.value+1;draw();if(+seek.value>=240)stop()},250)
+}
+draw();seek.disabled=play.disabled=false
+</script>
+</html>

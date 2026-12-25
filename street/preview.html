@@ -1,0 +1,12 @@
+<body style="margin:0;overflow:hidden"><script type="module">
+import * as T from 'three'
+import { createStreet } from '/src/street/index.ts'
+const renderer=new T.WebGLRenderer({antialias:true})
+renderer.setSize(innerWidth,innerHeight);document.body.appendChild(renderer.domElement)
+renderer.shadowMap.enabled=true;renderer.shadowMap.type=T.PCFSoftShadowMap;renderer.toneMapping=T.ACESFilmicToneMapping;renderer.toneMappingExposure=1
+const view=await createStreet()
+let t=0,frames=0
+window.preview=(id,time)=>{view.reset(id);t=time}
+const draw=()=>{view.update(.033,t);renderer.render(view.scene,view.camera);if(++frames===3){document.body.className='done';console.log(renderer.info.render)}requestAnimationFrame(draw)}
+draw()
+</script></body>

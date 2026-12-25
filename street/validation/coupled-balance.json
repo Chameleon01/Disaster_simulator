@@ -1,0 +1,485 @@
+{
+  "parametri": {
+    "amplitude": 2.4,
+    "duration": 5.3,
+    "drawdown": 1.0,
+    "direction": 0.0,
+    "resistance": 1.0
+  },
+  "passoS": 0.01,
+  "passi": 6000,
+  "aperture": 14,
+  "controlliSu25Lotti": {
+    "asciuttiESenzaPortataFinoAllApertura": true,
+    "facceAttivePerSoglia": 9
+  },
+  "bilancioGlobale": {
+    "volumeInizialeM3": 85751.76029286937,
+    "volumeFinaleM3": 93302.7459220904,
+    "volumeNettoEntranteM3": 7550.985629221017,
+    "residuoFinaleM3": 1.4551915228366852e-11,
+    "residuoCumulativoMassimoAssolutoM3": 2.1827872842550278e-11,
+    "volumeAssolutoAlleParetiM3": 0.0,
+    "volumeCorrezioneAltezzeNegativeM3": 0.0
+  },
+  "interno": {
+    "piccoVolumeComplessoM3": 1229.7681448300773,
+    "tempoPiccoVolumeComplessoS": 33.15,
+    "volumeFinaleComplessoM3": 361.9408729397859,
+    "residuoCumulativoMassimoPerLottoM3": 2.842170943040401e-14
+  },
+  "lottiAperti": [
+    {
+      "lottoId": 2,
+      "cedimentoS": 27.35,
+      "aperturaS": 27.5,
+      "facciata": {
+        "ingressoM3": 183.63827443028896,
+        "uscitaM3": 8.24087864425474,
+        "primaPortataNonNullaS": 27.5,
+        "piccoEntranteM3S": 29.90467005207326,
+        "tempoPiccoEntranteS": 27.5,
+        "piccoUscenteM3S": 1.4707801917130319,
+        "tempoPiccoUscenteS": 59.99
+      },
+      "retro": {
+        "ingressoM3": 13.67760762100986,
+        "uscitaM3": 165.75278313198226,
+        "primaPortataNonNullaS": 27.5,
+        "piccoEntranteM3S": 3.5975019482430133,
+        "tempoPiccoEntranteS": 59.99,
+        "piccoUscenteM3S": 17.053508804024844,
+        "tempoPiccoUscenteS": 31.54
+      },
+      "piccoVolumeM3": 76.47549245995054,
+      "tempoPiccoVolumeS": 32.97,
+      "bilancio": {
+        "volumeInizialeM3": 0.0,
+        "volumeFinaleM3": 23.322220275061806,
+        "volumeNettoEntranteM3": 23.322220275061813,
+        "residuoFinaleM3": -7.105427357601002e-15,
+        "residuoCumulativoMassimoAssolutoM3": 1.4210854715202004e-14
+      }
+    },
+    {
+      "lottoId": 3,
+      "cedimentoS": 28.491666666666667,
+      "aperturaS": 28.5,
+      "facciata": {
+        "ingressoM3": 164.47731520006926,
+        "uscitaM3": 8.567341467005155,
+        "primaPortataNonNullaS": 28.5,
+        "piccoEntranteM3S": 36.96719842000796,
+        "tempoPiccoEntranteS": 28.5,
+        "piccoUscenteM3S": 1.4038348027139893,
+        "tempoPiccoUscenteS": 59.99
+      },
+      "retro": {
+        "ingressoM3": 12.90474879207149,
+        "uscitaM3": 146.2763728939674,
+        "primaPortataNonNullaS": 28.5,
+        "piccoEntranteM3S": 3.1556975928286364,
+        "tempoPiccoEntranteS": 59.99,
+        "piccoUscenteM3S": 13.368413922603347,
+        "tempoPiccoUscenteS": 32.64
+      },
+      "piccoVolumeM3": 71.79901105015722,
+      "tempoPiccoVolumeS": 34.7,
+      "bilancio": {
+        "volumeInizialeM3": 0.0,
+        "volumeFinaleM3": 22.538349631168202,
+        "volumeNettoEntranteM3": 22.538349631168188,
+        "residuoFinaleM3": 1.4210854715202004e-14,
+        "residuoCumulativoMassimoAssolutoM3": 2.842170943040401e-14
+      }
+    },
+    {
+      "lottoId": 4,
+      "cedimentoS": 26.291666666666668,
+      "aperturaS": 26.5,
+      "facciata": {
+        "ingressoM3": 234.60910706329284,
+        "uscitaM3": 10.202895132515552,
+        "primaPortataNonNullaS": 26.5,
+        "piccoEntranteM3S": 39.07617528032487,
+        "tempoPiccoEntranteS": 28.81,
+        "piccoUscenteM3S": 1.9965162768285505,
+        "tempoPiccoUscenteS": 59.99
+      },
+      "retro": {
+        "ingressoM3": 18.395957718963256,
+        "uscitaM3": 216.15935060425662,
+        "primaPortataNonNullaS": 26.62,
+        "piccoEntranteM3S": 3.308056061551655,
+        "tempoPiccoEntranteS": 59.53,
+        "piccoUscenteM3S": 24.4584283318166,
+        "tempoPiccoUscenteS": 30.45
+      },
+      "piccoVolumeM3": 94.93000935071416,
+      "tempoPiccoVolumeS": 31.81,
+      "bilancio": {
+        "volumeInizialeM3": 0.0,
+        "volumeFinaleM3": 26.642819045483893,
+        "volumeNettoEntranteM3": 26.6428190454839,
+        "residuoFinaleM3": -7.105427357601002e-15,
+        "residuoCumulativoMassimoAssolutoM3": 1.4210854715202004e-14
+      }
+    },
+    {
+      "lottoId": 7,
+      "cedimentoS": 27.066666666666666,
+      "aperturaS": 27.25,
+      "facciata": {
+        "ingressoM3": 208.453895578549,
+        "uscitaM3": 10.990967350435497,
+        "primaPortataNonNullaS": 27.25,
+        "piccoEntranteM3S": 29.899934866201406,
+        "tempoPiccoEntranteS": 29.64,
+        "piccoUscenteM3S": 2.411144159808671,
+        "tempoPiccoUscenteS": 59.99
+      },
+      "retro": {
+        "ingressoM3": 22.34400955133769,
+        "uscitaM3": 193.8333903897616,
+        "primaPortataNonNullaS": 27.25,
+        "piccoEntranteM3S": 3.9837050487836096,
+        "tempoPiccoEntranteS": 59.99,
+        "piccoUscenteM3S": 20.09601972768201,
+        "tempoPiccoUscenteS": 31.61
+      },
+      "piccoVolumeM3": 76.15207556100474,
+      "tempoPiccoVolumeS": 32.84,
+      "bilancio": {
+        "volumeInizialeM3": 0.0,
+        "volumeFinaleM3": 25.973547389689625,
+        "volumeNettoEntranteM3": 25.973547389689635,
+        "residuoFinaleM3": -1.0658141036401503e-14,
+        "residuoCumulativoMassimoAssolutoM3": 1.4210854715202004e-14
+      }
+    },
+    {
+      "lottoId": 9,
+      "cedimentoS": 26.491666666666667,
+      "aperturaS": 26.5,
+      "facciata": {
+        "ingressoM3": 253.6996591127489,
+        "uscitaM3": 10.188068455069466,
+        "primaPortataNonNullaS": 26.5,
+        "piccoEntranteM3S": 39.63973793699224,
+        "tempoPiccoEntranteS": 28.95,
+        "piccoUscenteM3S": 2.3312695541096815,
+        "tempoPiccoUscenteS": 59.99
+      },
+      "retro": {
+        "ingressoM3": 20.263333976138664,
+        "uscitaM3": 237.16847375833441,
+        "primaPortataNonNullaS": 26.81,
+        "piccoEntranteM3S": 4.289347080712286,
+        "tempoPiccoEntranteS": 59.99,
+        "piccoUscenteM3S": 25.40974814893037,
+        "tempoPiccoUscenteS": 30.59
+      },
+      "piccoVolumeM3": 91.42940696263392,
+      "tempoPiccoVolumeS": 31.68,
+      "bilancio": {
+        "volumeInizialeM3": 0.0,
+        "volumeFinaleM3": 26.606450875483667,
+        "volumeNettoEntranteM3": 26.606450875483684,
+        "residuoFinaleM3": -1.7763568394002505e-14,
+        "residuoCumulativoMassimoAssolutoM3": 2.842170943040401e-14
+      }
+    },
+    {
+      "lottoId": 10,
+      "cedimentoS": 28.208333333333332,
+      "aperturaS": 28.25,
+      "facciata": {
+        "ingressoM3": 212.10819015978566,
+        "uscitaM3": 11.786966280496783,
+        "primaPortataNonNullaS": 28.25,
+        "piccoEntranteM3S": 44.26677191081327,
+        "tempoPiccoEntranteS": 28.25,
+        "piccoUscenteM3S": 2.555369913242446,
+        "tempoPiccoUscenteS": 59.99
+      },
+      "retro": {
+        "ingressoM3": 22.857150286721794,
+        "uscitaM3": 195.3468911918705,
+        "primaPortataNonNullaS": 28.25,
+        "piccoEntranteM3S": 4.17794879706922,
+        "tempoPiccoEntranteS": 59.99,
+        "piccoUscenteM3S": 22.98644028733947,
+        "tempoPiccoUscenteS": 31.71
+      },
+      "piccoVolumeM3": 85.30324145669705,
+      "tempoPiccoVolumeS": 33.13,
+      "bilancio": {
+        "volumeInizialeM3": 0.0,
+        "volumeFinaleM3": 27.8314829741402,
+        "volumeNettoEntranteM3": 27.8314829741402,
+        "residuoFinaleM3": 0.0,
+        "residuoCumulativoMassimoAssolutoM3": 1.4210854715202004e-14
+      }
+    },
+    {
+      "lottoId": 13,
+      "cedimentoS": 27.333333333333332,
+      "aperturaS": 27.5,
+      "facciata": {
+        "ingressoM3": 217.5213722700012,
+        "uscitaM3": 7.868563509493716,
+        "primaPortataNonNullaS": 27.5,
+        "piccoEntranteM3S": 33.06812664893388,
+        "tempoPiccoEntranteS": 27.5,
+        "piccoUscenteM3S": 1.7409539981573543,
+        "tempoPiccoUscenteS": 59.99
+      },
+      "retro": {
+        "ingressoM3": 15.229941084907182,
+        "uscitaM3": 198.81074520853545,
+        "primaPortataNonNullaS": 27.5,
+        "piccoEntranteM3S": 3.6182847929579416,
+        "tempoPiccoEntranteS": 59.99,
+        "piccoUscenteM3S": 19.976877612829092,
+        "tempoPiccoUscenteS": 31.54
+      },
+      "piccoVolumeM3": 86.2876277682749,
+      "tempoPiccoVolumeS": 33.09,
+      "bilancio": {
+        "volumeInizialeM3": 0.0,
+        "volumeFinaleM3": 26.072004636879193,
+        "volumeNettoEntranteM3": 26.072004636879196,
+        "residuoFinaleM3": -3.552713678800501e-15,
+        "residuoCumulativoMassimoAssolutoM3": 1.4210854715202004e-14
+      }
+    },
+    {
+      "lottoId": 14,
+      "cedimentoS": 27.175,
+      "aperturaS": 27.25,
+      "facciata": {
+        "ingressoM3": 257.12510674845316,
+        "uscitaM3": 6.174834735667255,
+        "primaPortataNonNullaS": 27.25,
+        "piccoEntranteM3S": 37.1585285802646,
+        "tempoPiccoEntranteS": 29.28,
+        "piccoUscenteM3S": 1.5321013077087424,
+        "tempoPiccoUscenteS": 59.99
+      },
+      "retro": {
+        "ingressoM3": 13.194432301263499,
+        "uscitaM3": 240.48265090185927,
+        "primaPortataNonNullaS": 27.46,
+        "piccoEntranteM3S": 3.932241459340913,
+        "tempoPiccoEntranteS": 59.99,
+        "piccoUscenteM3S": 23.69602396351209,
+        "tempoPiccoUscenteS": 31.16
+      },
+      "piccoVolumeM3": 88.99620216921292,
+      "tempoPiccoVolumeS": 32.95,
+      "bilancio": {
+        "volumeInizialeM3": 0.0,
+        "volumeFinaleM3": 23.662053412190133,
+        "volumeNettoEntranteM3": 23.662053412190126,
+        "residuoFinaleM3": 7.105427357601002e-15,
+        "residuoCumulativoMassimoAssolutoM3": 1.4210854715202004e-14
+      }
+    },
+    {
+      "lottoId": 15,
+      "cedimentoS": 28.741666666666667,
+      "aperturaS": 28.75,
+      "facciata": {
+        "ingressoM3": 226.26099816750042,
+        "uscitaM3": 5.536524936558991,
+        "primaPortataNonNullaS": 28.75,
+        "piccoEntranteM3S": 44.1108155483342,
+        "tempoPiccoEntranteS": 28.75,
+        "piccoUscenteM3S": 1.8658623023507785,
+        "tempoPiccoUscenteS": 59.99
+      },
+      "retro": {
+        "ingressoM3": 14.18831003345734,
+        "uscitaM3": 211.6235943424634,
+        "primaPortataNonNullaS": 28.75,
+        "piccoEntranteM3S": 3.9807055756448415,
+        "tempoPiccoEntranteS": 59.99,
+        "piccoUscenteM3S": 23.06705146770569,
+        "tempoPiccoUscenteS": 31.96
+      },
+      "piccoVolumeM3": 78.55953656032823,
+      "tempoPiccoVolumeS": 33.5,
+      "bilancio": {
+        "volumeInizialeM3": 0.0,
+        "volumeFinaleM3": 23.28918892193532,
+        "volumeNettoEntranteM3": 23.28918892193532,
+        "residuoFinaleM3": 0.0,
+        "residuoCumulativoMassimoAssolutoM3": 1.4210854715202004e-14
+      }
+    },
+    {
+      "lottoId": 16,
+      "cedimentoS": 27.558333333333334,
+      "aperturaS": 27.75,
+      "facciata": {
+        "ingressoM3": 253.20582681511974,
+        "uscitaM3": 8.898597598918727,
+        "primaPortataNonNullaS": 27.75,
+        "piccoEntranteM3S": 38.60999836980037,
+        "tempoPiccoEntranteS": 29.69,
+        "piccoUscenteM3S": 2.1124173157825457,
+        "tempoPiccoUscenteS": 59.99
+      },
+      "retro": {
+        "ingressoM3": 17.212828455788912,
+        "uscitaM3": 233.60865429849278,
+        "primaPortataNonNullaS": 27.75,
+        "piccoEntranteM3S": 3.582798508992675,
+        "tempoPiccoEntranteS": 59.99,
+        "piccoUscenteM3S": 23.780263744419482,
+        "tempoPiccoUscenteS": 31.53
+      },
+      "piccoVolumeM3": 97.1347363775432,
+      "tempoPiccoVolumeS": 33.46,
+      "bilancio": {
+        "volumeInizialeM3": 0.0,
+        "volumeFinaleM3": 27.911403373497144,
+        "volumeNettoEntranteM3": 27.911403373497134,
+        "residuoFinaleM3": 1.0658141036401503e-14,
+        "residuoCumulativoMassimoAssolutoM3": 1.4210854715202004e-14
+      }
+    },
+    {
+      "lottoId": 19,
+      "cedimentoS": 27.675,
+      "aperturaS": 27.75,
+      "facciata": {
+        "ingressoM3": 270.0078175538614,
+        "uscitaM3": 9.597621816692676,
+        "primaPortataNonNullaS": 27.75,
+        "piccoEntranteM3S": 39.913087818935,
+        "tempoPiccoEntranteS": 30.02,
+        "piccoUscenteM3S": 2.024512678456783,
+        "tempoPiccoUscenteS": 59.99
+      },
+      "retro": {
+        "ingressoM3": 16.833987257717613,
+        "uscitaM3": 249.19586220731068,
+        "primaPortataNonNullaS": 28.05,
+        "piccoEntranteM3S": 4.7181375797927085,
+        "tempoPiccoEntranteS": 59.99,
+        "piccoUscenteM3S": 24.62344923828483,
+        "tempoPiccoUscenteS": 31.79
+      },
+      "piccoVolumeM3": 97.65155052560561,
+      "tempoPiccoVolumeS": 33.45,
+      "bilancio": {
+        "volumeInizialeM3": 0.0,
+        "volumeFinaleM3": 28.048320787575697,
+        "volumeNettoEntranteM3": 28.048320787575687,
+        "residuoFinaleM3": 1.0658141036401503e-14,
+        "residuoCumulativoMassimoAssolutoM3": 2.842170943040401e-14
+      }
+    },
+    {
+      "lottoId": 20,
+      "cedimentoS": 28.675,
+      "aperturaS": 28.75,
+      "facciata": {
+        "ingressoM3": 262.1837193724399,
+        "uscitaM3": 10.070273812249024,
+        "primaPortataNonNullaS": 28.75,
+        "piccoEntranteM3S": 48.40216221563041,
+        "tempoPiccoEntranteS": 28.75,
+        "piccoUscenteM3S": 2.1639958784047844,
+        "tempoPiccoUscenteS": 59.99
+      },
+      "retro": {
+        "ingressoM3": 17.292447920832924,
+        "uscitaM3": 241.7410390997177,
+        "primaPortataNonNullaS": 28.75,
+        "piccoEntranteM3S": 4.414666078305457,
+        "tempoPiccoEntranteS": 59.05,
+        "piccoUscenteM3S": 25.887583114265333,
+        "tempoPiccoUscenteS": 32.1
+      },
+      "piccoVolumeM3": 99.041600313548,
+      "tempoPiccoVolumeS": 34.09,
+      "bilancio": {
+        "volumeInizialeM3": 0.0,
+        "volumeFinaleM3": 27.664854381306096,
+        "volumeNettoEntranteM3": 27.664854381306096,
+        "residuoFinaleM3": 0.0,
+        "residuoCumulativoMassimoAssolutoM3": 1.4210854715202004e-14
+      }
+    },
+    {
+      "lottoId": 21,
+      "cedimentoS": 27.8,
+      "aperturaS": 28.0,
+      "facciata": {
+        "ingressoM3": 294.3176909539046,
+        "uscitaM3": 7.941559175462178,
+        "primaPortataNonNullaS": 28.0,
+        "piccoEntranteM3S": 46.9761138650243,
+        "tempoPiccoEntranteS": 29.94,
+        "piccoUscenteM3S": 1.9059856998874067,
+        "tempoPiccoUscenteS": 59.99
+      },
+      "retro": {
+        "ingressoM3": 16.044726924568916,
+        "uscitaM3": 276.4819918802259,
+        "primaPortataNonNullaS": 28.04,
+        "piccoEntranteM3S": 4.075260810461968,
+        "tempoPiccoEntranteS": 59.99,
+        "piccoUscenteM3S": 30.411858221096537,
+        "tempoPiccoUscenteS": 31.75
+      },
+      "piccoVolumeM3": 104.63123839362545,
+      "tempoPiccoVolumeS": 33.2,
+      "bilancio": {
+        "volumeInizialeM3": 0.0,
+        "volumeFinaleM3": 25.938866822785428,
+        "volumeNettoEntranteM3": 25.93886682278541,
+        "residuoFinaleM3": 1.7763568394002505e-14,
+        "residuoCumulativoMassimoAssolutoM3": 2.1316282072803006e-14
+      }
+    },
+    {
+      "lottoId": 24,
+      "cedimentoS": 27.733333333333334,
+      "aperturaS": 27.75,
+      "facciata": {
+        "ingressoM3": 299.9695023955623,
+        "uscitaM3": 7.097941432469595,
+        "primaPortataNonNullaS": 27.75,
+        "piccoEntranteM3S": 45.258088839853116,
+        "tempoPiccoEntranteS": 30.14,
+        "piccoUscenteM3S": 2.577445047816084,
+        "tempoPiccoUscenteS": 59.99
+      },
+      "retro": {
+        "ingressoM3": 18.337220513094632,
+        "uscitaM3": 284.7694710635978,
+        "primaPortataNonNullaS": 27.99,
+        "piccoEntranteM3S": 4.572662880882588,
+        "tempoPiccoEntranteS": 59.99,
+        "piccoUscenteM3S": 29.722243749340418,
+        "tempoPiccoUscenteS": 31.58
+      },
+      "piccoVolumeM3": 94.45282379377602,
+      "tempoPiccoVolumeS": 33.11,
+      "bilancio": {
+        "volumeInizialeM3": 0.0,
+        "volumeFinaleM3": 26.439310412589503,
+        "volumeNettoEntranteM3": 26.4393104125895,
+        "residuoFinaleM3": 3.552713678800501e-15,
+        "residuoCumulativoMassimoAssolutoM3": 1.4210854715202004e-14
+      }
+    }
+  ],
+  "sha256CampioniDecompressi": {
+    "bore": "2d9c56b99409999a87c155720ad0398be153f47e0be7998a3bd0cb9f21ae0662",
+    "flow": "744f3272e1b26b83ebeba5ea480a592d9fcdfbdd518fb88bd2060f8c1a38d303"
+  }
+}

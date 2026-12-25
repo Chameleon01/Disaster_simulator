@@ -1,0 +1,225 @@
+#coastal-ui,
+.coastal-pins {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  pointer-events: none;
+}
+
+.coastal-pin {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  pointer-events: auto;
+  isolation: isolate;
+}
+
+.coastal-pin::before,
+.coastal-pin::after {
+  content: '';
+  position: absolute;
+  pointer-events: none;
+}
+
+.coastal-pin::before {
+  inset: 7px;
+  z-index: 1;
+  border: 1.5px solid #e8faff;
+  border-radius: 50%;
+  background: #1da9bb;
+  box-shadow: 0 0 0 3px #62e2ee33, 0 1px 6px #030f19bd;
+}
+
+.coastal-pin.coastal-offset::after {
+  left: 50%;
+  top: 50%;
+  width: var(--stem-length);
+  height: 1px;
+  transform-origin: left center;
+  transform: rotate(var(--stem-angle));
+  background: #b5e7ee86;
+}
+
+.coastal-pin[aria-pressed=true]::before {
+  background: #ff7f4c;
+  box-shadow: 0 0 0 4px #ffc19b50, 0 1px 8px #030f19bd;
+}
+
+.coastal-pin[aria-pressed=true] { z-index: 2; }
+.coastal-pin:hover { background: #d0f8ff2a; }
+
+.coastal-card {
+  --panel: rgb(8 21 32 / .94);
+  --coastal-base: #9ae6f1;
+  --coastal-fine: #ffbf94;
+  position: absolute;
+  z-index: 4;
+  left: var(--gap);
+  bottom: calc(var(--bar) + 108px);
+  width: min(344px, calc(100% - 2 * var(--gap)));
+  padding: 14px 15px 12px;
+  border-radius: 16px;
+  max-height: calc(100dvh - var(--bar) - 173px);
+  pointer-events: auto;
+  overflow: auto;
+  box-shadow: 0 12px 38px #03101b69;
+}
+
+.coastal-card h2 {
+  margin: 0 38px 4px 0;
+  font-size: 18px;
+  font-weight: 610;
+  line-height: 1.18;
+  letter-spacing: -.025em;
+}
+
+.coastal-card > p {
+  margin: 0 0 8px;
+  color: #b7cbd8;
+  font-size: 11px;
+  line-height: 1.35;
+}
+
+.coastal-close {
+  position: absolute;
+  top: 9px;
+  right: 9px;
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  color: #c5d5df;
+  font-size: 23px;
+  font-weight: 400;
+}
+
+.coastal-chart {
+  position: relative;
+  height: 74px;
+  border-radius: 4px;
+}
+
+.coastal-chart :is(svg, input) {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.coastal-chart input {
+  appearance: none;
+  margin: 0;
+  opacity: 0;
+  cursor: ew-resize;
+  touch-action: none;
+}
+
+.coastal-chart input::-webkit-slider-thumb {
+  appearance: none;
+  width: 1px;
+  height: 20px;
+}
+
+.coastal-chart input::-moz-range-thumb {
+  width: 1px;
+  height: 20px;
+  border: 0;
+}
+
+.coastal-chart:has(input:focus-visible),
+.coastal-select select:focus-visible {
+  outline: 2px solid #ff9163;
+  outline-offset: 3px;
+}
+
+.coastal-chart :is(path, line, polyline) { fill: none; vector-effect: non-scaling-stroke; }
+.coastal-grid { stroke: #c3e3f237; }
+.coastal-base { color: var(--coastal-base); }
+.coastal-fine { color: var(--coastal-fine); }
+.coastal-chart .coastal-base { stroke: var(--coastal-base); stroke-width: 1.5; }
+.coastal-chart .coastal-fine { stroke: var(--coastal-fine); stroke-width: 1.5; }
+.coastal-cursor { stroke: #fff9; }
+
+.coastal-axis {
+  display: flex;
+  justify-content: space-between;
+  margin: 3px 0 9px;
+  color: #acc3d2;
+  font: 10px var(--mono);
+}
+
+.coastal-card table {
+  width: 100%;
+  table-layout: auto;
+  border-collapse: collapse;
+  white-space: nowrap;
+  font: 11px var(--mono);
+  text-align: right;
+}
+
+.coastal-card table thead {
+  border-top: 1px solid #cae6f72a;
+  color: #b8cbd8;
+  font: 10px 'Inter Variable', sans-serif;
+}
+
+.coastal-card :is(th, td) {
+  font-weight: 450;
+  padding: 4px 2px;
+}
+
+.coastal-card thead th:last-child,
+.coastal-card [data-base-arrival],
+.coastal-card [data-fine-arrival] { white-space: normal; }
+
+.coastal-card tbody :is([data-base-arrival], [data-fine-arrival]) { min-width: 6.2em; }
+.coastal-card tr :first-child { text-align: left; }
+.coastal-card td button { border-radius: 5px; font: inherit; padding: 1px 2px; }
+.coastal-card p.coastal-method { margin: 5px 0 7px; }
+
+.coastal-select {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 11px;
+  color: #b7cbd8;
+}
+
+.coastal-select select {
+  flex: 1;
+  min-width: 0;
+  border: 1px solid #cbe8f72b;
+  border-radius: 6px;
+  padding: 4px 6px;
+  color: #edf6fa;
+  background: #0d2434;
+  font: inherit;
+}
+
+@media (max-width: 670px) {
+  .coastal-card {
+    bottom: calc(var(--bar) + 120px);
+    width: min(315px, calc(100% - 2 * var(--gap)));
+    padding: 12px 13px 10px;
+    max-height: calc(100dvh - var(--bar) - 184px);
+  }
+  .coastal-chart { height: 56px; }
+  .coastal-card h2 { font-size: 17px; }
+}
+
+@media (max-height: 510px) {
+  .coastal-card {
+    bottom: calc(var(--bar) + 72px);
+    max-height: calc(100dvh - var(--bar) - 126px);
+  }
+  .coastal-chart { height: 41px; }
+}
+
+@media (max-height: 510px) and (max-width: 670px) {
+  .coastal-card {
+    bottom: calc(var(--bar) + 111px);
+    max-height: calc(100dvh - var(--bar) - 165px);
+  }
+}

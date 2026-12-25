@@ -1,0 +1,113 @@
+{
+  "parameters": {
+    "amplitude": 2.4,
+    "duration": 5.3,
+    "drawdown": 1.0,
+    "direction": 0.0,
+    "resistance": 1.0
+  },
+  "grid": {
+    "width": 513,
+    "height": 457,
+    "spacingMeters": 0.5,
+    "minX": -128,
+    "minZ": -108
+  },
+  "flowGrid": {
+    "width": 257,
+    "height": 139,
+    "spacingMeters": 1,
+    "minX": -128,
+    "minZ": -18
+  },
+  "durationSeconds": 60,
+  "frameIntervalSeconds": 0.25,
+  "frameCount": 241,
+  "timeStepSeconds": 0.01,
+  "maximumCfl2D": 0.4549378620434665,
+  "cflLimit": 0.85,
+  "initialBoundaryDeviationMeters": 0.22476977070660098,
+  "metrics": {
+    "thresholdMeters": 0.05,
+    "peakDepthMeters": 10.524,
+    "roadPeakDepthMeters": 2.641,
+    "roadPeakTimeSeconds": 31.5,
+    "roadArrivalSeconds": 25.75,
+    "medianInlandReachMeters": 110.5,
+    "maximumInlandReachMeters": 125.5,
+    "landBoundaryReached": false,
+    "landBoundaryTransectCount": 0,
+    "landBoundaryArrivalSeconds": null
+  },
+  "coupling": {
+    "resistance": 1.0,
+    "onsets": [
+      null,
+      null,
+      27.35,
+      28.491666666666667,
+      26.291666666666668,
+      null,
+      null,
+      27.066666666666666,
+      null,
+      26.491666666666667,
+      28.208333333333332,
+      null,
+      null,
+      27.333333333333332,
+      27.175,
+      28.741666666666667,
+      27.558333333333334,
+      null,
+      null,
+      27.675,
+      28.675,
+      27.8,
+      null,
+      null,
+      27.733333333333334
+    ],
+    "openings": [
+      null,
+      null,
+      27.5,
+      28.5,
+      26.5,
+      null,
+      null,
+      27.25,
+      null,
+      26.5,
+      28.25,
+      null,
+      null,
+      27.5,
+      27.25,
+      28.75,
+      27.75,
+      null,
+      null,
+      27.75,
+      28.75,
+      28.0,
+      null,
+      null,
+      27.75
+    ],
+    "openingWidthMeters": 4.5,
+    "rubbleManning": 0.1
+  },
+  "limits": [
+    "Terreno, edifici e onda al bordo sono sintetici. Il risultato ha finalità didattiche.",
+    "Dopo il cedimento, i varchi idraulici si aprono al primo campione da 0,25 s utile. I fianchi restano solidi e le macerie sono rappresentate da attrito fisso.",
+    "L’estensione è misurata dalla battigia iniziale a una soglia di 5 cm sui fotogrammi salvati.",
+    "La profondità massima sull’intero dominio include il mare già presente allo stato iniziale.",
+    "Il secondo impulso resta fissato a 0,72 m. L’angolo modifica il ritardo di fase lungo costa.",
+    "La condizione imposta al bordo marino a t=0 può differire dal livello iniziale uniforme. Lo scarto massimo lungo il bordo è riportato in initialBoundaryDeviationMeters."
+  ],
+  "sha256": {
+    "bore.i16.gz": "4326c9376321cc555b35c15de459d890c7e5338b7c5f8fcb11243511555ccb2b",
+    "flow.i16.gz": "ae06259d3bcbee748ba998e0697fbc966bbefe488a9998208d69b65219af2f59"
+  }
+}

@@ -1,0 +1,275 @@
+{
+  "mode": {
+    "0": "Fixed urban drag",
+    "1": "Urban drag decreases after a load crossing",
+    "2": "No urban drag"
+  },
+  "methods": {
+    "leeCells": "Uncovered land 1–6 cells along the forcing direction from a covered building centroid in the same grid row or column.",
+    "depth": "Peak-depth differences use unquantized cell maxima across the 480 s run for cells reaching 0.05 m in either mode. Other comparisons use frames every 4 s, with depth encoded to 0.1 m.",
+    "speed": "Difference in velocity magnitude using encoded components at 0.15 m/s resolution, restricted to cells with encoded inundation in either frame.",
+    "volume": "Signed final volume residual normalized by initial volume plus absolute net boundary flux for residualPpm.",
+    "counts": "Exceedances count inventory centroids crossing the hypothetical 25 kN/m resistance, including in the no-drag control.",
+    "limits": "Independent ideal pulses on 10 m grids. The forcing axis defines the lee samples throughout the replay. Metrics after a land boundary first wets can depend on domain truncation. The Kuta encoding clips high values. Exceedances express hypothetical loading against a common threshold."
+  },
+  "sites": {
+    "kuta": {
+      "spacingM": [
+        10.0,
+        10.0
+      ],
+      "forcing": {
+        "edge": "S",
+        "amplitudeM": 12,
+        "durationS": 180,
+        "runS": 480
+      },
+      "leeCells": 20116,
+      "modes": {
+        "0": {
+          "peakDepth": 31.742,
+          "maxWetSpeed": 18.592,
+          "wetAreaM2": 3582600,
+          "maxFrameAreaM2": 2953900,
+          "truncatedAtS": 179,
+          "boundaryM3": 43842489.282,
+          "residualM3": 8.803,
+          "roundoffRepairM3": 0,
+          "maxCfl": 0.7,
+          "clampedPixels": 16890,
+          "buildings": 8959,
+          "exceedances": 1320,
+          "firstEvent": 147.494,
+          "residualPpm": 0.064,
+          "firstCellCrossingS": 104.444,
+          "firstCoveredCrossingS": 146.293
+        },
+        "1": {
+          "peakDepth": 31.742,
+          "maxWetSpeed": 18.592,
+          "wetAreaM2": 3730100,
+          "maxFrameAreaM2": 3088200,
+          "truncatedAtS": 179,
+          "boundaryM3": 43863666.696,
+          "residualM3": 8.752,
+          "roundoffRepairM3": 0,
+          "maxCfl": 0.7,
+          "clampedPixels": 16890,
+          "buildings": 8959,
+          "exceedances": 1701,
+          "firstEvent": 147.494,
+          "residualPpm": 0.063,
+          "firstCellCrossingS": 104.444,
+          "firstCoveredCrossingS": 146.293
+        },
+        "2": {
+          "peakDepth": 31.742,
+          "maxWetSpeed": 18.592,
+          "wetAreaM2": 3953200,
+          "maxFrameAreaM2": 3261700,
+          "truncatedAtS": 179,
+          "boundaryM3": 43882750.197,
+          "residualM3": 8.15,
+          "roundoffRepairM3": 0,
+          "maxCfl": 0.7,
+          "clampedPixels": 16890,
+          "buildings": 8959,
+          "exceedances": 2117,
+          "firstEvent": 147.494,
+          "residualPpm": 0.059,
+          "firstCellCrossingS": 104.444,
+          "firstCoveredCrossingS": 146.293
+        }
+      },
+      "differences": {
+        "1Minus0": {
+          "firstRgbDifferenceS": 148,
+          "firstLeeRgbDifferenceS": 152,
+          "firstLeeDepthDifferenceS": 152,
+          "latestPreTruncationS": 176,
+          "leeWetEitherCells": 4367,
+          "leeWetOnlyLeftCells": 334,
+          "leeWetOnlyRightCells": 2,
+          "leePeakDepthDeltaM": {
+            "mean": 0.483,
+            "min": -1.504,
+            "max": 4.138,
+            "p95Abs": 1.496
+          },
+          "leeMaxFrameDepthDifferenceM": 6.7,
+          "leeMaxFrameSpeedDifferenceMps": 9.99,
+          "leeMaxPreTruncationDepthDifferenceM": 2.2,
+          "leeMaxPreTruncationSpeedDifferenceMps": 9.612,
+          "identicalBeforeCoveredCrossing": true
+        },
+        "1Minus2": {
+          "firstRgbDifferenceS": 148,
+          "firstLeeRgbDifferenceS": 152,
+          "firstLeeDepthDifferenceS": 152,
+          "latestPreTruncationS": 176,
+          "leeWetEitherCells": 4998,
+          "leeWetOnlyLeftCells": 3,
+          "leeWetOnlyRightCells": 633,
+          "leePeakDepthDeltaM": {
+            "mean": -0.444,
+            "min": -3.411,
+            "max": 1.882,
+            "p95Abs": 1.804
+          },
+          "leeMaxFrameDepthDifferenceM": 6.1,
+          "leeMaxFrameSpeedDifferenceMps": 11.778,
+          "leeMaxPreTruncationDepthDifferenceM": 2.0,
+          "leeMaxPreTruncationSpeedDifferenceMps": 10.479
+        },
+        "0Minus2": {
+          "firstRgbDifferenceS": 148,
+          "firstLeeRgbDifferenceS": 152,
+          "firstLeeDepthDifferenceS": 152,
+          "latestPreTruncationS": 176,
+          "leeWetEitherCells": 4997,
+          "leeWetOnlyLeftCells": 2,
+          "leeWetOnlyRightCells": 964,
+          "leePeakDepthDeltaM": {
+            "mean": -0.866,
+            "min": -6.172,
+            "max": 2.566,
+            "p95Abs": 2.867
+          },
+          "leeMaxFrameDepthDifferenceM": 8.3,
+          "leeMaxFrameSpeedDifferenceMps": 12.908,
+          "leeMaxPreTruncationDepthDifferenceM": 3.1,
+          "leeMaxPreTruncationSpeedDifferenceMps": 11.569
+        }
+      }
+    },
+    "ampenan": {
+      "spacingM": [
+        9.996,
+        10.008
+      ],
+      "forcing": {
+        "edge": "W",
+        "amplitudeM": 12,
+        "durationS": 180,
+        "runS": 480
+      },
+      "leeCells": 33722,
+      "modes": {
+        "0": {
+          "peakDepth": 22.986,
+          "maxWetSpeed": 15.675,
+          "wetAreaM2": 4961459.807,
+          "maxFrameAreaM2": 4806811.153,
+          "truncatedAtS": 107,
+          "boundaryM3": 10907030.854,
+          "residualM3": -1.131,
+          "roundoffRepairM3": 0,
+          "maxCfl": 0.7,
+          "clampedPixels": 0,
+          "buildings": 49780,
+          "exceedances": 7204,
+          "firstEvent": 101.862,
+          "residualPpm": -0.049,
+          "firstCellCrossingS": 99.909,
+          "firstCoveredCrossingS": 101.862
+        },
+        "1": {
+          "peakDepth": 20.591,
+          "maxWetSpeed": 15.768,
+          "wetAreaM2": 5980280.109,
+          "maxFrameAreaM2": 5804524.812,
+          "truncatedAtS": 107,
+          "boundaryM3": 14075626.703,
+          "residualM3": -1.061,
+          "roundoffRepairM3": 0,
+          "maxCfl": 0.7,
+          "clampedPixels": 0,
+          "buildings": 49780,
+          "exceedances": 10709,
+          "firstEvent": 101.862,
+          "residualPpm": -0.04,
+          "firstCellCrossingS": 99.909,
+          "firstCoveredCrossingS": 101.862
+        },
+        "2": {
+          "peakDepth": 17.942,
+          "maxWetSpeed": 16.374,
+          "wetAreaM2": 8914002.427,
+          "maxFrameAreaM2": 8655421.069,
+          "truncatedAtS": 107,
+          "boundaryM3": 20691749.126,
+          "residualM3": -1.176,
+          "roundoffRepairM3": 0,
+          "maxCfl": 0.7,
+          "clampedPixels": 0,
+          "buildings": 49780,
+          "exceedances": 20763,
+          "firstEvent": 101.752,
+          "residualPpm": -0.036,
+          "firstCellCrossingS": 99.909,
+          "firstCoveredCrossingS": 101.752
+        }
+      },
+      "differences": {
+        "1Minus0": {
+          "firstRgbDifferenceS": 104,
+          "firstLeeRgbDifferenceS": 104,
+          "firstLeeDepthDifferenceS": 104,
+          "latestPreTruncationS": 104,
+          "leeWetEitherCells": 10037,
+          "leeWetOnlyLeftCells": 1900,
+          "leeWetOnlyRightCells": 0,
+          "leePeakDepthDeltaM": {
+            "mean": 1.298,
+            "min": -3.77,
+            "max": 4.271,
+            "p95Abs": 2.722
+          },
+          "leeMaxFrameDepthDifferenceM": 8.7,
+          "leeMaxFrameSpeedDifferenceMps": 10.187,
+          "leeMaxPreTruncationDepthDifferenceM": 0.1,
+          "leeMaxPreTruncationSpeedDifferenceMps": 0.45,
+          "identicalBeforeCoveredCrossing": true
+        },
+        "1Minus2": {
+          "firstRgbDifferenceS": 104,
+          "firstLeeRgbDifferenceS": 104,
+          "firstLeeDepthDifferenceS": 104,
+          "latestPreTruncationS": 104,
+          "leeWetEitherCells": 15106,
+          "leeWetOnlyLeftCells": 0,
+          "leeWetOnlyRightCells": 5069,
+          "leePeakDepthDeltaM": {
+            "mean": -1.45,
+            "min": -7.586,
+            "max": 5.463,
+            "p95Abs": 4.493
+          },
+          "leeMaxFrameDepthDifferenceM": 11.2,
+          "leeMaxFrameSpeedDifferenceMps": 15.925,
+          "leeMaxPreTruncationDepthDifferenceM": 0.2,
+          "leeMaxPreTruncationSpeedDifferenceMps": 2.249
+        },
+        "0Minus2": {
+          "firstRgbDifferenceS": 104,
+          "firstLeeRgbDifferenceS": 104,
+          "firstLeeDepthDifferenceS": 104,
+          "latestPreTruncationS": 104,
+          "leeWetEitherCells": 15106,
+          "leeWetOnlyLeftCells": 0,
+          "leeWetOnlyRightCells": 6969,
+          "leePeakDepthDeltaM": {
+            "mean": -2.313,
+            "min": -8.952,
+            "max": 7.984,
+            "p95Abs": 5.992
+          },
+          "leeMaxFrameDepthDifferenceM": 11.4,
+          "leeMaxFrameSpeedDifferenceMps": 15.925,
+          "leeMaxPreTruncationDepthDifferenceM": 0.2,
+          "leeMaxPreTruncationSpeedDifferenceMps": 2.399
+        }
+      }
+    }
+  }
+}

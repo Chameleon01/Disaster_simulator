@@ -1,0 +1,1876 @@
+{
+  "schemaVersion": 1,
+  "width": 1200,
+  "height": 1040,
+  "bounds": [
+    115.72,
+    -9.095,
+    116.82,
+    -8.14
+  ],
+  "stepS": 20,
+  "frames": 361,
+  "landCount": 12359,
+  "stats": [
+    {
+      "wetAreaKm2": 0.0,
+      "maxDepthM": 0.0
+    },
+    {
+      "wetAreaKm2": 0.0,
+      "maxDepthM": 0.0
+    },
+    {
+      "wetAreaKm2": 0.0,
+      "maxDepthM": 0.0
+    },
+    {
+      "wetAreaKm2": 0.0,
+      "maxDepthM": 0.0
+    },
+    {
+      "wetAreaKm2": 0.0,
+      "maxDepthM": 0.0
+    },
+    {
+      "wetAreaKm2": 0.0,
+      "maxDepthM": 0.0
+    },
+    {
+      "wetAreaKm2": 0.0,
+      "maxDepthM": 0.0
+    },
+    {
+      "wetAreaKm2": 0.0,
+      "maxDepthM": 0.0
+    },
+    {
+      "wetAreaKm2": 0.0,
+      "maxDepthM": 0.0
+    },
+    {
+      "wetAreaKm2": 0.0,
+      "maxDepthM": 0.0
+    },
+    {
+      "wetAreaKm2": 0.0,
+      "maxDepthM": 0.0
+    },
+    {
+      "wetAreaKm2": 0.0,
+      "maxDepthM": 0.0
+    },
+    {
+      "wetAreaKm2": 0.0,
+      "maxDepthM": 0.0
+    },
+    {
+      "wetAreaKm2": 0.0,
+      "maxDepthM": 0.0
+    },
+    {
+      "wetAreaKm2": 0.0,
+      "maxDepthM": 0.0
+    },
+    {
+      "wetAreaKm2": 0.0,
+      "maxDepthM": 0.0
+    },
+    {
+      "wetAreaKm2": 0.0,
+      "maxDepthM": 0.0
+    },
+    {
+      "wetAreaKm2": 0.0,
+      "maxDepthM": 0.0
+    },
+    {
+      "wetAreaKm2": 0.0,
+      "maxDepthM": 0.0
+    },
+    {
+      "wetAreaKm2": 0.0,
+      "maxDepthM": 0.0
+    },
+    {
+      "wetAreaKm2": 0.0,
+      "maxDepthM": 0.0
+    },
+    {
+      "wetAreaKm2": 0.0,
+      "maxDepthM": 0.0
+    },
+    {
+      "wetAreaKm2": 0.0,
+      "maxDepthM": 0.0
+    },
+    {
+      "wetAreaKm2": 0.01029,
+      "maxDepthM": 0.064
+    },
+    {
+      "wetAreaKm2": 0.01029,
+      "maxDepthM": 1.5886
+    },
+    {
+      "wetAreaKm2": 0.01029,
+      "maxDepthM": 3.8021
+    },
+    {
+      "wetAreaKm2": 0.072031,
+      "maxDepthM": 5.4151
+    },
+    {
+      "wetAreaKm2": 0.154352,
+      "maxDepthM": 6.3693
+    },
+    {
+      "wetAreaKm2": 0.401315,
+      "maxDepthM": 6.9959
+    },
+    {
+      "wetAreaKm2": 1.018722,
+      "maxDepthM": 7.4884
+    },
+    {
+      "wetAreaKm2": 1.965414,
+      "maxDepthM": 7.8777
+    },
+    {
+      "wetAreaKm2": 3.159068,
+      "maxDepthM": 9.3358
+    },
+    {
+      "wetAreaKm2": 4.229241,
+      "maxDepthM": 10.0364
+    },
+    {
+      "wetAreaKm2": 5.78305,
+      "maxDepthM": 11.9573
+    },
+    {
+      "wetAreaKm2": 7.47063,
+      "maxDepthM": 13.4345
+    },
+    {
+      "wetAreaKm2": 9.261112,
+      "maxDepthM": 14.0569
+    },
+    {
+      "wetAreaKm2": 11.103044,
+      "maxDepthM": 15.0313
+    },
+    {
+      "wetAreaKm2": 13.027298,
+      "maxDepthM": 15.6787
+    },
+    {
+      "wetAreaKm2": 14.982421,
+      "maxDepthM": 16.003
+    },
+    {
+      "wetAreaKm2": 17.071317,
+      "maxDepthM": 16.0538
+    },
+    {
+      "wetAreaKm2": 19.119052,
+      "maxDepthM": 16.1067
+    },
+    {
+      "wetAreaKm2": 20.847792,
+      "maxDepthM": 16.3613
+    },
+    {
+      "wetAreaKm2": 22.442762,
+      "maxDepthM": 16.3892
+    },
+    {
+      "wetAreaKm2": 24.120052,
+      "maxDepthM": 16.6678
+    },
+    {
+      "wetAreaKm2": 25.745892,
+      "maxDepthM": 17.5413
+    },
+    {
+      "wetAreaKm2": 27.423182,
+      "maxDepthM": 17.8054
+    },
+    {
+      "wetAreaKm2": 29.172503,
+      "maxDepthM": 17.5806
+    },
+    {
+      "wetAreaKm2": 30.59254,
+      "maxDepthM": 17.1709
+    },
+    {
+      "wetAreaKm2": 32.053738,
+      "maxDepthM": 16.7669
+    },
+    {
+      "wetAreaKm2": 33.679578,
+      "maxDepthM": 16.8972
+    },
+    {
+      "wetAreaKm2": 35.099615,
+      "maxDepthM": 16.9315
+    },
+    {
+      "wetAreaKm2": 36.560813,
+      "maxDepthM": 16.8514
+    },
+    {
+      "wetAreaKm2": 37.682436,
+      "maxDepthM": 16.6718
+    },
+    {
+      "wetAreaKm2": 39.009862,
+      "maxDepthM": 16.9685
+    },
+    {
+      "wetAreaKm2": 40.285838,
+      "maxDepthM": 17.2192
+    },
+    {
+      "wetAreaKm2": 41.428042,
+      "maxDepthM": 17.3979
+    },
+    {
+      "wetAreaKm2": 42.673147,
+      "maxDepthM": 17.5085
+    },
+    {
+      "wetAreaKm2": 43.80506,
+      "maxDepthM": 17.542
+    },
+    {
+      "wetAreaKm2": 44.690011,
+      "maxDepthM": 17.4823
+    },
+    {
+      "wetAreaKm2": 45.821925,
+      "maxDepthM": 17.3153
+    },
+    {
+      "wetAreaKm2": 46.789197,
+      "maxDepthM": 17.0344
+    },
+    {
+      "wetAreaKm2": 47.488925,
+      "maxDepthM": 16.6371
+    },
+    {
+      "wetAreaKm2": 48.065172,
+      "maxDepthM": 16.3596
+    },
+    {
+      "wetAreaKm2": 48.867802,
+      "maxDepthM": 16.1807
+    },
+    {
+      "wetAreaKm2": 49.54695,
+      "maxDepthM": 15.9146
+    },
+    {
+      "wetAreaKm2": 50.328999,
+      "maxDepthM": 15.5766
+    },
+    {
+      "wetAreaKm2": 50.915537,
+      "maxDepthM": 15.1826
+    },
+    {
+      "wetAreaKm2": 51.615265,
+      "maxDepthM": 14.7448
+    },
+    {
+      "wetAreaKm2": 52.109191,
+      "maxDepthM": 14.2763
+    },
+    {
+      "wetAreaKm2": 52.603117,
+      "maxDepthM": 13.7576
+    },
+    {
+      "wetAreaKm2": 53.158784,
+      "maxDepthM": 13.1888
+    },
+    {
+      "wetAreaKm2": 53.416037,
+      "maxDepthM": 12.5851
+    },
+    {
+      "wetAreaKm2": 53.776191,
+      "maxDepthM": 12.0156
+    },
+    {
+      "wetAreaKm2": 54.208376,
+      "maxDepthM": 11.7474
+    },
+    {
+      "wetAreaKm2": 54.4965,
+      "maxDepthM": 11.6787
+    },
+    {
+      "wetAreaKm2": 54.805204,
+      "maxDepthM": 11.5197
+    },
+    {
+      "wetAreaKm2": 55.206519,
+      "maxDepthM": 11.4749
+    },
+    {
+      "wetAreaKm2": 55.731315,
+      "maxDepthM": 11.3981
+    },
+    {
+      "wetAreaKm2": 56.256111,
+      "maxDepthM": 11.2786
+    },
+    {
+      "wetAreaKm2": 56.770618,
+      "maxDepthM": 11.1283
+    },
+    {
+      "wetAreaKm2": 57.285124,
+      "maxDepthM": 10.9618
+    },
+    {
+      "wetAreaKm2": 58.190655,
+      "maxDepthM": 10.7916
+    },
+    {
+      "wetAreaKm2": 58.828642,
+      "maxDepthM": 10.6254
+    },
+    {
+      "wetAreaKm2": 59.528371,
+      "maxDepthM": 10.5815
+    },
+    {
+      "wetAreaKm2": 60.114908,
+      "maxDepthM": 10.5208
+    },
+    {
+      "wetAreaKm2": 60.824927,
+      "maxDepthM": 11.4348
+    },
+    {
+      "wetAreaKm2": 61.720167,
+      "maxDepthM": 11.885
+    },
+    {
+      "wetAreaKm2": 62.440476,
+      "maxDepthM": 12.1004
+    },
+    {
+      "wetAreaKm2": 63.078464,
+      "maxDepthM": 12.1662
+    },
+    {
+      "wetAreaKm2": 63.911964,
+      "maxDepthM": 12.1201
+    },
+    {
+      "wetAreaKm2": 64.529371,
+      "maxDepthM": 12.1085
+    },
+    {
+      "wetAreaKm2": 65.187939,
+      "maxDepthM": 12.2006
+    },
+    {
+      "wetAreaKm2": 65.712736,
+      "maxDepthM": 12.2465
+    },
+    {
+      "wetAreaKm2": 66.422754,
+      "maxDepthM": 12.2716
+    },
+    {
+      "wetAreaKm2": 66.957841,
+      "maxDepthM": 12.2754
+    },
+    {
+      "wetAreaKm2": 67.575248,
+      "maxDepthM": 12.2269
+    },
+    {
+      "wetAreaKm2": 68.583681,
+      "maxDepthM": 12.0753
+    },
+    {
+      "wetAreaKm2": 69.242249,
+      "maxDepthM": 11.8578
+    },
+    {
+      "wetAreaKm2": 70.044878,
+      "maxDepthM": 11.6709
+    },
+    {
+      "wetAreaKm2": 70.950409,
+      "maxDepthM": 11.3797
+    },
+    {
+      "wetAreaKm2": 71.526656,
+      "maxDepthM": 11.5731
+    },
+    {
+      "wetAreaKm2": 72.514508,
+      "maxDepthM": 12.8183
+    },
+    {
+      "wetAreaKm2": 73.029014,
+      "maxDepthM": 13.7034
+    },
+    {
+      "wetAreaKm2": 73.739033,
+      "maxDepthM": 14.3459
+    },
+    {
+      "wetAreaKm2": 74.531373,
+      "maxDepthM": 14.9786
+    },
+    {
+      "wetAreaKm2": 75.241391,
+      "maxDepthM": 15.0692
+    },
+    {
+      "wetAreaKm2": 75.879379,
+      "maxDepthM": 14.7912
+    },
+    {
+      "wetAreaKm2": 76.476206,
+      "maxDepthM": 14.3088
+    },
+    {
+      "wetAreaKm2": 76.702589,
+      "maxDepthM": 13.711
+    },
+    {
+      "wetAreaKm2": 77.299416,
+      "maxDepthM": 13.0424
+    },
+    {
+      "wetAreaKm2": 77.464058,
+      "maxDepthM": 12.3274
+    },
+    {
+      "wetAreaKm2": 77.60812,
+      "maxDepthM": 11.9796
+    },
+    {
+      "wetAreaKm2": 77.947694,
+      "maxDepthM": 11.5223
+    },
+    {
+      "wetAreaKm2": 78.297558,
+      "maxDepthM": 10.9079
+    },
+    {
+      "wetAreaKm2": 78.554811,
+      "maxDepthM": 10.1826
+    },
+    {
+      "wetAreaKm2": 78.760614,
+      "maxDepthM": 9.3802
+    },
+    {
+      "wetAreaKm2": 78.904676,
+      "maxDepthM": 8.5341
+    },
+    {
+      "wetAreaKm2": 78.966416,
+      "maxDepthM": 7.6418
+    },
+    {
+      "wetAreaKm2": 79.059027,
+      "maxDepthM": 7.325
+    },
+    {
+      "wetAreaKm2": 79.028157,
+      "maxDepthM": 7.1481
+    },
+    {
+      "wetAreaKm2": 78.904676,
+      "maxDepthM": 7.0227
+    },
+    {
+      "wetAreaKm2": 78.863515,
+      "maxDepthM": 7.1855
+    },
+    {
+      "wetAreaKm2": 78.760614,
+      "maxDepthM": 7.3303
+    },
+    {
+      "wetAreaKm2": 78.647422,
+      "maxDepthM": 7.4591
+    },
+    {
+      "wetAreaKm2": 78.554811,
+      "maxDepthM": 7.5593
+    },
+    {
+      "wetAreaKm2": 78.523941,
+      "maxDepthM": 7.6093
+    },
+    {
+      "wetAreaKm2": 78.276978,
+      "maxDepthM": 7.5918
+    },
+    {
+      "wetAreaKm2": 78.194657,
+      "maxDepthM": 7.5007
+    },
+    {
+      "wetAreaKm2": 78.132916,
+      "maxDepthM": 7.3389
+    },
+    {
+      "wetAreaKm2": 78.030015,
+      "maxDepthM": 7.116
+    },
+    {
+      "wetAreaKm2": 77.947694,
+      "maxDepthM": 6.8423
+    },
+    {
+      "wetAreaKm2": 77.721311,
+      "maxDepthM": 6.5272
+    },
+    {
+      "wetAreaKm2": 77.443478,
+      "maxDepthM": 6.3623
+    },
+    {
+      "wetAreaKm2": 77.155354,
+      "maxDepthM": 6.6401
+    },
+    {
+      "wetAreaKm2": 77.011293,
+      "maxDepthM": 6.8652
+    },
+    {
+      "wetAreaKm2": 76.846651,
+      "maxDepthM": 7.0438
+    },
+    {
+      "wetAreaKm2": 76.723169,
+      "maxDepthM": 7.1825
+    },
+    {
+      "wetAreaKm2": 76.589398,
+      "maxDepthM": 7.2904
+    },
+    {
+      "wetAreaKm2": 76.579107,
+      "maxDepthM": 7.3779
+    },
+    {
+      "wetAreaKm2": 76.517367,
+      "maxDepthM": 7.4549
+    },
+    {
+      "wetAreaKm2": 76.404175,
+      "maxDepthM": 7.5284
+    },
+    {
+      "wetAreaKm2": 76.373305,
+      "maxDepthM": 7.5973
+    },
+    {
+      "wetAreaKm2": 76.445336,
+      "maxDepthM": 7.6518
+    },
+    {
+      "wetAreaKm2": 76.363015,
+      "maxDepthM": 7.6773
+    },
+    {
+      "wetAreaKm2": 76.352725,
+      "maxDepthM": 7.6601
+    },
+    {
+      "wetAreaKm2": 76.352725,
+      "maxDepthM": 7.5916
+    },
+    {
+      "wetAreaKm2": 76.260114,
+      "maxDepthM": 7.4696
+    },
+    {
+      "wetAreaKm2": 76.064601,
+      "maxDepthM": 7.2967
+    },
+    {
+      "wetAreaKm2": 75.920539,
+      "maxDepthM": 7.0922
+    },
+    {
+      "wetAreaKm2": 75.766188,
+      "maxDepthM": 6.9667
+    },
+    {
+      "wetAreaKm2": 75.539805,
+      "maxDepthM": 6.6673
+    },
+    {
+      "wetAreaKm2": 75.436904,
+      "maxDepthM": 6.2819
+    },
+    {
+      "wetAreaKm2": 75.354583,
+      "maxDepthM": 5.8507
+    },
+    {
+      "wetAreaKm2": 75.15907,
+      "maxDepthM": 5.5258
+    },
+    {
+      "wetAreaKm2": 74.840076,
+      "maxDepthM": 5.3604
+    },
+    {
+      "wetAreaKm2": 74.613694,
+      "maxDepthM": 5.3427
+    },
+    {
+      "wetAreaKm2": 74.407891,
+      "maxDepthM": 5.2958
+    },
+    {
+      "wetAreaKm2": 74.160928,
+      "maxDepthM": 5.2281
+    },
+    {
+      "wetAreaKm2": 73.811064,
+      "maxDepthM": 5.1455
+    },
+    {
+      "wetAreaKm2": 73.49207,
+      "maxDepthM": 5.1268
+    },
+    {
+      "wetAreaKm2": 73.203947,
+      "maxDepthM": 5.1382
+    },
+    {
+      "wetAreaKm2": 72.926113,
+      "maxDepthM": 5.1277
+    },
+    {
+      "wetAreaKm2": 72.555669,
+      "maxDepthM": 5.118
+    },
+    {
+      "wetAreaKm2": 72.082323,
+      "maxDepthM": 5.1153
+    },
+    {
+      "wetAreaKm2": 71.670718,
+      "maxDepthM": 5.1126
+    },
+    {
+      "wetAreaKm2": 71.207662,
+      "maxDepthM": 5.11
+    },
+    {
+      "wetAreaKm2": 70.806347,
+      "maxDepthM": 5.1075
+    },
+    {
+      "wetAreaKm2": 70.477063,
+      "maxDepthM": 5.1051
+    },
+    {
+      "wetAreaKm2": 69.952267,
+      "maxDepthM": 5.1027
+    },
+    {
+      "wetAreaKm2": 69.489212,
+      "maxDepthM": 5.1003
+    },
+    {
+      "wetAreaKm2": 69.180508,
+      "maxDepthM": 5.0981
+    },
+    {
+      "wetAreaKm2": 68.614551,
+      "maxDepthM": 5.0959
+    },
+    {
+      "wetAreaKm2": 68.326427,
+      "maxDepthM": 5.0937
+    },
+    {
+      "wetAreaKm2": 67.955983,
+      "maxDepthM": 5.0916
+    },
+    {
+      "wetAreaKm2": 67.554668,
+      "maxDepthM": 5.0896
+    },
+    {
+      "wetAreaKm2": 67.256254,
+      "maxDepthM": 5.0876
+    },
+    {
+      "wetAreaKm2": 66.926971,
+      "maxDepthM": 5.0856
+    },
+    {
+      "wetAreaKm2": 66.556526,
+      "maxDepthM": 5.0837
+    },
+    {
+      "wetAreaKm2": 66.165501,
+      "maxDepthM": 5.0819
+    },
+    {
+      "wetAreaKm2": 65.856798,
+      "maxDepthM": 5.08
+    },
+    {
+      "wetAreaKm2": 65.27026,
+      "maxDepthM": 5.0783
+    },
+    {
+      "wetAreaKm2": 65.023297,
+      "maxDepthM": 5.0765
+    },
+    {
+      "wetAreaKm2": 64.621983,
+      "maxDepthM": 5.0749
+    },
+    {
+      "wetAreaKm2": 64.354439,
+      "maxDepthM": 5.0732
+    },
+    {
+      "wetAreaKm2": 63.922254,
+      "maxDepthM": 5.0716
+    },
+    {
+      "wetAreaKm2": 63.5621,
+      "maxDepthM": 5.07
+    },
+    {
+      "wetAreaKm2": 63.181365,
+      "maxDepthM": 5.0685
+    },
+    {
+      "wetAreaKm2": 63.078464,
+      "maxDepthM": 5.067
+    },
+    {
+      "wetAreaKm2": 62.852081,
+      "maxDepthM": 5.0655
+    },
+    {
+      "wetAreaKm2": 62.656569,
+      "maxDepthM": 5.064
+    },
+    {
+      "wetAreaKm2": 62.409606,
+      "maxDepthM": 5.0626
+    },
+    {
+      "wetAreaKm2": 62.203803,
+      "maxDepthM": 5.0612
+    },
+    {
+      "wetAreaKm2": 61.92597,
+      "maxDepthM": 5.0599
+    },
+    {
+      "wetAreaKm2": 61.720167,
+      "maxDepthM": 5.0585
+    },
+    {
+      "wetAreaKm2": 61.442334,
+      "maxDepthM": 5.0572
+    },
+    {
+      "wetAreaKm2": 61.246822,
+      "maxDepthM": 5.056
+    },
+    {
+      "wetAreaKm2": 60.948408,
+      "maxDepthM": 5.0547
+    },
+    {
+      "wetAreaKm2": 60.598544,
+      "maxDepthM": 5.0535
+    },
+    {
+      "wetAreaKm2": 60.361871,
+      "maxDepthM": 5.0523
+    },
+    {
+      "wetAreaKm2": 60.114908,
+      "maxDepthM": 5.0511
+    },
+    {
+      "wetAreaKm2": 59.960556,
+      "maxDepthM": 5.05
+    },
+    {
+      "wetAreaKm2": 59.662143,
+      "maxDepthM": 5.0488
+    },
+    {
+      "wetAreaKm2": 59.404889,
+      "maxDepthM": 5.0477
+    },
+    {
+      "wetAreaKm2": 59.168217,
+      "maxDepthM": 5.0466
+    },
+    {
+      "wetAreaKm2": 58.921254,
+      "maxDepthM": 5.0456
+    },
+    {
+      "wetAreaKm2": 58.64342,
+      "maxDepthM": 5.0445
+    },
+    {
+      "wetAreaKm2": 58.447908,
+      "maxDepthM": 5.0435
+    },
+    {
+      "wetAreaKm2": 58.242105,
+      "maxDepthM": 5.0425
+    },
+    {
+      "wetAreaKm2": 57.943692,
+      "maxDepthM": 5.0415
+    },
+    {
+      "wetAreaKm2": 57.707019,
+      "maxDepthM": 5.0405
+    },
+    {
+      "wetAreaKm2": 57.501216,
+      "maxDepthM": 5.0395
+    },
+    {
+      "wetAreaKm2": 57.315994,
+      "maxDepthM": 5.0386
+    },
+    {
+      "wetAreaKm2": 57.048451,
+      "maxDepthM": 5.0377
+    },
+    {
+      "wetAreaKm2": 56.832358,
+      "maxDepthM": 5.0368
+    },
+    {
+      "wetAreaKm2": 56.595685,
+      "maxDepthM": 5.0359
+    },
+    {
+      "wetAreaKm2": 56.348722,
+      "maxDepthM": 5.035
+    },
+    {
+      "wetAreaKm2": 56.050309,
+      "maxDepthM": 5.0341
+    },
+    {
+      "wetAreaKm2": 55.813636,
+      "maxDepthM": 5.0333
+    },
+    {
+      "wetAreaKm2": 55.690154,
+      "maxDepthM": 5.0325
+    },
+    {
+      "wetAreaKm2": 55.484352,
+      "maxDepthM": 5.0316
+    },
+    {
+      "wetAreaKm2": 55.216809,
+      "maxDepthM": 5.0308
+    },
+    {
+      "wetAreaKm2": 55.011006,
+      "maxDepthM": 5.03
+    },
+    {
+      "wetAreaKm2": 54.764043,
+      "maxDepthM": 5.0293
+    },
+    {
+      "wetAreaKm2": 54.619981,
+      "maxDepthM": 5.0285
+    },
+    {
+      "wetAreaKm2": 54.393599,
+      "maxDepthM": 5.0277
+    },
+    {
+      "wetAreaKm2": 54.146636,
+      "maxDepthM": 5.027
+    },
+    {
+      "wetAreaKm2": 53.909963,
+      "maxDepthM": 5.0263
+    },
+    {
+      "wetAreaKm2": 53.71445,
+      "maxDepthM": 5.0256
+    },
+    {
+      "wetAreaKm2": 53.518938,
+      "maxDepthM": 5.0248
+    },
+    {
+      "wetAreaKm2": 53.282265,
+      "maxDepthM": 5.0242
+    },
+    {
+      "wetAreaKm2": 53.045592,
+      "maxDepthM": 5.0235
+    },
+    {
+      "wetAreaKm2": 52.85008,
+      "maxDepthM": 5.0228
+    },
+    {
+      "wetAreaKm2": 52.654568,
+      "maxDepthM": 5.0221
+    },
+    {
+      "wetAreaKm2": 52.500216,
+      "maxDepthM": 5.0215
+    },
+    {
+      "wetAreaKm2": 52.335574,
+      "maxDepthM": 5.0208
+    },
+    {
+      "wetAreaKm2": 52.150352,
+      "maxDepthM": 5.0202
+    },
+    {
+      "wetAreaKm2": 52.05774,
+      "maxDepthM": 5.0196
+    },
+    {
+      "wetAreaKm2": 51.882808,
+      "maxDepthM": 5.0189
+    },
+    {
+      "wetAreaKm2": 51.677006,
+      "maxDepthM": 5.0183
+    },
+    {
+      "wetAreaKm2": 51.543234,
+      "maxDepthM": 5.0177
+    },
+    {
+      "wetAreaKm2": 51.378592,
+      "maxDepthM": 5.0172
+    },
+    {
+      "wetAreaKm2": 51.255111,
+      "maxDepthM": 5.0166
+    },
+    {
+      "wetAreaKm2": 51.20366,
+      "maxDepthM": 5.016
+    },
+    {
+      "wetAreaKm2": 50.987567,
+      "maxDepthM": 5.0154
+    },
+    {
+      "wetAreaKm2": 50.740604,
+      "maxDepthM": 5.0149
+    },
+    {
+      "wetAreaKm2": 50.503932,
+      "maxDepthM": 5.0143
+    },
+    {
+      "wetAreaKm2": 50.40103,
+      "maxDepthM": 5.0138
+    },
+    {
+      "wetAreaKm2": 50.277549,
+      "maxDepthM": 5.0132
+    },
+    {
+      "wetAreaKm2": 50.154067,
+      "maxDepthM": 5.0127
+    },
+    {
+      "wetAreaKm2": 50.010006,
+      "maxDepthM": 5.0122
+    },
+    {
+      "wetAreaKm2": 49.845364,
+      "maxDepthM": 5.0117
+    },
+    {
+      "wetAreaKm2": 49.711592,
+      "maxDepthM": 5.0112
+    },
+    {
+      "wetAreaKm2": 49.660141,
+      "maxDepthM": 5.0107
+    },
+    {
+      "wetAreaKm2": 49.649851,
+      "maxDepthM": 5.0102
+    },
+    {
+      "wetAreaKm2": 49.485209,
+      "maxDepthM": 5.0097
+    },
+    {
+      "wetAreaKm2": 49.372018,
+      "maxDepthM": 5.0092
+    },
+    {
+      "wetAreaKm2": 49.299987,
+      "maxDepthM": 5.0088
+    },
+    {
+      "wetAreaKm2": 49.186796,
+      "maxDepthM": 5.0083
+    },
+    {
+      "wetAreaKm2": 49.073604,
+      "maxDepthM": 5.0078
+    },
+    {
+      "wetAreaKm2": 48.888382,
+      "maxDepthM": 5.0074
+    },
+    {
+      "wetAreaKm2": 48.775191,
+      "maxDepthM": 5.0069
+    },
+    {
+      "wetAreaKm2": 48.610549,
+      "maxDepthM": 5.0065
+    },
+    {
+      "wetAreaKm2": 48.517938,
+      "maxDepthM": 5.006
+    },
+    {
+      "wetAreaKm2": 48.425326,
+      "maxDepthM": 5.0056
+    },
+    {
+      "wetAreaKm2": 48.343005,
+      "maxDepthM": 5.0052
+    },
+    {
+      "wetAreaKm2": 48.250394,
+      "maxDepthM": 5.0048
+    },
+    {
+      "wetAreaKm2": 48.188654,
+      "maxDepthM": 5.0043
+    },
+    {
+      "wetAreaKm2": 48.116623,
+      "maxDepthM": 5.0039
+    },
+    {
+      "wetAreaKm2": 48.013721,
+      "maxDepthM": 5.0035
+    },
+    {
+      "wetAreaKm2": 47.91082,
+      "maxDepthM": 5.0031
+    },
+    {
+      "wetAreaKm2": 47.86966,
+      "maxDepthM": 5.0027
+    },
+    {
+      "wetAreaKm2": 47.735888,
+      "maxDepthM": 5.0023
+    },
+    {
+      "wetAreaKm2": 47.735888,
+      "maxDepthM": 5.002
+    },
+    {
+      "wetAreaKm2": 47.694728,
+      "maxDepthM": 5.0016
+    },
+    {
+      "wetAreaKm2": 47.643277,
+      "maxDepthM": 5.0012
+    },
+    {
+      "wetAreaKm2": 47.674147,
+      "maxDepthM": 5.0008
+    },
+    {
+      "wetAreaKm2": 47.632987,
+      "maxDepthM": 5.0005
+    },
+    {
+      "wetAreaKm2": 47.591826,
+      "maxDepthM": 5.0001
+    },
+    {
+      "wetAreaKm2": 47.499215,
+      "maxDepthM": 4.9997
+    },
+    {
+      "wetAreaKm2": 47.509505,
+      "maxDepthM": 4.9994
+    },
+    {
+      "wetAreaKm2": 47.550666,
+      "maxDepthM": 4.999
+    },
+    {
+      "wetAreaKm2": 47.519795,
+      "maxDepthM": 4.9987
+    },
+    {
+      "wetAreaKm2": 47.427184,
+      "maxDepthM": 4.9983
+    },
+    {
+      "wetAreaKm2": 47.303703,
+      "maxDepthM": 4.998
+    },
+    {
+      "wetAreaKm2": 47.252252,
+      "maxDepthM": 4.9977
+    },
+    {
+      "wetAreaKm2": 47.231672,
+      "maxDepthM": 4.9973
+    },
+    {
+      "wetAreaKm2": 47.211092,
+      "maxDepthM": 4.997
+    },
+    {
+      "wetAreaKm2": 47.08761,
+      "maxDepthM": 4.9967
+    },
+    {
+      "wetAreaKm2": 46.974419,
+      "maxDepthM": 4.9963
+    },
+    {
+      "wetAreaKm2": 46.922968,
+      "maxDepthM": 4.996
+    },
+    {
+      "wetAreaKm2": 46.902388,
+      "maxDepthM": 4.9957
+    },
+    {
+      "wetAreaKm2": 46.850937,
+      "maxDepthM": 4.9954
+    },
+    {
+      "wetAreaKm2": 46.809777,
+      "maxDepthM": 4.9951
+    },
+    {
+      "wetAreaKm2": 46.789197,
+      "maxDepthM": 4.9948
+    },
+    {
+      "wetAreaKm2": 46.686295,
+      "maxDepthM": 4.9945
+    },
+    {
+      "wetAreaKm2": 46.583394,
+      "maxDepthM": 4.9942
+    },
+    {
+      "wetAreaKm2": 46.542234,
+      "maxDepthM": 4.9939
+    },
+    {
+      "wetAreaKm2": 46.429042,
+      "maxDepthM": 4.9936
+    },
+    {
+      "wetAreaKm2": 46.377592,
+      "maxDepthM": 4.9933
+    },
+    {
+      "wetAreaKm2": 46.25411,
+      "maxDepthM": 4.993
+    },
+    {
+      "wetAreaKm2": 46.192369,
+      "maxDepthM": 4.9927
+    },
+    {
+      "wetAreaKm2": 46.140919,
+      "maxDepthM": 4.9924
+    },
+    {
+      "wetAreaKm2": 46.079178,
+      "maxDepthM": 4.9922
+    },
+    {
+      "wetAreaKm2": 45.965987,
+      "maxDepthM": 4.9919
+    },
+    {
+      "wetAreaKm2": 45.893956,
+      "maxDepthM": 4.9916
+    },
+    {
+      "wetAreaKm2": 45.832215,
+      "maxDepthM": 4.9913
+    },
+    {
+      "wetAreaKm2": 45.770474,
+      "maxDepthM": 4.9911
+    },
+    {
+      "wetAreaKm2": 45.657283,
+      "maxDepthM": 4.9908
+    },
+    {
+      "wetAreaKm2": 45.544092,
+      "maxDepthM": 4.9906
+    },
+    {
+      "wetAreaKm2": 45.461771,
+      "maxDepthM": 4.9903
+    },
+    {
+      "wetAreaKm2": 45.38974,
+      "maxDepthM": 4.99
+    },
+    {
+      "wetAreaKm2": 45.276548,
+      "maxDepthM": 4.9898
+    },
+    {
+      "wetAreaKm2": 45.245678,
+      "maxDepthM": 4.9895
+    },
+    {
+      "wetAreaKm2": 45.101616,
+      "maxDepthM": 4.9893
+    },
+    {
+      "wetAreaKm2": 45.009005,
+      "maxDepthM": 4.989
+    },
+    {
+      "wetAreaKm2": 44.936974,
+      "maxDepthM": 4.9888
+    },
+    {
+      "wetAreaKm2": 44.854653,
+      "maxDepthM": 4.9885
+    },
+    {
+      "wetAreaKm2": 44.792912,
+      "maxDepthM": 4.9883
+    },
+    {
+      "wetAreaKm2": 44.792912,
+      "maxDepthM": 4.9881
+    },
+    {
+      "wetAreaKm2": 44.659141,
+      "maxDepthM": 4.9878
+    },
+    {
+      "wetAreaKm2": 44.545949,
+      "maxDepthM": 4.9876
+    },
+    {
+      "wetAreaKm2": 44.504789,
+      "maxDepthM": 4.9873
+    },
+    {
+      "wetAreaKm2": 44.443048,
+      "maxDepthM": 4.9871
+    },
+    {
+      "wetAreaKm2": 44.401888,
+      "maxDepthM": 4.9869
+    },
+    {
+      "wetAreaKm2": 44.309277,
+      "maxDepthM": 4.9867
+    },
+    {
+      "wetAreaKm2": 44.216665,
+      "maxDepthM": 4.9864
+    },
+    {
+      "wetAreaKm2": 44.154925,
+      "maxDepthM": 4.9862
+    },
+    {
+      "wetAreaKm2": 44.082894,
+      "maxDepthM": 4.986
+    },
+    {
+      "wetAreaKm2": 43.959412,
+      "maxDepthM": 4.9858
+    },
+    {
+      "wetAreaKm2": 43.856511,
+      "maxDepthM": 4.9856
+    },
+    {
+      "wetAreaKm2": 43.815351,
+      "maxDepthM": 4.9853
+    },
+    {
+      "wetAreaKm2": 43.77419,
+      "maxDepthM": 4.9851
+    },
+    {
+      "wetAreaKm2": 43.681579,
+      "maxDepthM": 4.9849
+    },
+    {
+      "wetAreaKm2": 43.630128,
+      "maxDepthM": 4.9847
+    },
+    {
+      "wetAreaKm2": 43.496357,
+      "maxDepthM": 4.9845
+    },
+    {
+      "wetAreaKm2": 43.444906,
+      "maxDepthM": 4.9843
+    },
+    {
+      "wetAreaKm2": 43.393456,
+      "maxDepthM": 4.9841
+    },
+    {
+      "wetAreaKm2": 43.362585,
+      "maxDepthM": 4.9839
+    },
+    {
+      "wetAreaKm2": 43.269974,
+      "maxDepthM": 4.9837
+    },
+    {
+      "wetAreaKm2": 43.197943,
+      "maxDepthM": 4.9835
+    },
+    {
+      "wetAreaKm2": 43.105332,
+      "maxDepthM": 4.9833
+    },
+    {
+      "wetAreaKm2": 43.074462,
+      "maxDepthM": 4.9831
+    },
+    {
+      "wetAreaKm2": 43.023011,
+      "maxDepthM": 4.9829
+    },
+    {
+      "wetAreaKm2": 42.981851,
+      "maxDepthM": 4.9827
+    },
+    {
+      "wetAreaKm2": 42.92011,
+      "maxDepthM": 4.9825
+    },
+    {
+      "wetAreaKm2": 42.868659,
+      "maxDepthM": 4.9823
+    },
+    {
+      "wetAreaKm2": 42.817209,
+      "maxDepthM": 4.9821
+    },
+    {
+      "wetAreaKm2": 42.796628,
+      "maxDepthM": 4.9819
+    },
+    {
+      "wetAreaKm2": 42.796628,
+      "maxDepthM": 4.9817
+    },
+    {
+      "wetAreaKm2": 42.704017,
+      "maxDepthM": 4.9815
+    },
+    {
+      "wetAreaKm2": 42.642276,
+      "maxDepthM": 4.9813
+    },
+    {
+      "wetAreaKm2": 42.580536,
+      "maxDepthM": 4.9812
+    },
+    {
+      "wetAreaKm2": 42.539375,
+      "maxDepthM": 4.981
+    },
+    {
+      "wetAreaKm2": 42.529085,
+      "maxDepthM": 4.9808
+    },
+    {
+      "wetAreaKm2": 42.508505,
+      "maxDepthM": 4.9806
+    },
+    {
+      "wetAreaKm2": 42.467344,
+      "maxDepthM": 4.9804
+    },
+    {
+      "wetAreaKm2": 42.426184,
+      "maxDepthM": 4.9802
+    },
+    {
+      "wetAreaKm2": 42.343863,
+      "maxDepthM": 4.9801
+    },
+    {
+      "wetAreaKm2": 42.282122,
+      "maxDepthM": 4.9799
+    },
+    {
+      "wetAreaKm2": 42.210091,
+      "maxDepthM": 4.9797
+    },
+    {
+      "wetAreaKm2": 42.12777,
+      "maxDepthM": 4.9795
+    }
+  ],
+  "files": {
+    "sea": {
+      "file": "sea.i16.gz",
+      "sha256": "012c26e962fc321a7f8497157f73bdf7f4cda4d400b39fa415a0563fd2f5de36"
+    },
+    "mask": {
+      "file": "mask.u8.gz",
+      "sha256": "19f940a143aed3d9bbdf902dcfa2800c57c84d9a7f93c8b4018ff6af2c0ec715"
+    },
+    "indices": {
+      "file": "indices.u32.gz",
+      "sha256": "e33cf8e31a1ba61ec0f42badccf7f243fbdbd4a484f5be11f03249affe19440d"
+    },
+    "depth": {
+      "file": "depth.u16.gz",
+      "sha256": "e5593a4127382eadddc6cfc30f3416bb27cdef3f055a50b48b1d5c67e78f5d06"
+    },
+    "load": {
+      "file": "load-threshold.u16.gz",
+      "sha256": "a78a724967ca3f463136eaf374b5a345baa87d46853b7a8f1dae5c496c31d0b3"
+    },
+    "beachIds": {
+      "file": "beach.u32.gz",
+      "sha256": "02c2379b704bd820b834e6bcaa1e93b6230292d96b5582dbfed70d11cb290254"
+    },
+    "beachDepth": {
+      "file": "beach-depth.u16.gz",
+      "sha256": "d1cd92044503508f4381092e650a377f98e7bbc96975396fb74a0b5e6c190ef3"
+    },
+    "beachBed": {
+      "file": "beach-bed.u16.gz",
+      "sha256": "5b153cd1336df0be6ec582d19bdfa210c375765b40dd7356acbcb0e838d5a012"
+    },
+    "seaFlow": {
+      "file": "sea-flow.i8.gz",
+      "sha256": "a50bb1c9ba478a62aec46f27447604baeddbae26a517f08f8581b48e6f9b71a3"
+    },
+    "outer": {
+      "file": "outer.i16.gz",
+      "sha256": "681967782bdbb19b43e7d2ca85fbe314351504e321d5f4cd3a80d2eca0b213f1"
+    },
+    "elevation": {
+      "file": "elevation.f16.gz",
+      "sha256": "344f16c326d85b7548510d37450f36f8c141fb76d8cba97766883a14a7391a13"
+    },
+    "arrival": {
+      "file": "arrival.u16.gz",
+      "sha256": "cc55ae70dc5b5ca0c146285cdb9ef5c6470a988490cc7d72362a26851bf5bab5"
+    },
+    "fineIds": {
+      "file": "fine.u32.gz",
+      "sha256": "95f3ef15c893199deee545852279a643040b9a917208fdd4c2cbaf805b756497"
+    },
+    "fineEta": {
+      "file": "fine-eta.i16.gz",
+      "sha256": "33ec4b9473729c4747522e2e1b9e62d1fb889b7eadd1b7bea75d1d39e265c52f"
+    }
+  },
+  "beachCount": 86949,
+  "scenario": {
+    "name": "Lombok · Mw 9.3 parametric Okada mega-tsunami",
+    "hypothetical": true,
+    "initialLevelM": 0,
+    "method": "Nonlinear 2-D shallow-water finite-volume propagation initialized from the Okada vertical displacement field.",
+    "source": {
+      "kind": "parametric-okada-fault",
+      "epicenter": [
+        116.28,
+        -9.55
+      ],
+      "faultPolygon": [
+        [
+          114.367140130642,
+          -10.158408813794036
+        ],
+        [
+          114.367140130642,
+          -8.941591186205965
+        ],
+        [
+          118.192859869358,
+          -8.941591186205965
+        ],
+        [
+          118.192859869358,
+          -10.158408813794036
+        ]
+      ],
+      "fault": {
+        "strikeDeg": 270.0,
+        "dipDeg": 15.0,
+        "requestedDipDeg": 15.0,
+        "rakeDeg": 90.0,
+        "lengthKm": 420.0,
+        "widthKm": 140.0,
+        "slipM": 29.815541408959536,
+        "topDepthKm": 5.0,
+        "bottomDepthKm": 41.2346663143529,
+        "cornersLonLatDepthM": [
+          [
+            114.367140130642,
+            -10.158408813794036,
+            5000.0
+          ],
+          [
+            114.367140130642,
+            -8.941591186205965,
+            41234.6663143529
+          ],
+          [
+            118.192859869358,
+            -8.941591186205965,
+            41234.6663143529
+          ],
+          [
+            118.192859869358,
+            -10.158408813794036,
+            5000.0
+          ]
+        ],
+        "centroidLonLatDepthM": [
+          116.28,
+          -9.55,
+          23117.33315717645
+        ],
+        "geometryReference": "Centro del piano proiettato in superficie, profondità riferita al bordo superiore",
+        "rigidityGPa": 64.0,
+        "momentNm": 1.1220184543019653e+23,
+        "momentMagnitude": 9.3,
+        "mode": "magnitude",
+        "requestedMagnitude": 9.3,
+        "requestedSlipM": null
+      },
+      "limits": {
+        "longitude": [
+          114.0,
+          121.0
+        ],
+        "latitude": [
+          -13.0,
+          -7.0
+        ],
+        "magnitude": [
+          6.0,
+          9.3
+        ],
+        "lengthKm": [
+          10.0,
+          500.0
+        ],
+        "widthKm": [
+          5.0,
+          200.0
+        ],
+        "topDepthKm": [
+          0.5,
+          80.0
+        ],
+        "strikeDeg": [
+          0.0,
+          360.0
+        ],
+        "dipDeg": [
+          5.0,
+          90.0
+        ],
+        "rakeDeg": [
+          -180.0,
+          180.0
+        ],
+        "slipM": [
+          0.01,
+          50.0
+        ]
+      },
+      "initialCondition": "Deformazione verticale Okada istantanea, velocità iniziale nulla, fondale fisso.",
+      "bounds": [
+        115.72,
+        -9.095,
+        116.82,
+        -8.14
+      ],
+      "request": {
+        "mode": "magnitude",
+        "longitude": 116.28,
+        "latitude": -9.55,
+        "magnitude": 9.3,
+        "lengthKm": 420,
+        "widthKm": 140,
+        "topDepthKm": 5,
+        "strikeDeg": 270,
+        "dipDeg": 15,
+        "rakeDeg": 90
+      },
+      "marineDisplacementM": [
+        -5.31229305267334,
+        -0.9650168418884277
+      ],
+      "initialDryMarineCells": 43244
+    },
+    "description": "Hypothetical educational stress scenario; not a forecast or site-specific hazard estimate."
+  },
+  "seaGrid": {
+    "width": 300,
+    "height": 260,
+    "scaleM": 0.01,
+    "sentinel": -32768,
+    "aggregation": "mean eta=h+bed over wet sea cells (h>0.001 m) in each 4x4 block",
+    "velocity": "wet marine mean, int8 east/south pairs, 0.125 m/s, same frame order, zero for missing cells"
+  },
+  "depthGrid": {
+    "thresholdM": 0.05,
+    "units": "cm",
+    "layout": "frame-major; columns follow indices.u32",
+    "dryValue": 0
+  },
+  "indicesGrid": {
+    "dtype": "uint32-le",
+    "layout": "flat row-major pixel ids; Lombok cells (mask=1) ever reaching h>=0.05 m"
+  },
+  "loadGrid": {
+    "dtype": "uint16-le",
+    "units": "seconds",
+    "neverReached": 65535,
+    "appliesTo": "mask=1 cells independent of depth indices"
+  },
+  "beachGrid": {
+    "idsDtype": "uint32-le",
+    "depthDtype": "uint16-le",
+    "units": "cm",
+    "layout": "beach-depth frame-major; columns follow beach.u32",
+    "cellRule": "all mask=0 cells with bed>=-20 m, ids in flat row-major order",
+    "dryValue": 0,
+    "bed": "positive depth below datum, uint16-le cm, static, same ids"
+  },
+  "outerGrid": {
+    "width": 320,
+    "height": 280,
+    "bounds": [
+      112.0,
+      -13.5,
+      120.0,
+      -6.5
+    ],
+    "stepS": 20,
+    "frames": 361,
+    "scaleM": 0.01,
+    "sentinel": -32768
+  },
+  "grid": {
+    "crs": "EPSG:4326",
+    "rowOrder": "north-to-south",
+    "cellRegistration": "pixel",
+    "dxM": 100.77797540149,
+    "dyM": 102.10687975534,
+    "bedSource": {
+      "crs": "EPSG:4326",
+      "bounds": [
+        115.72,
+        -9.095,
+        116.82,
+        -8.14
+      ],
+      "bounds_order": [
+        "west",
+        "south",
+        "east",
+        "north"
+      ],
+      "width": 1200,
+      "height": 1040,
+      "registration": "cell centers; north-to-south rows, west-to-east columns (row-major)",
+      "bed": {
+        "file": "bed.f32",
+        "dtype": "little-endian float32",
+        "units": "m",
+        "vertical_datum": "EGM2008",
+        "land_positive_sea_negative": true,
+        "statistics": {
+          "min_m": -2064.6533203125,
+          "max_m": 3681.838134765625,
+          "mean_m": -222.5280303955078
+        }
+      },
+      "mask": {
+        "file": "mask.u8",
+        "dtype": "uint8",
+        "values": {
+          "0": "ocean",
+          "1": "main Lombok component",
+          "2": "other land"
+        }
+      },
+      "sources": [
+        {
+          "name": "NOAA NCEI ETOPO 2022 15 arc-second Global Relief Model",
+          "file": "geo/.cache/etopo.tif",
+          "doi": "https://doi.org/10.25921/fd45-gt74"
+        },
+        {
+          "name": "Copernicus DEM GLO-30 DSM",
+          "files": [
+            "geo/.cache/Copernicus_DSM_COG_10_S09_00_E115_00_DEM.tif",
+            "geo/.cache/Copernicus_DSM_COG_10_S09_00_E116_00_DEM.tif",
+            "geo/.cache/Copernicus_DSM_COG_10_S10_00_E116_00_DEM.tif"
+          ],
+          "url": "https://registry.opendata.aws/copernicus-dem/"
+        },
+        {
+          "name": "ESA WorldCover 2021 v200",
+          "url": "https://doi.org/10.5281/zenodo.7254221",
+          "files": [
+            "geo/.cache/ESA_WorldCover_10m_2021_v200_S09E114_Map.tif",
+            "geo/.cache/ESA_WorldCover_10m_2021_v200_S12E114_Map.tif"
+          ]
+        }
+      ],
+      "choices": [
+        "Nearest WorldCover class 80 connected to the domain boundaries defines water. Missing classes use DSM > 1 m or ETOPO > 0 m for land. Land heights use nonnegative DSM, falling back to ETOPO.",
+        "Only water connected to the grid boundary is ocean; closed inland water holes are dry land. Main component is selected from an interior Lombok seed cell.",
+        "Marine ETOPO samples >= -2 m use the nearest marine anchor below -2 m multiplied by distance to land divided by 1000 m, clipped to [0.02,1]."
+      ],
+      "diagnostics": {
+        "ramp_m": 1000.0,
+        "cover_missing_cells": 195,
+        "dsm_missing_main_cells": 0,
+        "repaired_sea_cells": 44411,
+        "dsm_sources_found": 3,
+        "dsm_valid_cells": 1216280,
+        "land_cells": 474083,
+        "main_component_cells": 442480,
+        "components": 75,
+        "missing_ocean_fallback_cells": 0,
+        "land_zero_cells": 25,
+        "etopo_missing_cells": 0,
+        "main_island_area_km2_approx": 4553.1803476954665
+      },
+      "limitations": [
+        "DSM is 30 m class product, resampled to the requested grid; it is not a bare-earth DTM.",
+        "Nearshore ramp is a documented numerical repair, not higher-resolution sounding data."
+      ]
+    },
+    "solver": {
+      "width": 1200,
+      "height": 1040,
+      "dxM": 100.77797540149,
+      "dyM": 102.10687975534,
+      "durationS": 7200,
+      "stepS": 20,
+      "amplitudeM": 0,
+      "maxCfl": 0.83453782022096,
+      "maxVelocityComponentMps": 13.614468865309,
+      "initialVolumeM3": 4756279006746.3,
+      "netBoundaryInflowM3": 22687738956.585,
+      "relativeVolumeResidual": -5.9540287420828e-16,
+      "maxRelativeVolumeResidual": 7.739330659823e-14,
+      "iterations": 24480,
+      "loadThresholdNPerM": 25000,
+      "landWetThresholdM": 0.05,
+      "dryToleranceM": 0.001,
+      "manningSea": 0.025,
+      "manningLand": 0.045
+    },
+    "outerBedSource": {
+      "width": 960,
+      "height": 840,
+      "bounds": [
+        112.0,
+        -13.5,
+        120.0,
+        -6.5
+      ],
+      "source": "NOAA ETOPO 2022 15 arcsec averaged to 30 arcsec",
+      "resolution": "ETOPO 2022 15 arc-seconds averaged to the 30 arc-second solver grid"
+    },
+    "outerSolver": {
+      "width": 960,
+      "height": 840,
+      "dxM": 912.54688212654,
+      "dyM": 926.62438870466,
+      "durationS": 7200,
+      "stepS": 20,
+      "amplitudeM": 0,
+      "maxCfl": 0.83362849139859,
+      "maxVelocityComponentMps": 6.1937432000054,
+      "initialVolumeM3": 1976360625497400.0,
+      "netBoundaryInflowM3": -210940812856.43,
+      "relativeVolumeResidual": 2.5291065187748e-14,
+      "maxRelativeVolumeResidual": 5.8240600030453e-14,
+      "iterations": 5040,
+      "loadThresholdNPerM": 25000,
+      "landWetThresholdM": 0.05,
+      "dryToleranceM": 0.001,
+      "manningSea": 0.025,
+      "manningLand": 0.045
+    }
+  },
+  "limits": [
+    "Sea elevation is averaged over wet sea cells; sentinel means no wet sea cell.",
+    "Inner depth and threshold outputs depend on the supplied bathymetry and shallow-water model.",
+    "The threshold field is an illustrative first-threshold proxy, not a structural damage prediction."
+  ],
+  "outer": {
+    "file": "outer.i16.gz",
+    "sha256": "681967782bdbb19b43e7d2ca85fbe314351504e321d5f4cd3a80d2eca0b213f1"
+  },
+  "surfaceGrid": {
+    "fineCount": 27531,
+    "elevation": "float16-le bed elevation in m relative to still water",
+    "arrival": "uint16-le, 1/8 s, 65535 never. First upward crossing linearly interpolated between saved depth frames",
+    "landThresholdM": 0.05,
+    "marineEtaThresholdM": 0.6,
+    "arrivalStepS": 20,
+    "fineIds": "uint32-le flat cell id, sea within 20 four-connected cells of Lombok, excluding existing beach ids",
+    "fineEta": "int16-le cm of signed surface elevation, frame-major, -32768 when depth < 5 cm"
+  }
+}

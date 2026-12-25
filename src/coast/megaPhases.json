@@ -1,0 +1,78 @@
+{
+  "stepS": 20,
+  "durationS": 7200,
+  "criteria": {
+    "drawdown": "lowest signed h+z on wet marine cells before local land arrival, within 5 km",
+    "arrival": "first of two consecutive frames with land depth >= 0.05 m within 5 km",
+    "retreat": "first post-peak frame with wet area <=70% of peak and mean flow >0.5 mm/s along local outward shoreline normals, if peak >=10 cells",
+    "wetDepthM": 0.05,
+    "retreatAreaFraction": 0.7
+  },
+  "sites": {
+    "kuta": {
+      "lon": 116.2797,
+      "lat": -8.893,
+      "drawdown": 0,
+      "arrival": 580,
+      "retreat": 2160,
+      "diagnostics": {
+        "minEtaM": -5.115934371948242,
+        "peakWetCells": 883,
+        "peakTimeS": 1300,
+        "retreatOutwardVelocityMmS": 698.6669664741995
+      }
+    },
+    "ampenan": {
+      "lon": 116.0743,
+      "lat": -8.57085,
+      "drawdown": 240,
+      "arrival": 1420,
+      "retreat": 3380,
+      "diagnostics": {
+        "minEtaM": -3.7628087997436523,
+        "peakWetCells": 728,
+        "peakTimeS": 2160,
+        "retreatOutwardVelocityMmS": 466.9988713727188
+      }
+    },
+    "labuhan": {
+      "lon": 116.6641926,
+      "lat": -8.5021693,
+      "drawdown": 520,
+      "arrival": 2060,
+      "retreat": 3580,
+      "diagnostics": {
+        "minEtaM": -3.3142650723457336,
+        "peakWetCells": 392,
+        "peakTimeS": 2900,
+        "retreatOutwardVelocityMmS": 195.42527928452034
+      }
+    },
+    "tanjung": {
+      "lon": 116.1584128,
+      "lat": -8.3553822,
+      "drawdown": 0,
+      "arrival": 2360,
+      "retreat": null,
+      "diagnostics": {
+        "minEtaM": -1.8044157028198242,
+        "peakWetCells": 2,
+        "peakTimeS": 2420,
+        "retreatOutwardVelocityMmS": null
+      }
+    },
+    "lembar": {
+      "lon": 116.0745585,
+      "lat": -8.7267571,
+      "drawdown": 0,
+      "arrival": 1720,
+      "retreat": 5000,
+      "diagnostics": {
+        "minEtaM": -5.016702651977539,
+        "peakWetCells": 730,
+        "peakTimeS": 2840,
+        "retreatOutwardVelocityMmS": 15.002328456615233
+      }
+    }
+  }
+}

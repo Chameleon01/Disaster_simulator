@@ -1,0 +1,263 @@
+{
+  "schemaVersion": 1,
+  "event": "Synthetic four-sided forcing, 8 m reference. Educational sensitivity test.",
+  "landWetThresholdM": 0.05,
+  "stepS": 20,
+  "definitions": [
+    "Main island only. Wet area uses full cell area at h >= 0.05 m.",
+    "First arrival and simultaneous area are sampled at 20 s intervals. Other maxima, footprint and loads use all internal steps unless labelled sample.",
+    "maxWettedBedM is the maximum initially terrestrial DSM elevation wetted, distinct from water depth.",
+    "Sectors are nearest cardinal directions from 116.30 E, 8.55 S in the local tangent plane.",
+    "Load is an illustrative drag threshold at 25 kN/m. No building fragility calibration.",
+    "Differences are 100 times (alternative / nominal minus 1). They are not uncertainty bounds."
+  ],
+  "results": {
+    "nominal": {
+      "width": 1200,
+      "height": 1040,
+      "dxM": 100.77797540149,
+      "dyM": 102.10687975534,
+      "rampM": 1000.0,
+      "steps": 8160,
+      "maxCfl": 0.83454491195709,
+      "maxRelativeVolumeResidual": 1.1994160325782e-13,
+      "landKm2": 4553.1743,
+      "sampledWetCells": 20877,
+      "everWetCells": 20883,
+      "peakSampleDepthM": 36.2928,
+      "peakDepthSampleS": 820,
+      "island": {
+        "firstWetSampleS": 480,
+        "maxSimultaneousSampleKm2": 158.293,
+        "maxAreaSampleS": 1600,
+        "finalWetKm2": 124.0372,
+        "everWetKm2": 214.8887,
+        "maxLandDepthM": 36.4098,
+        "maxWettedBedM": 54.2995,
+        "loadCells": 12214,
+        "loadAreaKm2": 125.6836,
+        "firstLoadS": 495
+      },
+      "sectors": {
+        "N": {
+          "firstWetSampleS": 480,
+          "maxSimultaneousSampleKm2": 24.9844,
+          "maxAreaSampleS": 940,
+          "finalWetKm2": 10.0637,
+          "everWetKm2": 30.4073,
+          "maxLandDepthM": 18.3516,
+          "maxWettedBedM": 24.3668,
+          "loadCells": 1838,
+          "loadAreaKm2": 18.9132,
+          "firstLoadS": 495
+        },
+        "E": {
+          "firstWetSampleS": 540,
+          "maxSimultaneousSampleKm2": 25.5504,
+          "maxAreaSampleS": 1140,
+          "finalWetKm2": 15.6719,
+          "everWetKm2": 34.3484,
+          "maxLandDepthM": 25.882,
+          "maxWettedBedM": 32.3457,
+          "loadCells": 1793,
+          "loadAreaKm2": 18.4502,
+          "firstLoadS": 563
+        },
+        "S": {
+          "firstWetSampleS": 580,
+          "maxSimultaneousSampleKm2": 54.9287,
+          "maxAreaSampleS": 1560,
+          "finalWetKm2": 45.0502,
+          "everWetKm2": 74.6137,
+          "maxLandDepthM": 36.4098,
+          "maxWettedBedM": 41.1825,
+          "loadCells": 4450,
+          "loadAreaKm2": 45.7911,
+          "firstLoadS": 569
+        },
+        "W": {
+          "firstWetSampleS": 520,
+          "maxSimultaneousSampleKm2": 62.7801,
+          "maxAreaSampleS": 1640,
+          "finalWetKm2": 53.2514,
+          "everWetKm2": 75.5192,
+          "maxLandDepthM": 36.294,
+          "maxWettedBedM": 54.2995,
+          "loadCells": 4133,
+          "loadAreaKm2": 42.5291,
+          "firstLoadS": 541
+        }
+      }
+    },
+    "coarse": {
+      "width": 600,
+      "height": 520,
+      "dxM": 201.55595080297,
+      "dyM": 204.21375951068,
+      "rampM": 1000.0,
+      "steps": 4080,
+      "maxCfl": 0.83455615225259,
+      "maxRelativeVolumeResidual": 5.4838590961565e-14,
+      "landKm2": 4553.7917,
+      "sampledWetCells": 4674,
+      "everWetCells": 4674,
+      "peakSampleDepthM": 31.8717,
+      "peakDepthSampleS": 840,
+      "island": {
+        "firstWetSampleS": 480,
+        "maxSimultaneousSampleKm2": 151.9646,
+        "maxAreaSampleS": 1600,
+        "finalWetKm2": 114.7966,
+        "everWetKm2": 192.3842,
+        "maxLandDepthM": 31.9225,
+        "maxWettedBedM": 43.6863,
+        "loadCells": 2476,
+        "loadAreaKm2": 101.9134,
+        "firstLoadS": 522
+      },
+      "sectors": {
+        "N": {
+          "firstWetSampleS": 480,
+          "maxSimultaneousSampleKm2": 27.1659,
+          "maxAreaSampleS": 980,
+          "finalWetKm2": 10.0843,
+          "everWetKm2": 28.9358,
+          "maxLandDepthM": 16.1155,
+          "maxWettedBedM": 21.6152,
+          "loadCells": 398,
+          "loadAreaKm2": 16.3819,
+          "firstLoadS": 522
+        },
+        "E": {
+          "firstWetSampleS": 560,
+          "maxSimultaneousSampleKm2": 24.4905,
+          "maxAreaSampleS": 1220,
+          "finalWetKm2": 13.4183,
+          "everWetKm2": 29.3886,
+          "maxLandDepthM": 22.7244,
+          "maxWettedBedM": 26.2653,
+          "loadCells": 323,
+          "loadAreaKm2": 13.2948,
+          "firstLoadS": 585
+        },
+        "S": {
+          "firstWetSampleS": 600,
+          "maxSimultaneousSampleKm2": 51.9034,
+          "maxAreaSampleS": 1600,
+          "finalWetKm2": 40.1726,
+          "everWetKm2": 65.4452,
+          "maxLandDepthM": 25.7898,
+          "maxWettedBedM": 31.6363,
+          "loadCells": 939,
+          "loadAreaKm2": 38.6497,
+          "firstLoadS": 605
+        },
+        "W": {
+          "firstWetSampleS": 540,
+          "maxSimultaneousSampleKm2": 60.4648,
+          "maxAreaSampleS": 1760,
+          "finalWetKm2": 51.1213,
+          "everWetKm2": 68.6146,
+          "maxLandDepthM": 31.9225,
+          "maxWettedBedM": 43.6863,
+          "loadCells": 816,
+          "loadAreaKm2": 33.587,
+          "firstLoadS": 568
+        }
+      }
+    },
+    "shelf": {
+      "width": 1200,
+      "height": 1040,
+      "dxM": 100.77797540149,
+      "dyM": 102.10687975534,
+      "rampM": 2000.0,
+      "steps": 8160,
+      "maxCfl": 0.83454491195709,
+      "maxRelativeVolumeResidual": 1.2007833043067e-13,
+      "landKm2": 4553.1743,
+      "sampledWetCells": 20483,
+      "everWetCells": 20485,
+      "peakSampleDepthM": 35.8387,
+      "peakDepthSampleS": 820,
+      "island": {
+        "firstWetSampleS": 480,
+        "maxSimultaneousSampleKm2": 155.5147,
+        "maxAreaSampleS": 1600,
+        "finalWetKm2": 122.3907,
+        "everWetKm2": 210.7932,
+        "maxLandDepthM": 35.8388,
+        "maxWettedBedM": 54.2995,
+        "loadCells": 11897,
+        "loadAreaKm2": 122.4216,
+        "firstLoadS": 495
+      },
+      "sectors": {
+        "N": {
+          "firstWetSampleS": 480,
+          "maxSimultaneousSampleKm2": 24.8301,
+          "maxAreaSampleS": 940,
+          "finalWetKm2": 10.0535,
+          "everWetKm2": 30.2015,
+          "maxLandDepthM": 18.2883,
+          "maxWettedBedM": 24.3668,
+          "loadCells": 1820,
+          "loadAreaKm2": 18.728,
+          "firstLoadS": 495
+        },
+        "E": {
+          "firstWetSampleS": 540,
+          "maxSimultaneousSampleKm2": 25.2417,
+          "maxAreaSampleS": 1080,
+          "finalWetKm2": 15.6513,
+          "everWetKm2": 33.9163,
+          "maxLandDepthM": 25.4563,
+          "maxWettedBedM": 32.3457,
+          "loadCells": 1743,
+          "loadAreaKm2": 17.9357,
+          "firstLoadS": 563
+        },
+        "S": {
+          "firstWetSampleS": 580,
+          "maxSimultaneousSampleKm2": 53.2926,
+          "maxAreaSampleS": 1560,
+          "finalWetKm2": 43.8051,
+          "everWetKm2": 72.1132,
+          "maxLandDepthM": 35.7471,
+          "maxWettedBedM": 40.5308,
+          "loadCells": 4294,
+          "loadAreaKm2": 44.1858,
+          "firstLoadS": 570
+        },
+        "W": {
+          "firstWetSampleS": 520,
+          "maxSimultaneousSampleKm2": 62.1421,
+          "maxAreaSampleS": 1620,
+          "finalWetKm2": 52.881,
+          "everWetKm2": 74.5622,
+          "maxLandDepthM": 35.8388,
+          "maxWettedBedM": 54.2995,
+          "loadCells": 4040,
+          "loadAreaKm2": 41.5721,
+          "firstLoadS": 541
+        }
+      }
+    }
+  },
+  "changesPercent": {
+    "coarse": {
+      "maxSimultaneousSampleKm2": -3.998,
+      "everWetKm2": -10.473,
+      "maxLandDepthM": -12.324,
+      "maxWettedBedM": -19.546,
+      "loadAreaKm2": -18.913
+    },
+    "shelf": {
+      "maxSimultaneousSampleKm2": -1.755,
+      "everWetKm2": -1.906,
+      "maxLandDepthM": -1.568,
+      "maxWettedBedM": 0.0,
+      "loadAreaKm2": -2.595
+    }
+  }
+}

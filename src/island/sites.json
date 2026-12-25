@@ -1,0 +1,8 @@
+[
+  {"id":"ampenan","name":"Ampenan · Mataram","lon":116.0743,"lat":-8.57085,"west":116.063,"south":-8.594,"cols":9,"rows":6},
+  {"id":"labuhan","name":"Labuhan Lombok","lon":116.6641926,"lat":-8.5021693,"west":116.645,"south":-8.521,"cols":6,"rows":6},
+  {"id":"tanjung","name":"Tanjung","lon":116.1584128,"lat":-8.3553822,"west":116.14,"south":-8.375,"cols":6,"rows":6},
+  {"id":"lembar","name":"Lembar","lon":116.0745585,"lat":-8.7267571,"west":116.057,"south":-8.746,"cols":6,"rows":6},
+  {"id":"praya","name":"Praya","lon":116.269424,"lat":-8.7064272,"west":116.25,"south":-8.725,"cols":6,"rows":6},
+  {"id":"selong","name":"Selong","lon":116.539409,"lat":-8.6511695,"west":116.52,"south":-8.67,"cols":6,"rows":6}
+]

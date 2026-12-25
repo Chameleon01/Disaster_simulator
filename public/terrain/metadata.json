@@ -1,0 +1,62 @@
+{
+  "projection": "EPSG:4326",
+  "bounds": [
+    114.0,
+    -11.0,
+    119.0,
+    -7.0
+  ],
+  "boundsOrder": [
+    "west",
+    "south",
+    "east",
+    "north"
+  ],
+  "registration": "cell centers, north to south row order, west to east column order",
+  "elevation": {
+    "file": "elevation.bin",
+    "width": 3840,
+    "height": 3072,
+    "encoding": "little-endian signed int16",
+    "units": "m",
+    "min": -6425,
+    "max": 3648
+  },
+  "texture": {
+    "file": "land.webp",
+    "width": 6400,
+    "height": 5120,
+    "colorSpace": "sRGB"
+  },
+  "coast": {
+    "file": "coast.webp",
+    "width": 3600,
+    "height": 2880,
+    "colorSpace": "data, no color space conversion",
+    "r": "1 = land, 0 = sea",
+    "g": "sqrt(distanceMeters / 30000), clamped to [0,1], 0 on land",
+    "b": "shelf visibility in [0,1], 0 on land and in deep water",
+    "distanceMaxMeters": 30000.0
+  },
+  "sources": [
+    {
+      "name": "EOxCloudless by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2025)",
+      "url": "https://cloudless.eox.at/",
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+    },
+    {
+      "name": "Produced using Copernicus WorldDEM-30 \u00a9 DLR e.V. 2010-2014 and \u00a9 Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.",
+      "url": "https://registry.opendata.aws/copernicus-dem/"
+    },
+    {
+      "name": "NOAA National Centers for Environmental Information, ETOPO 2022 15 arc-second Global Relief Model",
+      "url": "https://doi.org/10.25921/fd45-gt74"
+    },
+    {
+      "name": "ESA WorldCover 2021 v200 \u00a9 ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021)",
+      "url": "https://doi.org/10.5281/zenodo.7254221",
+      "license": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "usage": "Visualization terrain. Coastal depth resolution remains limited by the regional bathymetry source."
+}

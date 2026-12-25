@@ -1,0 +1,442 @@
+{
+  "schema_version": "1.0",
+  "scenario_id": "H77",
+  "run_id": "h77-geoclaw-60s-500ad00f565d",
+  "status": "research-replay",
+  "modelAuthor": "Disaster Simulator",
+  "title": "Tsunami di Sumba · 19 agosto 1977",
+  "grid": {
+    "west": 114,
+    "south": -13,
+    "east": 121,
+    "north": -7,
+    "width": 420,
+    "height": 360,
+    "rowOrder": "north-to-south",
+    "cellRegistration": "pixel"
+  },
+  "eta": {
+    "url": "/sim/h77-eta.i16.gz",
+    "dtype": "int16-le",
+    "scaleM": 0.005,
+    "dryValue": -32768,
+    "layout": "time-major,row-major",
+    "timesS": [
+      0,
+      45,
+      90,
+      135,
+      180,
+      225,
+      270,
+      315,
+      360,
+      405,
+      450,
+      495,
+      540,
+      585,
+      630,
+      675,
+      720,
+      765,
+      810,
+      855,
+      900,
+      945,
+      990,
+      1035,
+      1080,
+      1125,
+      1170,
+      1215,
+      1260,
+      1305,
+      1350,
+      1395,
+      1440,
+      1485,
+      1530,
+      1575,
+      1620,
+      1665,
+      1710,
+      1755,
+      1800,
+      1845,
+      1890,
+      1935,
+      1980,
+      2025,
+      2070,
+      2115,
+      2160,
+      2205,
+      2250,
+      2295,
+      2340,
+      2385,
+      2430,
+      2475,
+      2520,
+      2565,
+      2610,
+      2655,
+      2700,
+      2745,
+      2790,
+      2835,
+      2880,
+      2925,
+      2970,
+      3015,
+      3060,
+      3105,
+      3150,
+      3195,
+      3240,
+      3285,
+      3330,
+      3375,
+      3420,
+      3465,
+      3510,
+      3555,
+      3600,
+      3645,
+      3690,
+      3735,
+      3780,
+      3825,
+      3870,
+      3915,
+      3960,
+      4005,
+      4050,
+      4095,
+      4140,
+      4185,
+      4230,
+      4275,
+      4320,
+      4365,
+      4410,
+      4455,
+      4500
+    ],
+    "minM": -2.916302442550659,
+    "maxM": 3.4994451999664307,
+    "units": "m",
+    "positive": "up",
+    "datum": "Model sea level fixed at 0 m relative to EGM2008",
+    "sha256": "500ad00f565dd5fea00c5da15fe9fec8a48997a0ff70531885f66bc3b7c5e3c9",
+    "compressedBytes": 2635043,
+    "uncompressedBytes": 30542400
+  },
+  "topography": {
+    "url": "/sim/h77-elevation.i16.gz",
+    "dtype": "int16-le",
+    "scaleM": 1,
+    "sha256": "d6ed148486b325a8927085b77cf12789ac04ffd6a47fd507033dd1ddf5ef88c8",
+    "compressedBytes": 236090,
+    "name": "NOAA ETOPO 2022",
+    "version": "v1 60 arc-second surface",
+    "source": "https://doi.org/10.25921/fd45-gt74",
+    "download": "https://oceanwatch.pifsc.noaa.gov/erddap/griddap/ETOPO_2022_v1_60s.nc?z[(-15.991666666667):(-5.008333333333)][(111.008333333333):(124.991666666667)]",
+    "license": "Freely reusable NOAA NCEI product",
+    "crs": "EPSG:4326",
+    "verticalCrs": "EGM2008 (EPSG:3855)",
+    "units": "m",
+    "positive": "up",
+    "inputGridValuesSha256": "f6ea7098c18bb3320b3036f65bbbcef9617fc03ab851be7adc354a17cdd49d2c",
+    "rawSampleOrder": "south-to-north Float32 LE",
+    "inputMinElevationM": -7156.6875,
+    "inputMaxElevationM": 3385.1875,
+    "noDataCells": 0,
+    "displayCoverageCells": 135476,
+    "description": "Cell-averaged GeoClaw bed elevation, rounded to the nearest metre for display."
+  },
+  "probes": {
+    "url": "/sim/h77-probes.json",
+    "sha256": "0c7c5a532a94155ba096dabeb19a76862b09f59dcc84becd27f6716a6537f059",
+    "stepS": 5,
+    "arrivalThresholdM": 0.05,
+    "arrivalPersistenceS": 30,
+    "arrivalReference": "Departure from each probe's initial surface elevation"
+  },
+  "source": {
+    "kind": "historical-reconstruction",
+    "eventId": 2092,
+    "date": "1977-08-19",
+    "originUtc": "1977-08-19T06:08:54.450Z",
+    "eventName": "Sumba 1977",
+    "eventMagnitude": 8.3,
+    "epicenter": [
+      118.378,
+      -11.164
+    ],
+    "epicenterSource": "https://www.ngdc.noaa.gov/hazel/hazard-service/api/v1/tsunamis/events?minYear=1977&maxYear=1977",
+    "originTimeSource": "https://earthquake.usgs.gov/earthquakes/eventpage/iscgem694739",
+    "reference": "https://doi.org/10.1785/0120080324",
+    "faultPolygon": [
+      [
+        117.84993266169586,
+        -11.278
+      ],
+      [
+        117.84993266169586,
+        -10.832613836530054
+      ],
+      [
+        119.68500000000002,
+        -10.832613836530054
+      ],
+      [
+        119.68500000000002,
+        -11.278
+      ]
+    ],
+    "fault": {
+      "strikeDeg": 270.0,
+      "dipDeg": 45.0,
+      "rakeDeg": -70.0,
+      "dipAzimuthDeg": 0,
+      "lengthKm": 200.0,
+      "widthKm": 70.0,
+      "slipM": 3.0,
+      "topDepthKm": 1.0,
+      "bottomDepthKm": 50.49747468305832,
+      "southeastTopCorner": [
+        119.685,
+        -11.278
+      ],
+      "cornersLonLatDepthM": [
+        [
+          117.84993266169586,
+          -11.278,
+          1000.0
+        ],
+        [
+          117.84993266169586,
+          -10.832613836530054,
+          50497.474683058324
+        ],
+        [
+          119.68500000000002,
+          -10.832613836530054,
+          50497.474683058324
+        ],
+        [
+          119.68500000000002,
+          -11.278,
+          1000.0
+        ]
+      ],
+      "centroidLonLatDepthM": [
+        118.76746633084794,
+        -11.055306918265027,
+        25748.737341529162
+      ],
+      "geometryReference": "southeast corner of upper edge, north dipping",
+      "rigidityGPa": 64.0,
+      "rangeRigidityGPa": [
+        60,
+        68
+      ],
+      "momentNm": 2.688e+21,
+      "momentRangeNm": [
+        2.52e+21,
+        2.856e+21
+      ],
+      "momentMagnitude": 8.21961950958786,
+      "okadaSampleNorthM": -0.8261204365448945,
+      "okadaSampleSouthM": 0.10195954778869169
+    },
+    "initialCondition": "Instantaneous vertical Okada deformation on the wet sea surface, zero initial momentum. Poisson ratio 0.25. Modern bathymetry held fixed."
+  },
+  "model": {
+    "engine": "GeoClaw",
+    "version": "5.14.0",
+    "equations": "Nonlinear depth-averaged shallow-water equations in spherical coordinates",
+    "scheme": "Second-order f-wave finite volume with MC limiter",
+    "bathymetry": "modern ETOPO 2022",
+    "computeBounds": [
+      111.0,
+      -16.0,
+      125.0,
+      -5.0
+    ],
+    "numCells": [
+      840,
+      660
+    ],
+    "spacingArcseconds": 60,
+    "durationS": 4500,
+    "frameStepS": 45,
+    "outerBoundaries": "Extrapolation outflow",
+    "gravityMPerS2": 9.81,
+    "earthRadiusM": 6367500.0,
+    "seaLevelM": 0,
+    "manning": 0.025,
+    "manningDepthLimitM": 500.0,
+    "numericalDryToleranceM": 0.001,
+    "reportMinimumOffshoreDepthM": 5.0,
+    "coriolis": false,
+    "generatorSha256": "5f7c97cff3459ac6a345e6ae027de12275e4bf6345791bb5ca60a42cea824ac1",
+    "license": "BSD-3-Clause",
+    "reference": "https://www.clawpack.org/geoclaw.html"
+  },
+  "validation": {
+    "lakeAtRest": {
+      "status": "pass",
+      "durationS": 120.0,
+      "maxSurfaceDriftM": 9.094947017729282e-13,
+      "maxDischargeM2S": 5.060210583884839e-10,
+      "relativeVolumeError": 0.0
+    },
+    "solver": {
+      "maxCflFromLog": 0.75,
+      "largestStepSFromLog": 5.149,
+      "minStepSFromLog": 0.5,
+      "steps": 901
+    },
+    "replayMaxQuantizationErrorM": 0.002499999478459358,
+    "maxGaugeVsReplayErrorM": 0.002497499999999986,
+    "allGaugesOffshoreAndWet": true,
+    "faultCornerMomentAndPolarity": "pass",
+    "historicalComparison": {
+      "status": "qualitative",
+      "reference": "https://tsunami.ioc.unesco.org/sites/default/files/medias/fichiers/2025/09/ITICreport77-12.pdf",
+      "catalogReference": "https://www.ngdc.noaa.gov/hazel/hazard-service/api/v1/tsunamis/runups?tsunamiEventId=2092",
+      "observations": [
+        {
+          "site": "Kuta, villaggio",
+          "elevationAboveHistoricalMslM": 4.3,
+          "page": 7
+        },
+        {
+          "site": "Kuta, lato ovest",
+          "elevationAboveHistoricalMslM": 5.5,
+          "page": 7
+        },
+        {
+          "site": "Awang, moschea",
+          "elevationAboveHistoricalMslM": 4.3,
+          "page": 8
+        }
+      ],
+      "description": "ITIC records eyewitness drawdown at Kuta and Awang and shoreline crest marks. The three gauge series are synthetic offshore elevations."
+    },
+    "uniformDepthWaveSpeed": {
+      "status": "pass",
+      "uniformDepthM": 4000.0,
+      "initialPulseAmplitudeM": 0.05,
+      "analyticSpeedMps": 198.09088823063013,
+      "measuredSpeedMps": 198.28169547818268,
+      "peakTimesS": [
+        558.7511756736527,
+        1063.1873308490108
+      ],
+      "peakValuesM": [
+        0.02261088,
+        0.02180975
+      ],
+      "relativeError": 0.0009632308141826578
+    },
+    "resolutionSensitivity": {
+      "durationS": 3600,
+      "lastCommonProbeSampleS": 3595,
+      "grid": {
+        "bounds": [
+          111.0,
+          -16.0,
+          125.0,
+          -5.0
+        ],
+        "spacingArcseconds": 30
+      },
+      "stations": [
+        {
+          "id": "kuta",
+          "arrivalChangeS": 15,
+          "crestChangeM": 0.019549,
+          "crestChangeFraction": 0.107025,
+          "rmseM": 0.043199,
+          "peakM": 0.202207,
+          "depthM": 52.7822
+        },
+        {
+          "id": "seger",
+          "arrivalChangeS": -10,
+          "crestChangeM": -0.020038,
+          "crestChangeFraction": -0.065334,
+          "rmseM": 0.035508,
+          "peakM": 0.286663,
+          "depthM": 33.416
+        },
+        {
+          "id": "awang",
+          "arrivalChangeS": 5,
+          "crestChangeM": -0.082977,
+          "crestChangeFraction": -0.216348,
+          "rmseM": 0.075009,
+          "peakM": 0.300557,
+          "depthM": 38.1249
+        }
+      ],
+      "trialTolerances": {
+        "arrivalS": 60,
+        "crestRelative": 0.1
+      },
+      "allStationTolerancesMet": false
+    },
+    "boundarySensitivity": {
+      "durationS": 4500,
+      "lastCommonProbeSampleS": 4495,
+      "grid": {
+        "bounds": [
+          109.0,
+          -18.0,
+          127.0,
+          -3.0
+        ],
+        "spacingArcseconds": 60
+      },
+      "stations": [
+        {
+          "id": "kuta",
+          "arrivalChangeS": 0,
+          "crestChangeM": -0.0001,
+          "crestChangeFraction": -0.000426,
+          "rmseM": 0.000179,
+          "peakM": 0.234416,
+          "depthM": 52.868
+        },
+        {
+          "id": "seger",
+          "arrivalChangeS": 0,
+          "crestChangeM": 0.000358,
+          "crestChangeFraction": 0.001167,
+          "rmseM": 0.000179,
+          "peakM": 0.307059,
+          "depthM": 34.9945
+        },
+        {
+          "id": "awang",
+          "arrivalChangeS": 0,
+          "crestChangeM": 0.000398,
+          "crestChangeFraction": 0.001038,
+          "rmseM": 0.000205,
+          "peakM": 0.383932,
+          "depthM": 20.6182
+        }
+      ]
+    }
+  },
+  "limits": [
+    "Replay oceanico regionale. Celle con profondità indisturbata ≤ 5 m escluse.",
+    "Fondale moderno a circa 1,8 km. Marea storica, reef, coste del 1977 e dinamica a terra non risolti.",
+    "Le sonde virtuali misurano η in mare. Le tracce ITIC si riferiscono alla costa.",
+    "Uso didattico. Gli arrivi delle sonde non sono tempi di evacuazione."
+  ]
+}

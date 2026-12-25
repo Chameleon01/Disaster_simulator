@@ -1,0 +1,15 @@
+node_modules/
+**/.venv/
+**/__pycache__/
+.DS_Store
+dist/
+.cache/
+artifacts/
+.env*
+*.log
+
+# Private research inputs and local session notes
+/.codex/
+/dossier/
+/HANDOFF.md
+*.blend[0-9]*

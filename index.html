@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"/>
+<meta name="theme-color" content="#07141e"/><link rel="icon" href="/mark.svg">
+<title>Strata · Tsunami di Lombok</title>
+</head>
+<body>
+<main id="app">
+<canvas id="world" aria-label="Scena tridimensionale. Trascina per ruotare, usa la rotella per lo zoom e Maiusc per spostarti." tabindex="0"></canvas>
+<div class="shade"></div>
+<div id="labels"></div>
+<header>
+ <div class="brand"><img src="/mark.svg" width="34" height="34" alt=""><span>Strata</span></div>
+ <div class="heading">
+  <h1>Lombok</h1>
+  <p id="subtitle">Indonesia · 19 agosto 1977</p>
+ </div>
+ <button id="followWave" title="Segui l’onda a Kuta nello scenario ipotetico Mw 9,3"><i data-lucide="waves"></i><span>Segui onda</span></button>
+ <button id="explore" class="glass" aria-expanded="false" aria-controls="explorer" aria-label="Esplora" title="Luoghi, scenari e strumenti"><i data-lucide="layout-grid"></i><span>Esplora</span><i data-lucide="x"></i></button>
+</header>
+<section id="explorer" class="glass" hidden aria-label="Esplora">
+ <h2 id="mode">SCENARIO STORICO</h2>
+ <div id="urbanTools" hidden>
+  <section id="urbanActions" aria-label="Inquadrature">
+   <button id="urbanStreet" title="Scendi tra gli edifici"><i data-lucide="footprints"></i><span>In strada</span></button>
+   <button id="urbanImpact" hidden title="Sorvola gli edifici prima del cedimento"><i data-lucide="scan-line"></i><span>Vedi impatto</span></button>
+  </section>
+  <button id="urbanSites" aria-haspopup="true" aria-expanded="false"><i data-lucide="map-pin"></i><span>Scegli area</span><i data-lucide="chevron-right"></i></button>
+  <button id="megaOrigin" hidden><i data-lucide="locate-fixed"></i><span>Faglia</span></button>
+  <nav id="megaPhases" hidden aria-label="Tempi nella zona costiera">
+   <h3>Fasi a <span></span></h3>
+   <div><button data-phase="drawdown">Ritiro</button><button data-phase="arrival">Arrivo</button><button data-phase="retreat">Riflusso</button></div>
+   <button id="backwash" hidden title="Rientro dei frammenti in mare sulla costa sud"><i data-lucide="waves"></i>Segui detriti</button>
+  </nav>
+  <button id="exitUrban"><i data-lucide="arrow-left"></i>Esci dalla simulazione</button>
+ </div>
+ <button id="epicenter"><i data-lucide="scan-line"></i><span>Epicentro</span><strong>Mw 8,2</strong></button>
+ <button id="damage" title="Scopri quando cedono le strutture" hidden><i data-lucide="building-2"></i>Cedimenti <strong>0 / 25</strong></button>
+ <button id="locations" aria-haspopup="true" aria-expanded="false"><i data-lucide="map-pin"></i>Luoghi di Lombok<i data-lucide="chevron-right"></i></button>
+ <button id="coast" aria-pressed="false" hidden><i data-lucide="radio"></i>Sonde costiere</button>
+ <button id="layers" aria-haspopup="true" aria-expanded="false"><i data-lucide="layers"></i>Livelli della mappa<i data-lucide="chevron-right"></i></button>
+ <h3>Scenari</h3>
+ <button id="mega" hidden><i data-lucide="waves"></i>Terremoto in mare <strong>Mw 9,3</strong></button>
+ <button id="urban" hidden><i data-lucide="earth"></i>Onda sull’isola</button>
+ <button id="choose" aria-haspopup="true" aria-expanded="false"><i data-lucide="box"></i><span>Tutti gli scenari</span><i data-lucide="chevron-right"></i></button>
+ <button id="create" aria-haspopup="true" aria-expanded="false"><i data-lucide="sliders-horizontal"></i><span>Crea onda</span><i data-lucide="chevron-right"></i></button>
+ <div class="moreTools">
+  <button id="info" title="Modello, fonti e comandi"><i data-lucide="info"></i>Guida e fonti</button>
+  <button id="full" aria-label="Schermo intero" title="Schermo intero"><i data-lucide="maximize"></i></button>
+  <button id="cinema" title="Nascondi comandi (H)" aria-label="Nascondi comandi"><i data-lucide="eye-off"></i></button>
+ </div>
+</section>
+<button id="restoreUI" hidden aria-label="Mostra comandi" title="Mostra comandi (H)"><i data-lucide="eye"></i></button>
+<div id="urbanPins" hidden></div>
+<aside id="urbanMetrics" class="glass" hidden>
+  <div id="urbanMessage" role="status"></div>
+  <div id="readout" hidden>
+   <div id="urbanData">
+    <div><small id="metricWaterName"></small><strong id="metricWater"></strong></div>
+    <div><small id="metricDepthName"></small><strong id="metricDepth"></strong></div>
+    <div id="metricLoadGroup"><small id="metricLoadName"></small><strong id="metricLoad"></strong></div>
+    <div id="returnedGroup" hidden><small>Tornati in mare</small><strong id="returnedValue"></strong></div>
+  </div>
+  </div>
+  <button id="urbanRefocus" hidden>Avvicinati <i data-lucide="arrow-up-right"></i></button>
+</aside>
+<div class="glass" id="pointHelp" hidden>Seleziona il centro della faglia <button aria-label="Annulla selezione"><i data-lucide="x"></i></button></div>
+<button id="computing" class="glass" hidden></button>
+<button id="cameraTools" class="glass" aria-label="Zoom e orientamento" aria-controls="cameraPanel" aria-expanded="false" title="Zoom e orientamento"><svg viewBox="0 0 64 64" id="needle"><circle cx="32" cy="32" r="29" fill="none" stroke="#fff" stroke-width="2.5" stroke-dasharray="1 6.59" opacity=".42"/>
+ <text x="32" y="15.5" text-anchor="middle" font-size="10" font-weight="700" fill="white">N</text>
+ <path d="M32 19L39 36L32 33L25 36Z" fill="#ff7843"/><path d="M32 50L25 36L32 39L39 36Z" fill="#fff"/></svg><i data-lucide="zoom-in"></i></button>
+<div class="maptools glass" hidden id="cameraPanel" role="group" aria-label="Controlli della vista">
+ <button id="north" title="Orienta verso nord" aria-label="Orienta verso nord"><i data-lucide="navigation"></i></button>
+ <div class="zoom">
+ <button id="zoomIn" title="Avvicina" aria-label="Avvicina"><i data-lucide="plus"></i></button>
+ <div class="rail"><input type="range" id="distance" min="0" max="1000" step="1" aria-label="Zoom continuo dal globo alla strada"><div class="railTrack"><b></b></div></div>
+ <button id="zoomOut" title="Allontana" aria-label="Allontana"><i data-lucide="minus"></i></button>
+ </div>
+ <button id="home" aria-label="Ripristina la vista" title="Ripristina la vista"><i data-lucide="locate-fixed"></i></button>
+</div>
+<aside class="legend" id="legend">
+ <div id="legendTitle">Variazione del livello <span>(m)</span></div>
+ <div class="gradient"></div>
+ <div class="axis"><span id="low">−0,5</span><span>0</span><span id="high">+0,5</span></div>
+</aside>
+<div id="scale"><span>10 km</span><div></div></div>
+<section id="transport" class="glass" aria-label="Riproduzione">
+ <div class="actions">
+  <button id="play" aria-label="Riproduci" title="Riproduci (spazio)"><i data-lucide="play"></i></button>
+  <button id="restart" title="Azzera il tempo" aria-label="Azzera il tempo"><i data-lucide="rotate-ccw"></i></button>
+ </div>
+ <div class="clock"><time>00:00:00</time><span id="end">01:15:00</span></div>
+ <div id="seekbar">
+   <div id="ticks"></div><div class="line"><div class="elapsed"></div><div class="knob"></div></div>
+   <div class="minutes"></div><input id="seek" type="range" min="0" max="4500" value="0" step="1" aria-label="Tempo trascorso">
+   <output id="hoverTime" hidden></output>
+ </div>
+ <button id="speed" aria-expanded="false" aria-haspopup="true" title="Velocità di riproduzione" aria-label="Velocità di riproduzione"><span>30×</span><i data-lucide="chevron-down"></i></button>
+ <button id="readings" aria-controls="readout" aria-expanded="false" aria-label="Dati della simulazione" title="Dati della simulazione" hidden><i data-lucide="chart-no-axes-combined"></i><span>Dati</span></button>
+</section>
+<aside id="walk" hidden>
+<div class="walktips glass"><span><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> Cammina</span><span>Trascina per voltarti</span><span><kbd>F</kbd> Mouse libero</span></div>
+<button id="extent" class="glass" aria-pressed="false" title="Inquadra la massima estensione raggiunta finora">
+ <span><small>Acqua in strada</small><strong id="roadDepth">0,00 m</strong></span>
+ <span><small>Corrente</small><strong id="roadSpeed">0,0 m/s</strong></span>
+ <span><small id="reachTitle">Avanzamento max</small><strong id="reach">0 m</strong></span>
+ <i data-lucide="scan-line"></i>
+</button>
+</aside>
+<div id="pad" class="glass" hidden><b></b></div>
+<div id="bayNote" class="glass" hidden><i data-lucide="box"></i>Altezze stimate · Continua lo zoom fino alla strada</div>
+<footer><button id="credits">H77 · GeoClaw · Uso didattico</button><button id="attribution">EOX · Copernicus · NOAA</button></footer>
+<section id="popover" class="glass panel" hidden></section>
+<section id="station" class="glass panel" hidden></section>
+<dialog id="details" class="glass panel"></dialog>
+<div class="glass" id="preparing" hidden>Caricamento dettagli…</div><div id="notice" class="glass" role="status" hidden></div>
+<div id="loading" role="status"><div><img src="/mark.svg" width="55" alt=""><strong>Strata</strong></div><div class="loader"></div><span>Caricamento di Lombok</span></div>
+</main>
+<script type="module" src="/src/main.ts"></script>
+</body></html>

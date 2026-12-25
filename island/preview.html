@@ -1,0 +1,32 @@
+<!doctype html>
+<meta charset="UTF-8">
+<link rel="icon" href="data:,">
+<title>Strata · Controllo delle città</title>
+<style>body{margin:0;background:#030b16}canvas{display:block}</style>
+<script type="module">
+import * as T from 'three'
+import {makeEarth} from '../src/earth'
+import {loadH77} from '../src/data'
+import {createIslandCities,citySites} from '../src/island'
+const params=new URLSearchParams(location.search)
+const pose={...citySites.find(s=>s.id===params.get('city'))??citySites[0],dist:Number(params.get('zoom')??1250)/1000,yaw:-21,tilt:57}
+const earth=await makeEarth(await loadH77(),console.warn)
+const cities=createIslandCities(earth)
+const renderer=new T.WebGLRenderer({antialias:true})
+renderer.setSize(innerWidth,innerHeight)
+renderer.setClearColor(0x030b16)
+document.body.append(renderer.domElement)
+let last=performance.now()
+const frames=[]
+function render(){
+  const now=performance.now()
+  earth.update(1650,Math.min(.1,(now-last)/1000),pose)
+  cities.update()
+  renderer.render(earth.scene,earth.camera)
+  frames.push(now-last)
+  last=now
+  requestAnimationFrame(render)
+}
+Object.assign(window,{earth,cities,citySites,pose,renderer,frames})
+render()
+</script>

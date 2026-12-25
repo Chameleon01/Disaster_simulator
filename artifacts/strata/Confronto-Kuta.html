@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="it">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Strata · Kuta, 14 secondi sulla costa</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:#ecf5fa;background:#07121c;font:15px/1.45 system-ui,sans-serif}
+main{max-width:min(1270px,130vh);margin:auto;padding:2.8vh 4vw}
+header,nav,footer{display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap}
+p{color:#acc0ca;font-size:14px;margin:.3rem 0}
+strong{color:#ff9c72;letter-spacing:.12em;font-size:12px}
+h1{font-size:clamp(21px,2.5vw,34px);line-height:1.12;letter-spacing:-.04em;margin:.45rem 0}
+a,button{font:600 13px system-ui;border-radius:24px;padding:10px 15px;cursor:pointer;text-decoration:none;color:#c9e2f1;border:1px solid #304453;background:transparent}
+a,button[aria-pressed=true]{color:#132432;background:#fff0dd}
+nav{margin:18px 0 10px}
+#view{--cut:44%;position:relative;overflow:hidden;border-radius:14px;isolation:isolate;background:#132536;aspect-ratio:1520/932}
+img{display:block;width:100%;height:100%;object-fit:contain}
+#before,#drag,#line{position:absolute;inset:0}
+#before{clip-path:inset(0 calc(100% - var(--cut)) 0 0)}
+#line{left:var(--cut);right:auto;border-left:2px solid #ffecd5;pointer-events:none;filter:drop-shadow(0 1px 4px #15253199)}
+#line::after{content:'‹   ›';position:absolute;white-space:pre;top:50%;left:0;transform:translate(-52%,-50%);background:#fff0dd;border-radius:50%;padding:8px;color:#092233;text-align:center;width:25px;font:700 20px/25px system-ui}
+#drag{margin:0;width:100%;height:100%;opacity:0;cursor:ew-resize;touch-action:pan-y}
+#view:focus-within{outline:2px solid #ff8c5b}
+footer{margin-top:12px}
+small{font-size:12px;color:#90aaba}
+@media(max-width:640px){nav{gap:8px}button{padding:8px 10px}header{gap:6px}main{padding:16px}}
+</style>
+<main>
+<header>
+<div><strong>STRATA · LOMBOK</strong><h1>Kuta, 14 secondi sulla costa</h1></div>
+<a href="http://127.0.0.1:5173/?view=urban&city=kuta&impact=1&play=1">Apri in 3D ↗</a>
+</header>
+<nav><p>Trascina la linea per confrontare i fotogrammi.</p>
+<div><button id="hit" aria-pressed="true">Impatto · 04:18</button>
+<button id="late" aria-pressed="false">Dopo · 04:25</button></div></nav>
+<div id="view">
+<img id="after" src="Baia-cedimento-1.jpg" alt="Onda tra le prime file di case a Kuta">
+<img id="before" src="Baia-prima.jpg" alt="La stessa inquadratura prima dell’arrivo dell’acqua">
+<div id="line"></div>
+<input type="range" id="drag" min="0" max="100" value="44" aria-label="Porzione visibile del fotogramma prima dell’impatto">
+</div>
+<footer><b>04:11 · Prima</b><b id="label">04:18 · Impatto</b></footer>
+<p id="summary" aria-live="polite"></p>
+<small>Prova ipotetica su griglia di 10 m, con un impulso di 12 m al bordo. L’acqua ha già raggiunto un limite della griglia. La soglia di cedimento è illustrativa. Questi dati non permettono di prevedere danni reali. © OpenStreetMap contributors · Copernicus.</small>
+</main>
+<script>
+const el=id=>document.getElementById(id)
+el('drag').oninput=()=>el('view').style.setProperty('--cut',el('drag').value+'%')
+function compare(late){
+ el('after').src=late?'Baia-dopo.jpg':'Baia-cedimento-1.jpg'
+ el('after').alt=late?'Zona sommersa dopo il passaggio del fronte':'Onda tra le prime file di case a Kuta'
+ el('hit').setAttribute('aria-pressed',String(!late))
+ el('late').setAttribute('aria-pressed',String(late))
+ el('label').textContent=late?'04:25 · Dopo':'04:18 · Impatto'
+ el('summary').textContent='Nell’intera area di Kuta i cedimenti simulati passano da 402 a '+(late?'722':'558')+' su 8.959 edifici.'
+}
+el('hit').onclick=()=>compare(false)
+el('late').onclick=()=>compare(true)
+compare(false)
+</script>
+</html>

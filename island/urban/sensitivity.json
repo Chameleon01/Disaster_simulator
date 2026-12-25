@@ -1,0 +1,384 @@
+{
+  "version": 1,
+  "solverSourceSha256": "ddcc77901e58d066eaeaefe76eaf932e0cde7078ed0ceafc711d25dbe687866b",
+  "wetDepthThresholdM": 0.05,
+  "sites": {
+    "kuta": {
+      "forcing": {
+        "edge": "S",
+        "amplitude": 12,
+        "duration": 180,
+        "seconds": 480,
+        "mode": 1
+      },
+      "buildings": 8959,
+      "baseline": {
+        "grid": {
+          "id": "kuta",
+          "nx": 610,
+          "ny": 595,
+          "dx": 10.0,
+          "dy": 10.0,
+          "bounds": [
+            -2950,
+            -2950,
+            3150,
+            3000
+          ],
+          "crs": "bay"
+        },
+        "metrics": {
+          "wetAreaM2": 3730100.0,
+          "peakDepthM": 31.741976,
+          "maxWetSpeedMps": 18.592308,
+          "exceedances": 1701,
+          "firstEventS": 147.494,
+          "truncatedAtS": 179
+        },
+        "summarySha256": "546a109ff4be887760958f9e7baa6911c6038833e69e663fb5d188243f4ac56c"
+      },
+      "variants": {
+        "spacing20m": {
+          "targetLandShiftM": 0.0,
+          "grid": {
+            "id": "kuta",
+            "nx": 305,
+            "ny": 298,
+            "dx": 20.0,
+            "dy": 19.966442953020135,
+            "bounds": [
+              -2950,
+              -2950,
+              3150,
+              3000
+            ],
+            "crs": "bay"
+          },
+          "metrics": {
+            "wetAreaM2": 3717352.349,
+            "peakDepthM": 30.74444,
+            "maxWetSpeedMps": 17.020582,
+            "exceedances": 1708,
+            "firstEventS": 148.509,
+            "truncatedAtS": 178
+          },
+          "changeFromBaseline": {
+            "wetAreaM2": {
+              "absolute": -12747.651,
+              "percent": -0.3418
+            },
+            "peakDepthM": {
+              "absolute": -0.997536,
+              "percent": -3.1426
+            },
+            "maxWetSpeedMps": {
+              "absolute": -1.571726,
+              "percent": -8.4536
+            },
+            "exceedances": {
+              "absolute": 7,
+              "percent": 0.4115
+            }
+          },
+          "exceedanceIds": {
+            "shared": 1661,
+            "added": 47,
+            "removed": 40
+          }
+        },
+        "landLower1m": {
+          "targetLandShiftM": -1.0,
+          "landCells": 212541,
+          "landCellsClampedAtFloor": 1012,
+          "grid": {
+            "id": "kuta",
+            "nx": 610,
+            "ny": 595,
+            "dx": 10.0,
+            "dy": 10.0,
+            "bounds": [
+              -2950,
+              -2950,
+              3150,
+              3000
+            ],
+            "crs": "bay"
+          },
+          "metrics": {
+            "wetAreaM2": 3880300.0,
+            "peakDepthM": 32.50293,
+            "maxWetSpeedMps": 18.643335,
+            "exceedances": 1797,
+            "firstEventS": 147.244,
+            "truncatedAtS": 179
+          },
+          "changeFromBaseline": {
+            "wetAreaM2": {
+              "absolute": 150200.0,
+              "percent": 4.0267
+            },
+            "peakDepthM": {
+              "absolute": 0.760954,
+              "percent": 2.3973
+            },
+            "maxWetSpeedMps": {
+              "absolute": 0.051027,
+              "percent": 0.2745
+            },
+            "exceedances": {
+              "absolute": 96,
+              "percent": 5.6437
+            }
+          },
+          "exceedanceIds": {
+            "shared": 1699,
+            "added": 98,
+            "removed": 2
+          }
+        },
+        "landHigher1m": {
+          "targetLandShiftM": 1.0,
+          "landCells": 212541,
+          "landCellsClampedAtFloor": 0,
+          "grid": {
+            "id": "kuta",
+            "nx": 610,
+            "ny": 595,
+            "dx": 10.0,
+            "dy": 10.0,
+            "bounds": [
+              -2950,
+              -2950,
+              3150,
+              3000
+            ],
+            "crs": "bay"
+          },
+          "metrics": {
+            "wetAreaM2": 3589400.0,
+            "peakDepthM": 31.016199,
+            "maxWetSpeedMps": 18.465197,
+            "exceedances": 1580,
+            "firstEventS": 147.76,
+            "truncatedAtS": 180
+          },
+          "changeFromBaseline": {
+            "wetAreaM2": {
+              "absolute": -140700.0,
+              "percent": -3.772
+            },
+            "peakDepthM": {
+              "absolute": -0.725777,
+              "percent": -2.2865
+            },
+            "maxWetSpeedMps": {
+              "absolute": -0.127111,
+              "percent": -0.6837
+            },
+            "exceedances": {
+              "absolute": -121,
+              "percent": -7.1135
+            }
+          },
+          "exceedanceIds": {
+            "shared": 1579,
+            "added": 1,
+            "removed": 122
+          }
+        }
+      }
+    },
+    "ampenan": {
+      "forcing": {
+        "edge": "W",
+        "amplitude": 12,
+        "duration": 180,
+        "seconds": 480,
+        "mode": 1
+      },
+      "buildings": 49780,
+      "baseline": {
+        "grid": {
+          "id": "ampenan",
+          "nx": 594,
+          "ny": 400,
+          "dx": 9.995604414101427,
+          "dy": 10.00754339801017,
+          "bounds": [
+            116.063,
+            -8.594,
+            116.117,
+            -8.558
+          ],
+          "crs": "lonlat"
+        },
+        "metrics": {
+          "wetAreaM2": 5980279.906,
+          "peakDepthM": 20.59058,
+          "maxWetSpeedMps": 15.768093,
+          "exceedances": 10709,
+          "firstEventS": 101.862,
+          "truncatedAtS": 107
+        },
+        "summarySha256": "f05beece7ffcf9d830219dd3ca114fd98be52fcac1794392001078421144561c"
+      },
+      "variants": {
+        "spacing20m": {
+          "targetLandShiftM": 0.0,
+          "grid": {
+            "id": "ampenan",
+            "nx": 297,
+            "ny": 200,
+            "dx": 19.991208828202854,
+            "dy": 20.01508679602034,
+            "bounds": [
+              116.063,
+              -8.594,
+              116.117,
+              -8.558
+            ],
+            "crs": "lonlat"
+          },
+          "metrics": {
+            "wetAreaM2": 5993884.182,
+            "peakDepthM": 19.994034,
+            "maxWetSpeedMps": 14.719118,
+            "exceedances": 10539,
+            "firstEventS": 101.532,
+            "truncatedAtS": 113
+          },
+          "changeFromBaseline": {
+            "wetAreaM2": {
+              "absolute": 13604.276,
+              "percent": 0.2275
+            },
+            "peakDepthM": {
+              "absolute": -0.596546,
+              "percent": -2.8972
+            },
+            "maxWetSpeedMps": {
+              "absolute": -1.048975,
+              "percent": -6.6525
+            },
+            "exceedances": {
+              "absolute": -170,
+              "percent": -1.5874
+            }
+          },
+          "exceedanceIds": {
+            "shared": 10480,
+            "added": 59,
+            "removed": 229
+          }
+        },
+        "landLower1m": {
+          "targetLandShiftM": -1.0,
+          "landCells": 198017,
+          "landCellsClampedAtFloor": 254,
+          "grid": {
+            "id": "ampenan",
+            "nx": 594,
+            "ny": 400,
+            "dx": 9.995604414101427,
+            "dy": 10.00754339801017,
+            "bounds": [
+              116.063,
+              -8.594,
+              116.117,
+              -8.558
+            ],
+            "crs": "lonlat"
+          },
+          "metrics": {
+            "wetAreaM2": 6140930.406,
+            "peakDepthM": 20.908533,
+            "maxWetSpeedMps": 15.670557,
+            "exceedances": 11162,
+            "firstEventS": 101.532,
+            "truncatedAtS": 107
+          },
+          "changeFromBaseline": {
+            "wetAreaM2": {
+              "absolute": 160650.5,
+              "percent": 2.6863
+            },
+            "peakDepthM": {
+              "absolute": 0.317953,
+              "percent": 1.5442
+            },
+            "maxWetSpeedMps": {
+              "absolute": -0.097536,
+              "percent": -0.6186
+            },
+            "exceedances": {
+              "absolute": 453,
+              "percent": 4.2301
+            }
+          },
+          "exceedanceIds": {
+            "shared": 10709,
+            "added": 453,
+            "removed": 0
+          }
+        },
+        "landHigher1m": {
+          "targetLandShiftM": 1.0,
+          "landCells": 198017,
+          "landCellsClampedAtFloor": 0,
+          "grid": {
+            "id": "ampenan",
+            "nx": 594,
+            "ny": 400,
+            "dx": 9.995604414101427,
+            "dy": 10.00754339801017,
+            "bounds": [
+              116.063,
+              -8.594,
+              116.117,
+              -8.558
+            ],
+            "crs": "lonlat"
+          },
+          "metrics": {
+            "wetAreaM2": 5811226.764,
+            "peakDepthM": 20.185795,
+            "maxWetSpeedMps": 15.580706,
+            "exceedances": 10332,
+            "firstEventS": 102.082,
+            "truncatedAtS": 108
+          },
+          "changeFromBaseline": {
+            "wetAreaM2": {
+              "absolute": -169053.142,
+              "percent": -2.8268
+            },
+            "peakDepthM": {
+              "absolute": -0.404785,
+              "percent": -1.9659
+            },
+            "maxWetSpeedMps": {
+              "absolute": -0.187387,
+              "percent": -1.1884
+            },
+            "exceedances": {
+              "absolute": -377,
+              "percent": -3.5204
+            }
+          },
+          "exceedanceIds": {
+            "shared": 10332,
+            "added": 0,
+            "removed": 377
+          }
+        }
+      }
+    }
+  },
+  "limits": [
+    "Forzante ipotetica applicata al bordo locale. I risultati descrivono questo esperimento.",
+    "La griglia da 20 m ricampiona terreno, costa, batimetria e frazione costruita. La prova misura il loro effetto combinato con la diversa discretizzazione del solutore.",
+    "Le perturbazioni terrestri uniformi conservano costa e fondali, con una quota minima terrestre di 0,15 m. La variazione in quelle celle può essere minore di 1 m in valore assoluto.",
+    "L’area conta le celle terrestri che hanno raggiunto almeno 5 cm in qualunque istante. Il raggiungimento dei bordi terrestri tronca l’estensione calcolabile.",
+    "Un evento è il superamento della soglia di carico della cella contenente il centroide dell’impronta. Una cella può contribuire più di un evento. La soglia è illustrativa e la griglia influenza quali impronte condividono la stessa cella."
+  ]
+}

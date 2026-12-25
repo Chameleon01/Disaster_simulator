@@ -1,0 +1,46 @@
+{
+  "projection": "EPSG:4326",
+  "bounds": [
+    114.0,
+    -13.0,
+    121.0,
+    -7.0
+  ],
+  "boundsOrder": [
+    "west",
+    "south",
+    "east",
+    "north"
+  ],
+  "registration": "cell centers, north to south row order, west to east column order",
+  "texture": {
+    "file": "land.webp",
+    "width": 3600,
+    "height": 3100,
+    "colorSpace": "sRGB"
+  },
+  "coast": {
+    "file": "coast.webp",
+    "width": 3600,
+    "height": 3100,
+    "colorSpace": "data, no color space conversion",
+    "r": "1 = land, 0 = sea"
+  },
+  "sources": [
+    {
+      "name": "EOxCloudless by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2025)",
+      "url": "https://cloudless.eox.at/",
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+    },
+    {
+      "name": "NOAA NCEI ETOPO 2022 15 arc-second Global Relief Model",
+      "url": "https://doi.org/10.25921/fd45-gt74",
+      "usage": "Hillshade and land detection where WorldCover is absent"
+    },
+    {
+      "name": "ESA WorldCover 2021 v200 \u00a9 ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021)",
+      "url": "https://doi.org/10.5281/zenodo.7254221",
+      "license": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ]
+}

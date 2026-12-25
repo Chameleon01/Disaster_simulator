@@ -1,0 +1,10 @@
+// Shared by streamed shells and their metre-scale facade overlays.
+export const walls=[0xd4c6ac,0xb4a28a,0xc2a78c,0xb5b2a2,0xc09379,0xc9c7b7,0x9da997,0xa8a49a,0xb6bec0]
+export const roofClays=[0x8d4734,0xa65c43,0x754033,0x9a5945,0x865440,0x9a684d]
+export const roofMetals=[0x53636a,0x647875,0x778181,0x999184,0x6c857c,0x557283,0x838476]
+export const roofConcrete=[0x868881,0x9b907c,0x787972,0x878d8e,0xaaa595,0x9d9d98]
+
+export function appearanceSeed(id:number){
+  const mixed=(id^Math.floor(id/4294967296))>>>0
+  return Math.imul(mixed^(mixed>>>16),0x85ebca6b)>>>0
+}

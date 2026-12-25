@@ -1,0 +1,33 @@
+{
+  "product": "NOAA NCEI ETOPO 2022 v1 surface",
+  "doi": "https://doi.org/10.25921/fd45-gt74",
+  "license": "Freely available for private, academic and commercial use",
+  "horizontalCrs": "EPSG:4326",
+  "verticalCrs": "EPSG:3855",
+  "elevationPositive": "up",
+  "units": "m",
+  "retrievedUtc": "2026-12-25",
+  "subsets": {
+    "etopo60.nc": {
+      "bounds": [111, -16, 125, -5],
+      "spacingArcseconds": 60,
+      "url": "https://oceanwatch.pifsc.noaa.gov/erddap/griddap/ETOPO_2022_v1_60s.nc?z[(-15.991666666667):(-5.008333333333)][(111.008333333333):(124.991666666667)]",
+      "sha256": "6569971d57af9ab6fcacf4978591b7e1e3b22fdc49c04789977a936f257c883e",
+      "gzipSha256": "df69040a2bbab18a5702f792b77d3c2e602edb32d80acd1628ecba171a25ef7c"
+    },
+    "etopo30.nc": {
+      "bounds": [111, -16, 125, -5],
+      "spacingArcseconds": 30,
+      "url": "https://oceanwatch.pifsc.noaa.gov/erddap/griddap/ETOPO_2022_v1_30s.nc?z[(-15.995833333333):(-5.004166666667)][(111.004166666667):(124.995833333333)]",
+      "sha256": "abe63ff4c3b1f938199becf6b1977aee34b829110dfea53cca67cae531ff6cb1",
+      "gzipSha256": "8122521d7fdcd7d7777dc44b40870d85c9f008d50558177e7ac882acf0af2da5"
+    },
+    "etopo60-wide.nc": {
+      "bounds": [109, -18, 127, -3],
+      "spacingArcseconds": 60,
+      "url": "https://oceanwatch.pifsc.noaa.gov/erddap/griddap/ETOPO_2022_v1_60s.nc?z[(-17.991666666667):(-3.008333333333)][(109.008333333333):(126.991666666667)]",
+      "sha256": "253232eac008872aaa9aa5d4ce470377ebdb691b0fb3a39d18bcddf60393d191",
+      "gzipSha256": "41b534dbfa85fad68e75b5f5fdfdbfcd1a0f5dd0f5a847bb430003ad90d944ad"
+    }
+  }
+}

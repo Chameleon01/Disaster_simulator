@@ -1,0 +1,972 @@
+{
+  "controlli": {
+    "fotogrammi_identici_fino_prima_apertura": 107,
+    "primo_scostamento_profondita_s": 26.75,
+    "primo_scostamento_velocita_fascia_comune_s": 26.75,
+    "ultimo_fotogramma_prima_o_all_apertura_s": 26.5
+  },
+  "estensione_5cm": {
+    "accoppiato": {
+      "massima": 125.5,
+      "mediana": 110.5,
+      "primi5cmAlBordoTerraS": null,
+      "transettiAlBordoTerra": 0
+    },
+    "area_raggiunta_m2": {
+      "accoppiato": 26987.25,
+      "fisso": 23248.0
+    },
+    "delta_estensione_m": {
+      "massimo": 20.0,
+      "mediana": 14.5,
+      "minimo": 3.0,
+      "negativi": 0,
+      "positivi": 513,
+      "uguali": 0
+    },
+    "fisso": {
+      "massima": 108.0,
+      "mediana": 95.5,
+      "primi5cmAlBordoTerraS": null,
+      "transettiAlBordoTerra": 0
+    },
+    "transetti": 513
+  },
+  "file_decompressi": {
+    "accoppiato": {
+      "bore": {
+        "byte": 113469444,
+        "sha256": "2d9c56b99409999a87c155720ad0398be153f47e0be7998a3bd0cb9f21ae0662"
+      },
+      "flow": {
+        "byte": 34436972,
+        "sha256": "744f3272e1b26b83ebeba5ea480a592d9fcdfbdd518fb88bd2060f8c1a38d303"
+      }
+    },
+    "fisso": {
+      "bore": {
+        "byte": 113469444,
+        "sha256": "db798028166ce48669df0e2b103483fb203640822cd1c8b7f40c61314f1e9f63"
+      },
+      "flow": {
+        "byte": 31959492,
+        "sha256": "8c06a516d249a7d6a0364ddb5646fab138b355563a52fe1e0fb4ebb3fa93b686"
+      }
+    }
+  },
+  "geometria": {
+    "aperture": 14,
+    "cedimenti": 14,
+    "celle_attivate": 2847,
+    "celle_attivate_raggiunte_5cm": 2847,
+    "prima_apertura_s": 26.5,
+    "ultima_apertura_s": 28.75
+  },
+  "riepilogo_passaggi": {
+    "passaggi_con_5cm_al_retro": 14,
+    "passaggi_con_asse_bagnato_e_verso_terra": 14,
+    "passaggi_con_corrente_verso_terra_al_retro": 14,
+    "picco_deflusso_specifico_al_retro": {
+      "apertura_s": 28.0,
+      "id": 21,
+      "imbocco": {
+        "arrivo_5cm_s": 28.25,
+        "picco_deflusso_specifico_m2s": 11.252,
+        "picco_deflusso_specifico_t_s": 29.75,
+        "picco_h_m": 2.489,
+        "picco_velocita_t_s": 28.75,
+        "picco_velocita_verso_terra_ms": 5.42,
+        "primi_5cm_verso_terra_s": 28.25,
+        "z_m": -9
+      },
+      "interno": {
+        "arrivo_5cm_s": 28.5,
+        "picco_deflusso_specifico_m2s": 7.675,
+        "picco_deflusso_specifico_t_s": 31.0,
+        "picco_h_m": 2.133,
+        "picco_velocita_t_s": 29.5,
+        "picco_velocita_verso_terra_ms": 5.42,
+        "primi_5cm_verso_terra_s": 28.5,
+        "z_m": -12
+      },
+      "onset_s": 27.8,
+      "primo_asse_bagnato_e_verso_terra_s": 29.0,
+      "retro": {
+        "arrivo_5cm_s": 29.0,
+        "picco_deflusso_specifico_m2s": 6.955,
+        "picco_deflusso_specifico_t_s": 31.0,
+        "picco_h_m": 1.96,
+        "picco_velocita_t_s": 29.75,
+        "picco_velocita_verso_terra_ms": 4.81,
+        "primi_5cm_verso_terra_s": 29.0,
+        "z_m": -15
+      },
+      "x_m": 92
+    },
+    "picco_velocita_verso_terra_al_retro": {
+      "apertura_s": 27.75,
+      "id": 24,
+      "imbocco": {
+        "arrivo_5cm_s": 28.0,
+        "picco_deflusso_specifico_m2s": 10.695,
+        "picco_deflusso_specifico_t_s": 29.75,
+        "picco_h_m": 2.303,
+        "picco_velocita_t_s": 28.25,
+        "picco_velocita_verso_terra_ms": 6.58,
+        "primi_5cm_verso_terra_s": 28.0,
+        "z_m": -9
+      },
+      "interno": {
+        "arrivo_5cm_s": 28.25,
+        "picco_deflusso_specifico_m2s": 7.606,
+        "picco_deflusso_specifico_t_s": 30.0,
+        "picco_h_m": 2.059,
+        "picco_velocita_t_s": 29.0,
+        "picco_velocita_verso_terra_ms": 5.6,
+        "primi_5cm_verso_terra_s": 28.25,
+        "z_m": -12
+      },
+      "onset_s": 27.733333333333334,
+      "primo_asse_bagnato_e_verso_terra_s": 28.75,
+      "retro": {
+        "arrivo_5cm_s": 28.75,
+        "picco_deflusso_specifico_m2s": 6.602,
+        "picco_deflusso_specifico_t_s": 31.5,
+        "picco_h_m": 1.773,
+        "picco_velocita_t_s": 29.5,
+        "picco_velocita_verso_terra_ms": 4.91,
+        "primi_5cm_verso_terra_s": 28.75,
+        "z_m": -15
+      },
+      "x_m": 122
+    },
+    "ritardo_dall_apertura_alla_corrente_al_retro_s": [
+      1.0,
+      1.5
+    ]
+  },
+  "sonde_esterne": {
+    "asse_strada": {
+      "arrivo_5cm": {
+        "anticipo": 0,
+        "delta_max_s": 0.0,
+        "delta_min_s": 0.0,
+        "primo_accoppiato_s": 24.75,
+        "primo_fisso_s": 24.75,
+        "ritardo": 0,
+        "solo_accoppiato": 0,
+        "solo_fisso": 0,
+        "uguale": 257
+      },
+      "profondita_m": {
+        "delta_assoluto_maggiore": {
+          "accoppiato": 1.102,
+          "delta": -1.957,
+          "fisso": 3.059,
+          "t_s": 32.0,
+          "xz_m": [
+            74.0,
+            0.0
+          ]
+        },
+        "mediana_delta_picchi": -0.532,
+        "picco_accoppiato": {
+          "t_s": 32.75,
+          "valore": 2.952,
+          "xz_m": [
+            102.0,
+            0.0
+          ]
+        },
+        "picco_fisso": {
+          "t_s": 32.25,
+          "valore": 3.453,
+          "xz_m": [
+            103.0,
+            0.0
+          ]
+        }
+      },
+      "punti": 257,
+      "velocita_ms": {
+        "delta_assoluto_maggiore": {
+          "accoppiato": 4.81,
+          "delta": 4.8,
+          "fisso": 0.01,
+          "t_s": 32.75,
+          "xz_m": [
+            128.0,
+            0.0
+          ]
+        },
+        "mediana_delta_picchi": 0.0,
+        "picco_accoppiato": {
+          "t_s": 27.0,
+          "valore": 8.44,
+          "xz_m": [
+            128.0,
+            0.0
+          ]
+        },
+        "picco_fisso": {
+          "t_s": 27.0,
+          "valore": 8.44,
+          "xz_m": [
+            128.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "centro_strada": {
+      "arrivo_5cm": {
+        "anticipo": 0,
+        "delta_max_s": 0.0,
+        "delta_min_s": 0.0,
+        "primo_accoppiato_s": 25.75,
+        "primo_fisso_s": 25.75,
+        "ritardo": 0,
+        "solo_accoppiato": 0,
+        "solo_fisso": 0,
+        "uguale": 1
+      },
+      "profondita_m": {
+        "delta_assoluto_maggiore": {
+          "accoppiato": 1.805,
+          "delta": -0.551,
+          "fisso": 2.356,
+          "t_s": 31.0,
+          "xz_m": [
+            0.0,
+            0.0
+          ]
+        },
+        "mediana_delta_picchi": -0.312,
+        "picco_accoppiato": {
+          "t_s": 31.5,
+          "valore": 2.641,
+          "xz_m": [
+            0.0,
+            0.0
+          ]
+        },
+        "picco_fisso": {
+          "t_s": 31.5,
+          "valore": 2.953,
+          "xz_m": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "punti": 1,
+      "velocita_ms": {
+        "delta_assoluto_maggiore": {
+          "accoppiato": 1.756,
+          "delta": 1.315,
+          "fisso": 0.44,
+          "t_s": 31.0,
+          "xz_m": [
+            0.0,
+            0.0
+          ]
+        },
+        "mediana_delta_picchi": 0.0,
+        "picco_accoppiato": {
+          "t_s": 26.25,
+          "valore": 7.434,
+          "xz_m": [
+            0.0,
+            0.0
+          ]
+        },
+        "picco_fisso": {
+          "t_s": 26.25,
+          "valore": 7.434,
+          "xz_m": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "fronte": {
+      "arrivo_5cm": {
+        "anticipo": 0,
+        "delta_max_s": 0.0,
+        "delta_min_s": 0.0,
+        "primo_accoppiato_s": 26.0,
+        "primo_fisso_s": 26.0,
+        "ritardo": 0,
+        "solo_accoppiato": 0,
+        "solo_fisso": 0,
+        "uguale": 14
+      },
+      "profondita_m": {
+        "delta_assoluto_maggiore": {
+          "accoppiato": 1.056,
+          "delta": -2.449,
+          "fisso": 3.505,
+          "t_s": 28.5,
+          "xz_m": [
+            122.0,
+            -8.0
+          ]
+        },
+        "mediana_delta_picchi": -0.634,
+        "picco_accoppiato": {
+          "t_s": 28.75,
+          "valore": 3.483,
+          "xz_m": [
+            82.0,
+            -7.0
+          ]
+        },
+        "picco_fisso": {
+          "t_s": 30.25,
+          "valore": 3.823,
+          "xz_m": [
+            82.0,
+            -7.0
+          ]
+        }
+      },
+      "punti": 14,
+      "velocita_ms": {
+        "delta_assoluto_maggiore": {
+          "accoppiato": 7.268,
+          "delta": 6.962,
+          "fisso": 0.306,
+          "t_s": 28.5,
+          "xz_m": [
+            122.0,
+            -8.0
+          ]
+        },
+        "mediana_delta_picchi": 0.437,
+        "picco_accoppiato": {
+          "t_s": 28.25,
+          "valore": 7.483,
+          "xz_m": [
+            122.0,
+            -8.0
+          ]
+        },
+        "picco_fisso": {
+          "t_s": 27.5,
+          "valore": 6.465,
+          "xz_m": [
+            82.0,
+            -7.0
+          ]
+        }
+      }
+    },
+    "retro": {
+      "arrivo_5cm": {
+        "anticipo": 14,
+        "delta_max_s": -3.0,
+        "delta_min_s": -20.0,
+        "primo_accoppiato_s": 28.0,
+        "primo_fisso_s": 33.0,
+        "ritardo": 0,
+        "solo_accoppiato": 0,
+        "solo_fisso": 0,
+        "uguale": 0
+      },
+      "profondita_m": {
+        "delta_assoluto_maggiore": {
+          "accoppiato": 1.331,
+          "delta": 1.318,
+          "fisso": 0.013,
+          "t_s": 32.75,
+          "xz_m": [
+            92.0,
+            -17.0
+          ]
+        },
+        "mediana_delta_picchi": 0.361,
+        "picco_accoppiato": {
+          "t_s": 32.75,
+          "valore": 1.331,
+          "xz_m": [
+            92.0,
+            -17.0
+          ]
+        },
+        "picco_fisso": {
+          "t_s": 60.0,
+          "valore": 0.77,
+          "xz_m": [
+            82.0,
+            -17.0
+          ]
+        }
+      },
+      "punti": 14
+    },
+    "vicoli": {
+      "arrivo_5cm": {
+        "anticipo": 0,
+        "delta_max_s": 0.0,
+        "delta_min_s": 0.0,
+        "primo_accoppiato_s": 26.5,
+        "primo_fisso_s": 26.5,
+        "ritardo": 0,
+        "solo_accoppiato": 0,
+        "solo_fisso": 0,
+        "uguale": 19
+      },
+      "profondita_m": {
+        "delta_assoluto_maggiore": {
+          "accoppiato": 0.509,
+          "delta": 0.334,
+          "fisso": 0.175,
+          "t_s": 54.25,
+          "xz_m": [
+            -56.0,
+            -12.0
+          ]
+        },
+        "mediana_delta_picchi": -0.136,
+        "picco_accoppiato": {
+          "t_s": 32.0,
+          "valore": 1.701,
+          "xz_m": [
+            96.5,
+            -12.0
+          ]
+        },
+        "picco_fisso": {
+          "t_s": 31.0,
+          "valore": 1.817,
+          "xz_m": [
+            87.0,
+            -12.0
+          ]
+        }
+      },
+      "punti": 19
+    }
+  },
+  "sonde_nei_passaggi": [
+    {
+      "apertura_s": 27.5,
+      "id": 2,
+      "imbocco": {
+        "arrivo_5cm_s": 27.75,
+        "picco_deflusso_specifico_m2s": 6.251,
+        "picco_deflusso_specifico_t_s": 29.75,
+        "picco_h_m": 2.01,
+        "picco_velocita_t_s": 28.5,
+        "picco_velocita_verso_terra_ms": 3.23,
+        "primi_5cm_verso_terra_s": 27.75,
+        "z_m": -8
+      },
+      "interno": {
+        "arrivo_5cm_s": 28.25,
+        "picco_deflusso_specifico_m2s": 4.094,
+        "picco_deflusso_specifico_t_s": 31.0,
+        "picco_h_m": 1.484,
+        "picco_velocita_t_s": 29.75,
+        "picco_velocita_verso_terra_ms": 3.99,
+        "primi_5cm_verso_terra_s": 28.25,
+        "z_m": -12
+      },
+      "onset_s": 27.35,
+      "primo_asse_bagnato_e_verso_terra_s": 29.0,
+      "retro": {
+        "arrivo_5cm_s": 29.0,
+        "picco_deflusso_specifico_m2s": 3.864,
+        "picco_deflusso_specifico_t_s": 31.5,
+        "picco_h_m": 1.275,
+        "picco_velocita_t_s": 30.25,
+        "picco_velocita_verso_terra_ms": 3.44,
+        "primi_5cm_verso_terra_s": 29.0,
+        "z_m": -15
+      },
+      "x_m": -102
+    },
+    {
+      "apertura_s": 28.5,
+      "id": 3,
+      "imbocco": {
+        "arrivo_5cm_s": 28.75,
+        "picco_deflusso_specifico_m2s": 5.173,
+        "picco_deflusso_specifico_t_s": 29.75,
+        "picco_h_m": 1.664,
+        "picco_velocita_t_s": 29.25,
+        "picco_velocita_verso_terra_ms": 3.17,
+        "primi_5cm_verso_terra_s": 28.75,
+        "z_m": -8
+      },
+      "interno": {
+        "arrivo_5cm_s": 29.25,
+        "picco_deflusso_specifico_m2s": 3.156,
+        "picco_deflusso_specifico_t_s": 32.0,
+        "picco_h_m": 1.378,
+        "picco_velocita_t_s": 29.75,
+        "picco_velocita_verso_terra_ms": 3.84,
+        "primi_5cm_verso_terra_s": 29.25,
+        "z_m": -12
+      },
+      "onset_s": 28.491666666666667,
+      "primo_asse_bagnato_e_verso_terra_s": 30.0,
+      "retro": {
+        "arrivo_5cm_s": 30.0,
+        "picco_deflusso_specifico_m2s": 3.0,
+        "picco_deflusso_specifico_t_s": 32.25,
+        "picco_h_m": 1.107,
+        "picco_velocita_t_s": 30.75,
+        "picco_velocita_verso_terra_ms": 3.13,
+        "primi_5cm_verso_terra_s": 30.0,
+        "z_m": -15
+      },
+      "x_m": -92
+    },
+    {
+      "apertura_s": 26.5,
+      "id": 4,
+      "imbocco": {
+        "arrivo_5cm_s": 26.75,
+        "picco_deflusso_specifico_m2s": 8.168,
+        "picco_deflusso_specifico_t_s": 28.75,
+        "picco_h_m": 2.119,
+        "picco_velocita_t_s": 27.25,
+        "picco_velocita_verso_terra_ms": 4.75,
+        "primi_5cm_verso_terra_s": 26.75,
+        "z_m": -9
+      },
+      "interno": {
+        "arrivo_5cm_s": 27.25,
+        "picco_deflusso_specifico_m2s": 5.822,
+        "picco_deflusso_specifico_t_s": 30.0,
+        "picco_h_m": 1.854,
+        "picco_velocita_t_s": 27.75,
+        "picco_velocita_verso_terra_ms": 4.76,
+        "primi_5cm_verso_terra_s": 27.25,
+        "z_m": -12
+      },
+      "onset_s": 26.291666666666668,
+      "primo_asse_bagnato_e_verso_terra_s": 27.75,
+      "retro": {
+        "arrivo_5cm_s": 27.75,
+        "picco_deflusso_specifico_m2s": 5.544,
+        "picco_deflusso_specifico_t_s": 30.25,
+        "picco_h_m": 1.729,
+        "picco_velocita_t_s": 28.5,
+        "picco_velocita_verso_terra_ms": 4.12,
+        "primi_5cm_verso_terra_s": 27.75,
+        "z_m": -15
+      },
+      "x_m": -82
+    },
+    {
+      "apertura_s": 27.25,
+      "id": 7,
+      "imbocco": {
+        "arrivo_5cm_s": 27.5,
+        "picco_deflusso_specifico_m2s": 6.964,
+        "picco_deflusso_specifico_t_s": 29.25,
+        "picco_h_m": 1.955,
+        "picco_velocita_t_s": 28.5,
+        "picco_velocita_verso_terra_ms": 3.81,
+        "primi_5cm_verso_terra_s": 27.5,
+        "z_m": -9
+      },
+      "interno": {
+        "arrivo_5cm_s": 28.0,
+        "picco_deflusso_specifico_m2s": 4.935,
+        "picco_deflusso_specifico_t_s": 30.25,
+        "picco_h_m": 1.678,
+        "picco_velocita_t_s": 29.25,
+        "picco_velocita_verso_terra_ms": 4.17,
+        "primi_5cm_verso_terra_s": 28.0,
+        "z_m": -12
+      },
+      "onset_s": 27.066666666666666,
+      "primo_asse_bagnato_e_verso_terra_s": 28.5,
+      "retro": {
+        "arrivo_5cm_s": 28.5,
+        "picco_deflusso_specifico_m2s": 4.417,
+        "picco_deflusso_specifico_t_s": 31.75,
+        "picco_h_m": 1.404,
+        "picco_velocita_t_s": 29.5,
+        "picco_velocita_verso_terra_ms": 3.69,
+        "primi_5cm_verso_terra_s": 28.5,
+        "z_m": -15
+      },
+      "x_m": -50
+    },
+    {
+      "apertura_s": 26.5,
+      "id": 9,
+      "imbocco": {
+        "arrivo_5cm_s": 26.75,
+        "picco_deflusso_specifico_m2s": 9.361,
+        "picco_deflusso_specifico_t_s": 28.75,
+        "picco_h_m": 2.423,
+        "picco_velocita_t_s": 27.25,
+        "picco_velocita_verso_terra_ms": 6.26,
+        "primi_5cm_verso_terra_s": 26.75,
+        "z_m": -8
+      },
+      "interno": {
+        "arrivo_5cm_s": 27.25,
+        "picco_deflusso_specifico_m2s": 6.173,
+        "picco_deflusso_specifico_t_s": 29.75,
+        "picco_h_m": 1.89,
+        "picco_velocita_t_s": 27.75,
+        "picco_velocita_verso_terra_ms": 5.11,
+        "primi_5cm_verso_terra_s": 27.25,
+        "z_m": -12
+      },
+      "onset_s": 26.491666666666667,
+      "primo_asse_bagnato_e_verso_terra_s": 27.75,
+      "retro": {
+        "arrivo_5cm_s": 27.75,
+        "picco_deflusso_specifico_m2s": 5.8,
+        "picco_deflusso_specifico_t_s": 30.25,
+        "picco_h_m": 1.64,
+        "picco_velocita_t_s": 28.5,
+        "picco_velocita_verso_terra_ms": 4.38,
+        "primi_5cm_verso_terra_s": 27.75,
+        "z_m": -15
+      },
+      "x_m": -31
+    },
+    {
+      "apertura_s": 28.25,
+      "id": 10,
+      "imbocco": {
+        "arrivo_5cm_s": 28.5,
+        "picco_deflusso_specifico_m2s": 8.21,
+        "picco_deflusso_specifico_t_s": 30.0,
+        "picco_h_m": 2.089,
+        "picco_velocita_t_s": 29.5,
+        "picco_velocita_verso_terra_ms": 3.96,
+        "primi_5cm_verso_terra_s": 28.5,
+        "z_m": -9
+      },
+      "interno": {
+        "arrivo_5cm_s": 28.75,
+        "picco_deflusso_specifico_m2s": 5.663,
+        "picco_deflusso_specifico_t_s": 30.75,
+        "picco_h_m": 1.761,
+        "picco_velocita_t_s": 30.0,
+        "picco_velocita_verso_terra_ms": 4.64,
+        "primi_5cm_verso_terra_s": 28.75,
+        "z_m": -12
+      },
+      "onset_s": 28.208333333333332,
+      "primo_asse_bagnato_e_verso_terra_s": 29.5,
+      "retro": {
+        "arrivo_5cm_s": 29.5,
+        "picco_deflusso_specifico_m2s": 5.109,
+        "picco_deflusso_specifico_t_s": 31.75,
+        "picco_h_m": 1.506,
+        "picco_velocita_t_s": 30.25,
+        "picco_velocita_verso_terra_ms": 4.16,
+        "primi_5cm_verso_terra_s": 29.5,
+        "z_m": -15
+      },
+      "x_m": -20
+    },
+    {
+      "apertura_s": 27.5,
+      "id": 13,
+      "imbocco": {
+        "arrivo_5cm_s": 27.75,
+        "picco_deflusso_specifico_m2s": 7.735,
+        "picco_deflusso_specifico_t_s": 29.0,
+        "picco_h_m": 2.09,
+        "picco_velocita_t_s": 28.25,
+        "picco_velocita_verso_terra_ms": 4.43,
+        "primi_5cm_verso_terra_s": 27.75,
+        "z_m": -8
+      },
+      "interno": {
+        "arrivo_5cm_s": 28.25,
+        "picco_deflusso_specifico_m2s": 4.785,
+        "picco_deflusso_specifico_t_s": 31.0,
+        "picco_h_m": 1.652,
+        "picco_velocita_t_s": 28.75,
+        "picco_velocita_verso_terra_ms": 4.57,
+        "primi_5cm_verso_terra_s": 28.25,
+        "z_m": -12
+      },
+      "onset_s": 27.333333333333332,
+      "primo_asse_bagnato_e_verso_terra_s": 28.75,
+      "retro": {
+        "arrivo_5cm_s": 28.75,
+        "picco_deflusso_specifico_m2s": 4.52,
+        "picco_deflusso_specifico_t_s": 31.25,
+        "picco_h_m": 1.397,
+        "picco_velocita_t_s": 29.5,
+        "picco_velocita_verso_terra_ms": 3.89,
+        "primi_5cm_verso_terra_s": 28.75,
+        "z_m": -15
+      },
+      "x_m": 10
+    },
+    {
+      "apertura_s": 27.25,
+      "id": 14,
+      "imbocco": {
+        "arrivo_5cm_s": 27.5,
+        "picco_deflusso_specifico_m2s": 8.77,
+        "picco_deflusso_specifico_t_s": 29.0,
+        "picco_h_m": 2.1,
+        "picco_velocita_t_s": 28.0,
+        "picco_velocita_verso_terra_ms": 5.67,
+        "primi_5cm_verso_terra_s": 27.5,
+        "z_m": -9
+      },
+      "interno": {
+        "arrivo_5cm_s": 27.75,
+        "picco_deflusso_specifico_m2s": 6.106,
+        "picco_deflusso_specifico_t_s": 29.25,
+        "picco_h_m": 1.819,
+        "picco_velocita_t_s": 28.25,
+        "picco_velocita_verso_terra_ms": 5.14,
+        "primi_5cm_verso_terra_s": 27.75,
+        "z_m": -12
+      },
+      "onset_s": 27.175,
+      "primo_asse_bagnato_e_verso_terra_s": 28.25,
+      "retro": {
+        "arrivo_5cm_s": 28.25,
+        "picco_deflusso_specifico_m2s": 5.464,
+        "picco_deflusso_specifico_t_s": 30.75,
+        "picco_h_m": 1.69,
+        "picco_velocita_t_s": 29.0,
+        "picco_velocita_verso_terra_ms": 4.4,
+        "primi_5cm_verso_terra_s": 28.25,
+        "z_m": -15
+      },
+      "x_m": 20
+    },
+    {
+      "apertura_s": 28.75,
+      "id": 15,
+      "imbocco": {
+        "arrivo_5cm_s": 29.0,
+        "picco_deflusso_specifico_m2s": 7.967,
+        "picco_deflusso_specifico_t_s": 30.5,
+        "picco_h_m": 2.022,
+        "picco_velocita_t_s": 30.0,
+        "picco_velocita_verso_terra_ms": 4.01,
+        "primi_5cm_verso_terra_s": 29.0,
+        "z_m": -9
+      },
+      "interno": {
+        "arrivo_5cm_s": 29.25,
+        "picco_deflusso_specifico_m2s": 5.692,
+        "picco_deflusso_specifico_t_s": 31.0,
+        "picco_h_m": 1.724,
+        "picco_velocita_t_s": 30.25,
+        "picco_velocita_verso_terra_ms": 4.63,
+        "primi_5cm_verso_terra_s": 29.25,
+        "z_m": -12
+      },
+      "onset_s": 28.741666666666667,
+      "primo_asse_bagnato_e_verso_terra_s": 30.0,
+      "retro": {
+        "arrivo_5cm_s": 30.0,
+        "picco_deflusso_specifico_m2s": 5.292,
+        "picco_deflusso_specifico_t_s": 32.0,
+        "picco_h_m": 1.519,
+        "picco_velocita_t_s": 30.75,
+        "picco_velocita_verso_terra_ms": 4.2,
+        "primi_5cm_verso_terra_s": 30.0,
+        "z_m": -15
+      },
+      "x_m": 31
+    },
+    {
+      "apertura_s": 27.75,
+      "id": 16,
+      "imbocco": {
+        "arrivo_5cm_s": 28.0,
+        "picco_deflusso_specifico_m2s": 8.692,
+        "picco_deflusso_specifico_t_s": 29.5,
+        "picco_h_m": 2.286,
+        "picco_velocita_t_s": 28.5,
+        "picco_velocita_verso_terra_ms": 4.6,
+        "primi_5cm_verso_terra_s": 28.0,
+        "z_m": -8
+      },
+      "interno": {
+        "arrivo_5cm_s": 28.5,
+        "picco_deflusso_specifico_m2s": 5.74,
+        "picco_deflusso_specifico_t_s": 31.25,
+        "picco_h_m": 1.871,
+        "picco_velocita_t_s": 29.25,
+        "picco_velocita_verso_terra_ms": 4.78,
+        "primi_5cm_verso_terra_s": 28.5,
+        "z_m": -12
+      },
+      "onset_s": 27.558333333333334,
+      "primo_asse_bagnato_e_verso_terra_s": 29.0,
+      "retro": {
+        "arrivo_5cm_s": 29.0,
+        "picco_deflusso_specifico_m2s": 5.354,
+        "picco_deflusso_specifico_t_s": 31.25,
+        "picco_h_m": 1.559,
+        "picco_velocita_t_s": 29.75,
+        "picco_velocita_verso_terra_ms": 4.15,
+        "primi_5cm_verso_terra_s": 29.0,
+        "z_m": -15
+      },
+      "x_m": 41
+    },
+    {
+      "apertura_s": 27.75,
+      "id": 19,
+      "imbocco": {
+        "arrivo_5cm_s": 28.0,
+        "picco_deflusso_specifico_m2s": 9.707,
+        "picco_deflusso_specifico_t_s": 29.75,
+        "picco_h_m": 2.458,
+        "picco_velocita_t_s": 28.5,
+        "picco_velocita_verso_terra_ms": 5.92,
+        "primi_5cm_verso_terra_s": 28.0,
+        "z_m": -8
+      },
+      "interno": {
+        "arrivo_5cm_s": 28.5,
+        "picco_deflusso_specifico_m2s": 6.09,
+        "picco_deflusso_specifico_t_s": 30.5,
+        "picco_h_m": 1.891,
+        "picco_velocita_t_s": 29.0,
+        "picco_velocita_verso_terra_ms": 5.16,
+        "primi_5cm_verso_terra_s": 28.5,
+        "z_m": -12
+      },
+      "onset_s": 27.675,
+      "primo_asse_bagnato_e_verso_terra_s": 29.0,
+      "retro": {
+        "arrivo_5cm_s": 29.0,
+        "picco_deflusso_specifico_m2s": 5.481,
+        "picco_deflusso_specifico_t_s": 31.75,
+        "picco_h_m": 1.594,
+        "picco_velocita_t_s": 29.5,
+        "picco_velocita_verso_terra_ms": 4.4,
+        "primi_5cm_verso_terra_s": 29.0,
+        "z_m": -15
+      },
+      "x_m": 72
+    },
+    {
+      "apertura_s": 28.75,
+      "id": 20,
+      "imbocco": {
+        "arrivo_5cm_s": 29.0,
+        "picco_deflusso_specifico_m2s": 9.52,
+        "picco_deflusso_specifico_t_s": 30.25,
+        "picco_h_m": 2.409,
+        "picco_velocita_t_s": 30.0,
+        "picco_velocita_verso_terra_ms": 4.03,
+        "primi_5cm_verso_terra_s": 29.0,
+        "z_m": -8
+      },
+      "interno": {
+        "arrivo_5cm_s": 29.5,
+        "picco_deflusso_specifico_m2s": 6.105,
+        "picco_deflusso_specifico_t_s": 31.75,
+        "picco_h_m": 1.914,
+        "picco_velocita_t_s": 30.25,
+        "picco_velocita_verso_terra_ms": 4.94,
+        "primi_5cm_verso_terra_s": 29.5,
+        "z_m": -12
+      },
+      "onset_s": 28.675,
+      "primo_asse_bagnato_e_verso_terra_s": 30.0,
+      "retro": {
+        "arrivo_5cm_s": 30.0,
+        "picco_deflusso_specifico_m2s": 6.076,
+        "picco_deflusso_specifico_t_s": 32.0,
+        "picco_h_m": 1.677,
+        "picco_velocita_t_s": 30.75,
+        "picco_velocita_verso_terra_ms": 4.39,
+        "primi_5cm_verso_terra_s": 30.0,
+        "z_m": -15
+      },
+      "x_m": 82
+    },
+    {
+      "apertura_s": 28.0,
+      "id": 21,
+      "imbocco": {
+        "arrivo_5cm_s": 28.25,
+        "picco_deflusso_specifico_m2s": 11.252,
+        "picco_deflusso_specifico_t_s": 29.75,
+        "picco_h_m": 2.489,
+        "picco_velocita_t_s": 28.75,
+        "picco_velocita_verso_terra_ms": 5.42,
+        "primi_5cm_verso_terra_s": 28.25,
+        "z_m": -9
+      },
+      "interno": {
+        "arrivo_5cm_s": 28.5,
+        "picco_deflusso_specifico_m2s": 7.675,
+        "picco_deflusso_specifico_t_s": 31.0,
+        "picco_h_m": 2.133,
+        "picco_velocita_t_s": 29.5,
+        "picco_velocita_verso_terra_ms": 5.42,
+        "primi_5cm_verso_terra_s": 28.5,
+        "z_m": -12
+      },
+      "onset_s": 27.8,
+      "primo_asse_bagnato_e_verso_terra_s": 29.0,
+      "retro": {
+        "arrivo_5cm_s": 29.0,
+        "picco_deflusso_specifico_m2s": 6.955,
+        "picco_deflusso_specifico_t_s": 31.0,
+        "picco_h_m": 1.96,
+        "picco_velocita_t_s": 29.75,
+        "picco_velocita_verso_terra_ms": 4.81,
+        "primi_5cm_verso_terra_s": 29.0,
+        "z_m": -15
+      },
+      "x_m": 92
+    },
+    {
+      "apertura_s": 27.75,
+      "id": 24,
+      "imbocco": {
+        "arrivo_5cm_s": 28.0,
+        "picco_deflusso_specifico_m2s": 10.695,
+        "picco_deflusso_specifico_t_s": 29.75,
+        "picco_h_m": 2.303,
+        "picco_velocita_t_s": 28.25,
+        "picco_velocita_verso_terra_ms": 6.58,
+        "primi_5cm_verso_terra_s": 28.0,
+        "z_m": -9
+      },
+      "interno": {
+        "arrivo_5cm_s": 28.25,
+        "picco_deflusso_specifico_m2s": 7.606,
+        "picco_deflusso_specifico_t_s": 30.0,
+        "picco_h_m": 2.059,
+        "picco_velocita_t_s": 29.0,
+        "picco_velocita_verso_terra_ms": 5.6,
+        "primi_5cm_verso_terra_s": 28.25,
+        "z_m": -12
+      },
+      "onset_s": 27.733333333333334,
+      "primo_asse_bagnato_e_verso_terra_s": 28.75,
+      "retro": {
+        "arrivo_5cm_s": 28.75,
+        "picco_deflusso_specifico_m2s": 6.602,
+        "picco_deflusso_specifico_t_s": 31.5,
+        "picco_h_m": 1.773,
+        "picco_velocita_t_s": 29.5,
+        "picco_velocita_verso_terra_ms": 4.91,
+        "primi_5cm_verso_terra_s": 28.75,
+        "z_m": -15
+      },
+      "x_m": 122
+    }
+  ]
+}

@@ -1,0 +1,452 @@
+{
+  "step_s": 20,
+  "end_s": 7200,
+  "wet_threshold_m": 0.05,
+  "cell_area_m2": 10290.124616306552,
+  "methods": [
+    "Main Lombok and 5 km cell-centre disks as in phases.py. Wet area uses h >= threshold. Land volume includes even thinner films.",
+    "Shore flux is positive toward sea. Reconstructed hydrostatic Rusanov face fluxes use saved 20 s h and east/south velocity snapshots, not internal solver timesteps. Disk volumes may also change across inland disk edges.",
+    "Slow means speed < 0.05 m/s in a wet land cell at end, not permanent stagnation.",
+    "Below-spill volume sums min(depth, lowest saddle to sea minus terrain elevation) over land cells using four-neighbour paths. Static diagnostic only: momentum, tides, subgrid drainage and DSM errors limit any inference of long-term retention."
+  ],
+  "regions": {
+    "lombok": {
+      "peak_area_km2": 79.059,
+      "peak_area_s": 2360,
+      "peak_volume_m3": 260118096,
+      "peak_volume_s": 1160,
+      "final_slow_wet_pct": 48.61,
+      "final_speed_median_mps": 0.0523,
+      "final_speed_p95_mps": 0.3518,
+      "final_volume_below_spill_m3": 17118568,
+      "final_volume_below_spill_pct": 49.7,
+      "last_30min_volume_change_m3": -7779459,
+      "last_30min_shore_net_out_m3": 7780053,
+      "last_30min_area_increasing_steps": 3,
+      "last_30min_volume_increasing_steps": 0,
+      "last_30min_samples": [
+        {
+          "t_s": 5400,
+          "area_km2": 47.8697,
+          "volume_m3": 42225400,
+          "shore_out_m3s": 10755.0,
+          "shore_in_m3s": 4389.5,
+          "shore_net_out_m3s": 6365.4
+        },
+        {
+          "t_s": 5700,
+          "area_km2": 47.2317,
+          "volume_m3": 41116640,
+          "shore_out_m3s": 9126.2,
+          "shore_in_m3s": 7684.8,
+          "shore_net_out_m3s": 1441.4
+        },
+        {
+          "t_s": 6000,
+          "area_km2": 46.1924,
+          "volume_m3": 40799211,
+          "shore_out_m3s": 8434.5,
+          "shore_in_m3s": 6715.5,
+          "shore_net_out_m3s": 1719.1
+        },
+        {
+          "t_s": 6300,
+          "area_km2": 44.937,
+          "volume_m3": 39673842,
+          "shore_out_m3s": 8681.0,
+          "shore_in_m3s": 3167.3,
+          "shore_net_out_m3s": 5513.7
+        },
+        {
+          "t_s": 6600,
+          "area_km2": 43.8154,
+          "volume_m3": 37818092,
+          "shore_out_m3s": 8090.6,
+          "shore_in_m3s": 1335.2,
+          "shore_net_out_m3s": 6755.4
+        },
+        {
+          "t_s": 6900,
+          "area_km2": 42.8687,
+          "volume_m3": 35808602,
+          "shore_out_m3s": 7609.2,
+          "shore_in_m3s": 1978.9,
+          "shore_net_out_m3s": 5630.3
+        },
+        {
+          "t_s": 7200,
+          "area_km2": 42.1278,
+          "volume_m3": 34445942,
+          "shore_out_m3s": 5766.5,
+          "shore_in_m3s": 1412.8,
+          "shore_net_out_m3s": 4353.7
+        }
+      ]
+    },
+    "kuta": {
+      "peak_area_km2": 9.0862,
+      "peak_area_s": 1300,
+      "peak_volume_m3": 73700530,
+      "peak_volume_s": 1160,
+      "final_slow_wet_pct": 55.82,
+      "final_speed_median_mps": 0.0396,
+      "final_speed_p95_mps": 0.2977,
+      "final_volume_below_spill_m3": 1778530,
+      "final_volume_below_spill_pct": 70.54,
+      "last_30min_volume_change_m3": -559731,
+      "last_30min_shore_net_out_m3": 461359,
+      "last_30min_area_increasing_steps": 0,
+      "last_30min_volume_increasing_steps": 0,
+      "last_30min_samples": [
+        {
+          "t_s": 5400,
+          "area_km2": 3.0459,
+          "volume_m3": 3081150,
+          "shore_out_m3s": 381.8,
+          "shore_in_m3s": 0.0,
+          "shore_net_out_m3s": 381.8
+        },
+        {
+          "t_s": 5700,
+          "area_km2": 2.9636,
+          "volume_m3": 2953377,
+          "shore_out_m3s": 327.6,
+          "shore_in_m3s": 0.0,
+          "shore_net_out_m3s": 327.6
+        },
+        {
+          "t_s": 6000,
+          "area_km2": 2.9018,
+          "volume_m3": 2842392,
+          "shore_out_m3s": 285.8,
+          "shore_in_m3s": 0.0,
+          "shore_net_out_m3s": 285.8
+        },
+        {
+          "t_s": 6300,
+          "area_km2": 2.768,
+          "volume_m3": 2745460,
+          "shore_out_m3s": 246.8,
+          "shore_in_m3s": 0.0,
+          "shore_net_out_m3s": 246.8
+        },
+        {
+          "t_s": 6600,
+          "area_km2": 2.7166,
+          "volume_m3": 2661028,
+          "shore_out_m3s": 216.5,
+          "shore_in_m3s": 0.0,
+          "shore_net_out_m3s": 216.5
+        },
+        {
+          "t_s": 6900,
+          "area_km2": 2.6549,
+          "volume_m3": 2586919,
+          "shore_out_m3s": 190.5,
+          "shore_in_m3s": 0.0,
+          "shore_net_out_m3s": 190.5
+        },
+        {
+          "t_s": 7200,
+          "area_km2": 2.5622,
+          "volume_m3": 2521419,
+          "shore_out_m3s": 168.1,
+          "shore_in_m3s": 0.0,
+          "shore_net_out_m3s": 168.1
+        }
+      ]
+    },
+    "ampenan": {
+      "peak_area_km2": 7.4912,
+      "peak_area_s": 2160,
+      "peak_volume_m3": 11706355,
+      "peak_volume_s": 2000,
+      "final_slow_wet_pct": 80.32,
+      "final_speed_median_mps": 0.0206,
+      "final_speed_p95_mps": 0.1123,
+      "final_volume_below_spill_m3": 2003808,
+      "final_volume_below_spill_pct": 68.33,
+      "last_30min_volume_change_m3": -300962,
+      "last_30min_shore_net_out_m3": 256619,
+      "last_30min_area_increasing_steps": 0,
+      "last_30min_volume_increasing_steps": 0,
+      "last_30min_samples": [
+        {
+          "t_s": 5400,
+          "area_km2": 4.116,
+          "volume_m3": 3233399,
+          "shore_out_m3s": 236.6,
+          "shore_in_m3s": 0.0,
+          "shore_net_out_m3s": 236.6
+        },
+        {
+          "t_s": 5700,
+          "area_km2": 4.0543,
+          "volume_m3": 3163873,
+          "shore_out_m3s": 182.4,
+          "shore_in_m3s": 0.0,
+          "shore_net_out_m3s": 182.4
+        },
+        {
+          "t_s": 6000,
+          "area_km2": 4.0029,
+          "volume_m3": 3105473,
+          "shore_out_m3s": 155.8,
+          "shore_in_m3s": 0.0,
+          "shore_net_out_m3s": 155.8
+        },
+        {
+          "t_s": 6300,
+          "area_km2": 3.972,
+          "volume_m3": 3054336,
+          "shore_out_m3s": 135.4,
+          "shore_in_m3s": 0.0,
+          "shore_net_out_m3s": 135.4
+        },
+        {
+          "t_s": 6600,
+          "area_km2": 3.9102,
+          "volume_m3": 3009076,
+          "shore_out_m3s": 118.9,
+          "shore_in_m3s": 0.0,
+          "shore_net_out_m3s": 118.9
+        },
+        {
+          "t_s": 6900,
+          "area_km2": 3.8485,
+          "volume_m3": 2968709,
+          "shore_out_m3s": 105.2,
+          "shore_in_m3s": 0.0,
+          "shore_net_out_m3s": 105.2
+        },
+        {
+          "t_s": 7200,
+          "area_km2": 3.8176,
+          "volume_m3": 2932437,
+          "shore_out_m3s": 93.8,
+          "shore_in_m3s": 0.0,
+          "shore_net_out_m3s": 93.8
+        }
+      ]
+    },
+    "labuhan": {
+      "peak_area_km2": 4.0337,
+      "peak_area_s": 2900,
+      "peak_volume_m3": 9095756,
+      "peak_volume_s": 2580,
+      "final_slow_wet_pct": 41.12,
+      "final_speed_median_mps": 0.057,
+      "final_speed_p95_mps": 0.2394,
+      "final_volume_below_spill_m3": 222679,
+      "final_volume_below_spill_pct": 40.48,
+      "last_30min_volume_change_m3": -329290,
+      "last_30min_shore_net_out_m3": 335299,
+      "last_30min_area_increasing_steps": 2,
+      "last_30min_volume_increasing_steps": 0,
+      "last_30min_samples": [
+        {
+          "t_s": 5400,
+          "area_km2": 1.3789,
+          "volume_m3": 879427,
+          "shore_out_m3s": 1076.6,
+          "shore_in_m3s": 750.8,
+          "shore_net_out_m3s": 325.9
+        },
+        {
+          "t_s": 5700,
+          "area_km2": 1.2451,
+          "volume_m3": 795078,
+          "shore_out_m3s": 845.2,
+          "shore_in_m3s": 585.0,
+          "shore_net_out_m3s": 260.2
+        },
+        {
+          "t_s": 6000,
+          "area_km2": 1.1834,
+          "volume_m3": 724311,
+          "shore_out_m3s": 695.1,
+          "shore_in_m3s": 477.2,
+          "shore_net_out_m3s": 217.9
+        },
+        {
+          "t_s": 6300,
+          "area_km2": 1.1525,
+          "volume_m3": 665981,
+          "shore_out_m3s": 585.0,
+          "shore_in_m3s": 403.0,
+          "shore_net_out_m3s": 182.0
+        },
+        {
+          "t_s": 6600,
+          "area_km2": 1.1628,
+          "volume_m3": 621986,
+          "shore_out_m3s": 495.2,
+          "shore_in_m3s": 434.5,
+          "shore_net_out_m3s": 60.7
+        },
+        {
+          "t_s": 6900,
+          "area_km2": 1.1319,
+          "volume_m3": 594478,
+          "shore_out_m3s": 461.0,
+          "shore_in_m3s": 295.6,
+          "shore_net_out_m3s": 165.4
+        },
+        {
+          "t_s": 7200,
+          "area_km2": 1.101,
+          "volume_m3": 550138,
+          "shore_out_m3s": 358.2,
+          "shore_in_m3s": 236.1,
+          "shore_net_out_m3s": 122.1
+        }
+      ]
+    },
+    "tanjung": {
+      "peak_area_km2": 0.0206,
+      "peak_area_s": 2420,
+      "peak_volume_m3": 11780,
+      "peak_volume_s": 2520,
+      "final_slow_wet_pct": null,
+      "final_speed_median_mps": null,
+      "final_speed_p95_mps": null,
+      "final_volume_below_spill_m3": 0,
+      "final_volume_below_spill_pct": 0.0,
+      "last_30min_volume_change_m3": -5,
+      "last_30min_shore_net_out_m3": 5,
+      "last_30min_area_increasing_steps": 0,
+      "last_30min_volume_increasing_steps": 0,
+      "last_30min_samples": [
+        {
+          "t_s": 5400,
+          "area_km2": 0.0,
+          "volume_m3": 6,
+          "shore_out_m3s": 0.0,
+          "shore_in_m3s": 0.0,
+          "shore_net_out_m3s": 0.0
+        },
+        {
+          "t_s": 5700,
+          "area_km2": 0.0,
+          "volume_m3": 4,
+          "shore_out_m3s": 0.0,
+          "shore_in_m3s": 0.0,
+          "shore_net_out_m3s": 0.0
+        },
+        {
+          "t_s": 6000,
+          "area_km2": 0.0,
+          "volume_m3": 3,
+          "shore_out_m3s": 0.0,
+          "shore_in_m3s": 0.0,
+          "shore_net_out_m3s": 0.0
+        },
+        {
+          "t_s": 6300,
+          "area_km2": 0.0,
+          "volume_m3": 3,
+          "shore_out_m3s": 0.0,
+          "shore_in_m3s": 0.0,
+          "shore_net_out_m3s": 0.0
+        },
+        {
+          "t_s": 6600,
+          "area_km2": 0.0,
+          "volume_m3": 2,
+          "shore_out_m3s": 0.0,
+          "shore_in_m3s": 0.0,
+          "shore_net_out_m3s": 0.0
+        },
+        {
+          "t_s": 6900,
+          "area_km2": 0.0,
+          "volume_m3": 1,
+          "shore_out_m3s": 0.0,
+          "shore_in_m3s": 0.0,
+          "shore_net_out_m3s": 0.0
+        },
+        {
+          "t_s": 7200,
+          "area_km2": 0.0,
+          "volume_m3": 1,
+          "shore_out_m3s": 0.0,
+          "shore_in_m3s": 0.0,
+          "shore_net_out_m3s": 0.0
+        }
+      ]
+    },
+    "lembar": {
+      "peak_area_km2": 7.5118,
+      "peak_area_s": 2840,
+      "peak_volume_m3": 19356388,
+      "peak_volume_s": 2540,
+      "final_slow_wet_pct": 30.1,
+      "final_speed_median_mps": 0.0825,
+      "final_speed_p95_mps": 0.6064,
+      "final_volume_below_spill_m3": 1365286,
+      "final_volume_below_spill_pct": 32.0,
+      "last_30min_volume_change_m3": -498570,
+      "last_30min_shore_net_out_m3": 98416,
+      "last_30min_area_increasing_steps": 26,
+      "last_30min_volume_increasing_steps": 37,
+      "last_30min_samples": [
+        {
+          "t_s": 5400,
+          "area_km2": 5.1965,
+          "volume_m3": 4765711,
+          "shore_out_m3s": 1272.5,
+          "shore_in_m3s": 1522.2,
+          "shore_net_out_m3s": -249.7
+        },
+        {
+          "t_s": 5700,
+          "area_km2": 5.6596,
+          "volume_m3": 5629662,
+          "shore_out_m3s": 1529.7,
+          "shore_in_m3s": 5516.2,
+          "shore_net_out_m3s": -3986.5
+        },
+        {
+          "t_s": 6000,
+          "area_km2": 5.7316,
+          "volume_m3": 6588652,
+          "shore_out_m3s": 2445.6,
+          "shore_in_m3s": 5325.5,
+          "shore_net_out_m3s": -2879.9
+        },
+        {
+          "t_s": 6300,
+          "area_km2": 5.7419,
+          "volume_m3": 6552209,
+          "shore_out_m3s": 2684.0,
+          "shore_in_m3s": 2200.8,
+          "shore_net_out_m3s": 483.1
+        },
+        {
+          "t_s": 6600,
+          "area_km2": 5.6184,
+          "volume_m3": 5816358,
+          "shore_out_m3s": 3317.2,
+          "shore_in_m3s": 503.1,
+          "shore_net_out_m3s": 2814.1
+        },
+        {
+          "t_s": 6900,
+          "area_km2": 5.4641,
+          "volume_m3": 4888270,
+          "shore_out_m3s": 3805.5,
+          "shore_in_m3s": 653.7,
+          "shore_net_out_m3s": 3151.8
+        },
+        {
+          "t_s": 7200,
+          "area_km2": 5.1965,
+          "volume_m3": 4267141,
+          "shore_out_m3s": 2250.9,
+          "shore_in_m3s": 354.9,
+          "shore_net_out_m3s": 1896.0
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,168 @@
+{
+  "caso": {
+    "impulsoM": 2.4,
+    "passiSpazialiM": [
+      0.5,
+      1.0
+    ],
+    "passoTemporaleS": 0.01,
+    "intervalloCampioniS": 0.25
+  },
+  "impronteSHA256": {
+    "sorgentePubblicato": "0f5a4df2f966778ee82e3eaa1372d2d6f6fa4af34a53c75001d5825cd0732815",
+    "sorgenteVariante": "89b50b58b0daa564e7fd8a7d88bfc575ed1ad6a5801efc92d734d99c9f3f2ff8",
+    "replicaFineIdenticaAiPubblicatiDecompressi": {
+      "bore": "db798028166ce48669df0e2b103483fb203640822cd1c8b7f40c61314f1e9f63",
+      "flow": "8c06a516d249a7d6a0364ddb5646fab138b355563a52fe1e0fb4ebb3fa93b686"
+    },
+    "profonditaGrossolana": "22c6b90cc0912a7a81ba868aa79ac3d4ca49b87afc607f9b597143d42dcdb7a5"
+  },
+  "deltaZBattigiaGrossolanaMenoFine257Transetti": {
+    "medianaM": 0.0,
+    "mediaAssolutaM": 0.249,
+    "massimoAssolutoM": 0.5
+  },
+  "fronti": [
+    {
+      "sogliaMm": 20,
+      "riferimentiPropri": {
+        "fine513Transetti": {
+          "medianaM": 97.0,
+          "massimoM": 109.5
+        },
+        "grossolana257Transetti": {
+          "medianaM": 92.0,
+          "massimoM": 106.0
+        }
+      },
+      "riferimentoComune257Transetti": {
+        "fine": {
+          "medianaM": 97.0,
+          "massimoM": 109.5
+        },
+        "fineCampionataA1m": {
+          "medianaM": 96.5,
+          "massimoM": 109.0
+        },
+        "grossolana": {
+          "medianaM": 92.0,
+          "massimoM": 105.5
+        }
+      },
+      "deltaZFrontiPerTransetto": {
+        "grossolanaMenoFine": {
+          "medianaM": 4.0,
+          "mediaAssolutaM": 4.23,
+          "massimoAssolutoM": 7.5
+        },
+        "grossolanaMenoFineCampionataA1m": {
+          "medianaM": 4.0,
+          "mediaAssolutaM": 3.973,
+          "massimoAssolutoM": 7.0
+        }
+      },
+      "transettiAlBordoTerrestre": {
+        "fine": 0,
+        "grossolana": 0
+      }
+    },
+    {
+      "sogliaMm": 50,
+      "riferimentiPropri": {
+        "fine513Transetti": {
+          "medianaM": 95.5,
+          "massimoM": 108.0
+        },
+        "grossolana257Transetti": {
+          "medianaM": 92.0,
+          "massimoM": 105.0
+        }
+      },
+      "riferimentoComune257Transetti": {
+        "fine": {
+          "medianaM": 95.5,
+          "massimoM": 108.0
+        },
+        "fineCampionataA1m": {
+          "medianaM": 95.5,
+          "massimoM": 108.0
+        },
+        "grossolana": {
+          "medianaM": 91.5,
+          "massimoM": 104.5
+        }
+      },
+      "deltaZFrontiPerTransetto": {
+        "grossolanaMenoFine": {
+          "medianaM": 4.0,
+          "mediaAssolutaM": 3.944,
+          "massimoAssolutoM": 7.5
+        },
+        "grossolanaMenoFineCampionataA1m": {
+          "medianaM": 4.0,
+          "mediaAssolutaM": 3.735,
+          "massimoAssolutoM": 7.0
+        }
+      },
+      "transettiAlBordoTerrestre": {
+        "fine": 0,
+        "grossolana": 0
+      }
+    },
+    {
+      "sogliaMm": 100,
+      "riferimentiPropri": {
+        "fine513Transetti": {
+          "medianaM": 93.0,
+          "massimoM": 105.5
+        },
+        "grossolana257Transetti": {
+          "medianaM": 89.0,
+          "massimoM": 102.0
+        }
+      },
+      "riferimentoComune257Transetti": {
+        "fine": {
+          "medianaM": 93.0,
+          "massimoM": 105.5
+        },
+        "fineCampionataA1m": {
+          "medianaM": 93.0,
+          "massimoM": 105.0
+        },
+        "grossolana": {
+          "medianaM": 89.0,
+          "massimoM": 102.0
+        }
+      },
+      "deltaZFrontiPerTransetto": {
+        "grossolanaMenoFine": {
+          "medianaM": 3.5,
+          "mediaAssolutaM": 3.644,
+          "massimoAssolutoM": 7.0
+        },
+        "grossolanaMenoFineCampionataA1m": {
+          "medianaM": 3.0,
+          "mediaAssolutaM": 3.354,
+          "massimoAssolutoM": 7.0
+        }
+      },
+      "transettiAlBordoTerrestre": {
+        "fine": 0,
+        "grossolana": 0
+      }
+    }
+  ],
+  "carreggiataCentro": {
+    "fine": {
+      "piccoM": 2.953,
+      "tempoPiccoS": 31.5,
+      "primi50mmS": 25.75
+    },
+    "grossolana": {
+      "piccoM": 2.907,
+      "tempoPiccoS": 32.25,
+      "primi50mmS": 26.0
+    }
+  }
+}

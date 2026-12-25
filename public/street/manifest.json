@@ -1,0 +1,198 @@
+{
+  "nome": "Kuta a piedi",
+  "lingua": "it",
+  "versioneManifesto": 3,
+  "descrizione": "Passeggiata in prima persona su un lungomare immaginario ispirato a Kuta, Lombok. Un’onda ipotetica mostra il ritiro e la risalita dell’acqua sulla spiaggia.",
+  "coordinateLocali": {
+    "unità": "m",
+    "assi": {
+      "x": "lungo la costa",
+      "y": "quota rispetto allo zero locale",
+      "z": "positivo verso il mare"
+    },
+    "dominioIdraulico": {
+      "x": [
+        -128,
+        128
+      ],
+      "z": [
+        -108,
+        120
+      ]
+    }
+  },
+  "simulazione": {
+    "file": "/street/coupled/bore.i16.gz",
+    "sorgente": "street/validation/generate.py",
+    "metodo": "Equazioni non lineari delle acque basse, con flusso locale di Lax–Friedrichs, ricostruzione idrostatica e trattamento delle celle bagnate e asciutte.",
+    "terreno": "Profilo analitico, con carreggiata ribassata di 0,115 m, passeggiata in piano, spiaggia con pendenza di base dell’8,8% e terreno in salita oltre z = −30 m.",
+    "condizioniAlContorno": {
+      "mare": "Onda lunga prescritta a z = 120 m, con ritiro e due impulsi positivi.",
+      "terra": "Bordo riflettente a z = −108 m. I negozi inizialmente impermeabili lasciano aperti i vicoli. Dopo il cedimento le aperture al centro del fronte e del retro consentono il passaggio dell’acqua.",
+      "lati": "Bordi riflettenti a x = −128 m e x = 128 m."
+    },
+    "livelloInizialeMareMetri": -2.3,
+    "ampiezzaImpulsoPrincipaleMetri": 2.4,
+    "griglia": {
+      "celleX": 513,
+      "celleZ": 457,
+      "passoMetri": 0.5
+    },
+    "tempo": {
+      "durataSecondi": 60,
+      "passoCalcoloSecondi": 0.01,
+      "intervalloFotogrammiSecondi": 0.25,
+      "fotogrammi": 241
+    },
+    "formato": "Gzip. Dopo la decompressione, campioni int16 little-endian in millimetri. Prima la griglia delle quote del suolo, poi 241 griglie della profondità d’acqua. X varia più rapidamente, seguito da Z e dal tempo.",
+    "velocità": {
+      "file": "/street/coupled/flow.i16.gz",
+      "celleX": 257,
+      "celleZ": 139,
+      "passoMetri": 1,
+      "dominio": {
+        "x": [
+          -128,
+          128
+        ],
+        "z": [
+          -18,
+          120
+        ]
+      },
+      "formato": "Gzip. In ciascuno dei 241 fotogrammi, coppie interlacciate vx, vz in centimetri al secondo come int16 little-endian con segno. X varia più rapidamente, seguito da Z e dal tempo."
+    },
+    "riepilogo": "/street/coupled/summary.json",
+    "riferimentoRigido": {
+      "profondità": "/street/bore.i16.gz",
+      "velocità": "/street/flow.i16.gz",
+      "sorgente": "street/bore.cpp",
+      "celleZVelocità": 129
+    }
+  },
+  "confrontoDiScala": {
+    "criterioEstensione": "Per ogni sezione perpendicolare alla costa, si misura dalla prima cella con profondità iniziale maggiore di zero alla cella più interna che raggiunge almeno 50 mm d’acqua nel corso dei 60 secondi.",
+    "criterioProfonditàStrada": "Massima profondità d’acqua sul punto centrale della carreggiata, x = 0 m e z = 0 m.",
+    "prove": [
+      {
+        "impulsoMetri": 1,
+        "estensioneMedianaMetri": 50.0,
+        "estensioneMassimaMetri": 66.0,
+        "profonditàMassimaStradaMetri": 0.352,
+        "cedimenti": 0,
+        "arrivoBordoTerraSecondi": null
+      },
+      {
+        "impulsoMetri": 2.4,
+        "estensioneMedianaMetri": 110.5,
+        "estensioneMassimaMetri": 125.5,
+        "profonditàMassimaStradaMetri": 2.641,
+        "cedimenti": 14,
+        "arrivoBordoTerraSecondi": null
+      },
+      {
+        "impulsoMetri": 2.7,
+        "estensioneMedianaMetri": 125.5,
+        "estensioneMassimaMetri": 137.5,
+        "profonditàMassimaStradaMetri": 3.026,
+        "cedimenti": 15,
+        "arrivoBordoTerraSecondi": null
+      },
+      {
+        "impulsoMetri": 3.2,
+        "estensioneMedianaMetri": 141.0,
+        "estensioneMassimaMetri": 145.5,
+        "profonditàMassimaStradaMetri": 3.167,
+        "cedimenti": 25,
+        "arrivoBordoTerraSecondi": 44.25
+      },
+      {
+        "impulsoMetri": 3.5,
+        "estensioneMedianaMetri": 141.0,
+        "estensioneMassimaMetri": 145.5,
+        "profonditàMassimaStradaMetri": 3.579,
+        "cedimenti": 25,
+        "arrivoBordoTerraSecondi": 41.25
+      }
+    ],
+    "riferimentoStorico": {
+      "fonte": "Rapporto ITIC 77-12, sopralluogo a Kuta dopo lo tsunami del 19 agosto 1977.",
+      "url": "https://tsunami.ioc.unesco.org/sites/default/files/medias/fichiers/2025/09/ITICreport77-12.pdf#page=7",
+      "inondazioneVersoTerraMetriCirca": 100,
+      "quotaTracciaSulMareMedioMetri": 4.3,
+      "uso": "Il caso da 2,4 m è stato scelto per avvicinare la scala della distanza storica. Il confronto è illustrativo perché la stessa osservazione è servita a scegliere il caso. La validazione indipendente è fuori dallo scopo. La misura di 4,3 m è una quota sopra il livello medio del mare, riferita a un segno sull’edificio presso la battigia."
+    },
+    "limite": "Dal primo arrivo al bordo terrestre le distanze sono troncate e le riflessioni possono modificare la piena."
+  },
+  "rispostaEdifici": {
+    "numeroNegozi": 25,
+    "tipi": 5,
+    "modello": "Un grado di libertà per facciata, risposta elastoplastica. La spinta è il maggiore in modulo tra il contributo del dislivello e quello del trascinamento, mediati su nove sezioni.",
+    "ipotesi": "Masse, resistenze e spostamenti limite illustrativi. I campi salvati alimentano la risposta degli edifici intatti. Al primo campione che registra il cedimento si aprono due varchi passanti, con fianchi e spalle ancora solidi. Il calcolo prosegue con la nuova geometria.",
+    "passoSecondi": 0.008333333333333333,
+    "casoDistribuito": {
+      "fattoriResistenza": [
+        0.75,
+        1,
+        1.25
+      ],
+      "cedimentiSimulati": [
+        15,
+        14,
+        11
+      ],
+      "primoCedimentoNominaleSecondi": 26.29,
+      "ultimoCedimentoNominaleSecondi": 28.74
+    },
+    "fonti": [
+      "https://www.govinfo.gov/content/pkg/GOVPUB-HS5_100-PURL-gpo59659/pdf/GOVPUB-HS5_100-PURL-gpo59659.pdf#page=103",
+      "https://nhess.copernicus.org/articles/19/1807/2019/"
+    ],
+    "larghezzaVarchiMetri": 4.5,
+    "manningMacerie": 0.1,
+    "intervalloDecisioneSecondi": 0.25
+  },
+  "limiti": [
+    "Dimostrazione didattica con spiaggia e onda sintetiche. La ricostruzione del 1977, le previsioni, la valutazione del rischio e le stime dei danni sono fuori dallo scopo.",
+    "Il modello calcola il moto mediato sulla profondità. Schiuma, gocce e movimento degli arredi illustrano il passaggio dell’onda.",
+    "Segni di bagnatura, vetrine, insegne, merce e detriti rispondono a soglie illustrative di profondità e velocità. La geometria mobile dei frammenti è grafica. Le macerie nel calcolo idraulico sono rappresentate da attrito fisso.",
+    "L’evacuazione dei personaggi è una coreografia illustrativa. Negozi, vegetazione e arredi compongono un lungomare immaginario."
+  ],
+  "provenienza": [
+    {
+      "risorsa": "Texture PBR e cielo HDRI",
+      "fonte": "Poly Haven",
+      "licenza": "CC0 1.0",
+      "licenzaUrl": "https://polyhaven.com/license",
+      "elencoFileEImpronte": "/street/mats/assets.json"
+    },
+    {
+      "risorsa": "Corpi, scheletri, capelli, mappe della pelle e indumenti dei personaggi",
+      "fonte": "MakeHuman Community e MPFB",
+      "licenza": "CC0 1.0 per le risorse grafiche utilizzate",
+      "licenzaUrl": "https://static.makehumancommunity.org/about/license.html"
+    },
+    {
+      "risorsa": "Rilievo e colori delle colline sullo sfondo",
+      "fonte": "Dati condivisi con la vista Kuta in 3D",
+      "fontiELicenze": "/bay/manifest.json"
+    },
+    {
+      "risorsa": "Negozi, palme, arredi, accessori e animazioni dei personaggi",
+      "fonte": "Modellazione e animazione originali del progetto in Blender"
+    }
+  ],
+  "rigenerazione": {
+    "guidaNelRepository": "street/README.md",
+    "blenderMinimo": "4.4",
+    "calcoloOnda": "echo '{}' | science/.venv/bin/python street/validation/generate.py .cache/kuta-base",
+    "sorgentiBlender": {
+      "negozi": "street/buildings/generate.py",
+      "palme": "street/palms.py",
+      "arredi": "street/props/build.py",
+      "personaggi": "street/people/build_characters.py",
+      "detriti": "street/debris/build.py"
+    },
+    "calcoloRigido": "sh street/bore.sh"
+  }
+}

@@ -1,0 +1,24 @@
+.island-wave #labels{display:none}
+#urbanPins{position:absolute;inset:0;pointer-events:none}
+#urbanPins button{position:absolute;top:0;left:0;pointer-events:auto;transform:translate(-50%,-50%);font-size:12px;gap:5px;letter-spacing:-.15px;padding:6px 8px;background:#061620dc;border:1px solid #ffffff44;border-radius:8px;box-shadow:0 2px 8px #0004}
+#urbanPins button:hover{background:#fff;color:#122330}
+#urbanPins button::before{content:'';border-radius:50%;background:#ff945c;box-shadow:0 0 0 3px #ff945c24;width:6px;height:6px}
+#urbanMessage{font-size:12px;color:#e5f4fa;line-height:1.4}
+#urbanRefocus{padding:6px 10px;pointer-events:auto;color:#ffb78b;font-size:12px;border-radius:6px}
+#urbanMessage:empty{display:none}
+#popover .urban-primary{color:#ffb281}
+#popover .urban-primary small{color:#cedce4}
+[data-urban-site] svg{width:17px}
+.island-wave #notice{bottom:auto;top:90px;pointer-events:none}
+#urbanMetrics{position:absolute;display:flex;gap:12px;align-items:center;bottom:var(--deck);left:50%;transform:translateX(-50%);padding:13px 18px;border-radius:17px;width:max-content;max-width:calc(100% - 2 * var(--gap));pointer-events:none}
+#urbanMetrics:has(#urbanMessage:empty):has(#readout[hidden]){display:none}
+#urbanData{display:flex;align-items:center;gap:18px}
+#urbanData>div+div{padding-left:18px;border-left:var(--rule)}
+#urbanData small{display:block;font-weight:490;letter-spacing:.04px;font-size:11px;color:var(--mist);white-space:nowrap}
+#urbanData strong{display:block;margin-top:5px;font:15px var(--mono);white-space:nowrap}
+#metricLoad{color:#ffab80}
+#returnedValue{color:#76e5d5}
+#urbanMessage{color:#eff8fa}
+#urbanMessage:not(:empty)+#readout{display:none}
+#urbanRefocus{margin-left:auto}
+.seismic #scale{display:none}
