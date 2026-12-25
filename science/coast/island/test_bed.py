@@ -1,16 +1,28 @@
 """Contract checks for generated regional bed assets (run with unittest)."""
 import json
+import tempfile
 import unittest
 from pathlib import Path
 
 import numpy as np
+
+from reference_grid import restore_grid
 
 ROOT = Path(__file__).resolve().parents[3]
 
 
 class BedAssetTest(unittest.TestCase):
     def check_asset(self, name, width, height):
-        folder = ROOT / ".cache" / name
+        with tempfile.TemporaryDirectory() as tmp:
+            archived = Path(tmp) / name
+            restore_grid(archived)
+            self.check_arrays(archived, width, height)
+        # Validate regenerated inputs too, whenever a local run has produced them.
+        local = ROOT / ".cache" / name
+        if (local / "bed.json").exists():
+            self.check_arrays(local, width, height)
+
+    def check_arrays(self, folder, width, height):
         meta = json.loads((folder / "bed.json").read_text())
         bed = np.fromfile(folder / "bed.f32", dtype="<f4").reshape(height, width)
         mask = np.fromfile(folder / "mask.u8", dtype=np.uint8).reshape(height, width)
@@ -24,6 +36,9 @@ class BedAssetTest(unittest.TestCase):
 
     def test_main_grid(self):
         self.check_asset("c-swe", 1200, 1040)
+
+    def test_alternate_bathy(self):
+        self.check_asset("c-swe-bathy", 1200, 1040)
 
     def test_low_grid(self):
         self.check_asset("c-swe-low", 600, 520)

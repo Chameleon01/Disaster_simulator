@@ -4,7 +4,16 @@ Esplorazione 3D in italiano, dal globo alle città di Lombok e al lungomare di K
 
 [![Segui onda a Kuta, con gli ombrelloni trascinati dalla corrente](docs/kuta/volo.jpg)](docs/kuta/volo.jpg)
 
+[Guarda il filmato di 25 secondi](artifacts/strata-d/Dopo-onda-Kuta.mp4) · [Confronta la spiaggia prima e dopo](#segui-onda) · [Fonti e crediti del terreno](public/terrain/credits.md)
+
 ## Avvio locale
+
+Puoi scaricare il progetto con **Code → Download ZIP** oppure clonarlo con Git. La copia comprende modelli, texture, replay e griglie di riferimento.
+
+```sh
+git clone https://github.com/Chameleon01/Disaster_simulator.git
+cd Disaster_simulator
+```
 
 Su macOS apri [Avvia Strata.command](Avvia%20Strata.command). Con Node.js 22 e npm puoi anche eseguire dalla cartella del progetto i comandi seguenti.
 
@@ -23,6 +32,8 @@ La schermata iniziale mostra la ricostruzione del 1977. Premi **Segui onda** per
 - La **bussola** apre zoom, orientamento e ripristino della vista. Il pulsante con la freccia circolare nel lettore azzera invece il tempo.
 - Nelle simulazioni sull’isola premi **Dati** sul lettore, o l’icona del grafico, per tenere visibili allagamento e carichi. Puoi trascinare la barra del tempo senza chiudere le misure.
 - Per liberare l’intera scena premi **H** o usa l’occhio in **Esplora**. Un altro tocco sull’occhio, **H** oppure Esc ripristinano i comandi.
+
+Il [confronto interattivo dell’interfaccia](artifacts/strata/Interfaccia.html) mostra la disposizione dei comandi prima e dopo la semplificazione. Per provarlo, apri il file HTML scaricato nel browser.
 
 ## Terremoto a sud di Kuta · Mw 9,3
 

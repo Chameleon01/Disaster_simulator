@@ -61,12 +61,23 @@ In 44.411 celle marine ETOPO è a quota ≥ −2 m, comprese quote di segno disc
 
 ## Riproduzione
 
-Dalla radice del progetto, con gli ambienti Python locali e GCC con OpenMP. Il comando usa `g++-14`, oppure `CXX`. Il calcolo intermedio dei tre casi richiede circa 1,35 GiB di spazio. Su questo Mac il tempo del solo solutore è stato di 45,7 s per il caso principale a sei thread, 7 s per quello grossolano e 45,7 s per la variante batimetrica a quattro thread.
+Il replay web è già calcolato. Per ripetere il calcolo a quattro lati su un nuovo clone bastano Python con NumPy, GCC con OpenMP e circa 2,8 GiB temporanei per le tre prove. Dalla radice del progetto esegui i comandi seguenti con `g++-14` o imposta `CXX` sul compilatore compatibile. Il programma confronta l’impronta SHA-256 di ogni matrice decompressa prima di avviare il calcolo.
 
 ```sh
-geo/.venv/bin/python science/coast/island/run.py --threads 6
-geo/.venv/bin/python science/coast/island/run.py --low --threads 4
-geo/.venv/bin/python science/coast/island/run.py --bathy --threads 4
+python3 -m venv science/.venv
+science/.venv/bin/python -m pip install numpy
+science/.venv/bin/python science/coast/island/run.py --reference --threads 6
+science/.venv/bin/python science/coast/island/run.py --reference --low --threads 4
+science/.venv/bin/python science/coast/island/run.py --reference --bathy --threads 4
+```
+
+I tre [fondali di riferimento](grids) contengono i float32 e le maschere originali. I rispettivi `bed.json` descrivono coordinate, ricampionamento e sorgenti ETOPO, Copernicus DEM ed ESA WorldCover. Vedi anche i [crediti](../../../public/terrain/credits.md). Per ricostruirli da zero si possono usare i raster descritti nella [guida del terreno](../../../geo/README.md), l’interprete `geo/.venv/bin/python` e gli stessi comandi senza `--reference`. Dopo le tre esecuzioni `reference_grid.py` rigenera gli archivi. Sul Mac di sviluppo il tempo del solo solutore è stato di 45,7 s per il caso principale a sei thread, 7 s per quello grossolano e 45,7 s per la variante batimetrica a quattro thread.
+
+Con un diverso numero di thread, l’ordine di somma può cambiare gli ultimi decimali del residuo di volume. Nella prova da un clone pulito, gli undici raster gzip del replay rigenerato sono risultati identici a quelli distribuiti.
+
+I comandi successivi rigenerano anche gli asset serviti in `public/coast/island` e ne controllano la coerenza.
+
+```sh
 science/.venv/bin/python science/coast/island/pack.py
 science/.venv/bin/python science/coast/island/verify.py
 science/.venv/bin/python -m unittest discover -s science/coast/island -v

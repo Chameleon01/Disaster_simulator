@@ -7,7 +7,7 @@ import { designs, sites } from '../structures/response';
 import {cols, rows, land} from './hydraulics';
 
 const models = ['putu', 'ayu', 'made', 'dewi', 'leo', 'nina', 'amara'] as const;
-const evacuationSeconds = 15;
+
 // A choreography cue, not a warning-time or evacuation model. Keep the same
 // lead relative to the first 10 cm of water on the occupied strip of sand.
 export function evacuationCue(depth: Int16Array) {
@@ -132,9 +132,15 @@ function promenadePosition(route: Standing | Loop, elapsed: number, motion: Moti
 
 type FlowAt=(x:number,z:number,t:number)=>{h:number,vx:number,vz:number};
 type WaterLevel=(x:number,z:number)=>number;
-type StreetActor={spec:Pedestrian,root:THREE.Object3D,pose:(t:number,distance:number,walk:number,run:number,chat:number,opacity:number,motion?:BodyMotion)=>void,
-  track?:ReturnType<typeof createDrift>};
-const runSpeed=3.0;
+type StreetActor={index:number,spec:Pedestrian,root:THREE.Object3D,pose:(t:number,distance:number,walk:number,run:number,chat:number,opacity:number,motion?:BodyMotion)=>void};
+// Scenic reaction latencies are stable per actor and independent of camera or
+// scenario strength. The leading wet sand sample follows the cue by 13.5 s.
+function departure(spec:Pedestrian,cue:number,seed:number){
+  if(!Number.isFinite(cue))return Infinity;
+  const shift=(Math.imul(seed,0x9e3779b9)>>>0)/4294967296;
+  const attention=(spec.phase*7.91+.73+shift)%1;
+  return Math.max(0,cue+2.5+13.2*Math.sqrt(attention));
+}
 const inlandStop=-17.6;
 
 function plannedPosition(spec:Pedestrian,t:number,runAt:number,out:Motion){
@@ -148,9 +154,11 @@ function plannedPosition(spec:Pedestrian,t:number,runAt:number,out:Motion){
   const alleyX=Math.round((start.x-5.1)/10.2)*10.2+5.1+(spec.phase-.5)*.65;
   const entry={x:alleyX,z:-6.8};
   const first=Math.hypot(entry.x-start.x,entry.z-start.z);
-  const ran=Math.max(0,t-runAt)*runSpeed;
+  const speed=2.45+.83*spec.phase;
+  const dt=t-runAt;
+  const ran=speed*(dt<.56?dt*dt/1.12:dt-.28);
   const total=first+Math.max(0,entry.z-inlandStop);
-  const run=THREE.MathUtils.smoothstep(ran,0,.75)*(1-THREE.MathUtils.smoothstep(ran,Math.max(0,total-.75),total));
+  const run=THREE.MathUtils.smoothstep(dt,0,.56)*(1-THREE.MathUtils.smoothstep(ran,Math.max(0,total-.75),total));
   if(ran<first){
     const f=first>1e-4?ran/first:1;
     out.x=THREE.MathUtils.lerp(start.x,entry.x,f);
@@ -161,13 +169,32 @@ function plannedPosition(spec:Pedestrian,t:number,runAt:number,out:Motion){
     out.z=Math.max(inlandStop,entry.z-(ran-first));
     out.yaw=Math.PI;
   }
-  return {distance:Math.min(ran,total),run};
+  const turn=THREE.MathUtils.smoothstep(dt,0,.36);
+  const angle=out.yaw-start.yaw;
+  out.yaw=start.yaw+turn*Math.atan2(Math.sin(angle),Math.cos(angle));
+  return {distance:('x' in route?0:runAt*route.pace)+Math.min(ran,total),run};
 }
 
 function inBuilding(x:number,z:number){
   if(z<inlandStop)return true;
   if(z> -7.1||z< -17.9)return false;
   return sites.some(site=>Math.abs(x-site.x)<designs[site.variant].width*.5+.08);
+}
+
+/** One immutable cue and seed per replay. Sampling poses never advances
+ * the hydraulic clock and never depends on which GLBs happened to load. */
+export function createStreetTracks(cue:number,flow?:FlowAt,seed=0){
+  return pedestrians.map((spec,index)=>{
+    const runAt=departure(spec,cue,seed);
+    function route(t:number){
+      const point={x:0,z:0,yaw:0};
+      const stride=plannedPosition(spec,t,runAt,point);
+      return {...point,...stride};
+    }
+    const drift=flow?createDrift({key:(index+1)^seed,start:0,step:.1,path:route,
+      flow,solid:inBuilding,limit:165}):null;
+    return {runAt,route,carried:(t:number)=>drift?.(t)??null};
+  });
 }
 
 export async function addPeople(
@@ -188,48 +215,38 @@ export async function addPeople(
     const actor=createActor(template,spec.model,index+1);
     actor.root.name='Pedestrian '+(index+1);
     crowd.add(actor.root);
-    return [{spec,root:actor.root,pose:actor.pose}];
+    return [{spec,index,root:actor.root,pose:actor.pose}];
   });
-  let trackFlow:FlowAt|undefined,trackCue=NaN;
+  let trackFlow:FlowAt|undefined,trackCue=NaN,tracks:ReturnType<typeof createStreetTracks>=[];
   const eye=new THREE.Vector3(),actorBase=new THREE.Vector3();
-  const update=(elapsed:number,cue:number,_camera?:THREE.PerspectiveCamera,flowAt?:FlowAt,waterLevel?:WaterLevel)=>{
+  const update=(elapsed:number,cue:number,camera?:THREE.PerspectiveCamera,flowAt?:FlowAt,waterLevel?:WaterLevel)=>{
     const time=Math.max(0,elapsed);
-    if(_camera)_camera.getWorldPosition(eye);
-    if(flowAt&&(flowAt!==trackFlow||cue!==trackCue)){
-      trackFlow=flowAt;trackCue=cue;
-      for(const actor of actors){
-        const runAt=Number.isFinite(cue)?Math.max(0,cue+1.6):Infinity;
-        const reusable={x:0,z:0,yaw:0};
-        const trackPath=(t:number)=>{
-          plannedPosition(actor.spec,t,runAt,reusable);
-          return {x:reusable.x,z:reusable.z,yaw:reusable.yaw};
-        };
-        actor.track=createDrift({key:actors.indexOf(actor)+1,start:0,step:.1,path:trackPath,flow:flowAt,
-          solid:(x,z)=>inBuilding(x,z),limit:165});
-      }
+    if(camera)camera.getWorldPosition(eye);
+    if(flowAt!==trackFlow||cue!==trackCue){
+      trackFlow=flowAt;
+      trackCue=cue;
+      tracks=createStreetTracks(cue,flowAt);
     }
-    for(const actor of actors){
-      const {spec,root,pose}=actor;
-      const runAt=Number.isFinite(cue)?Math.max(0,cue+1.6):Infinity;
-      const planned={x:0,z:0,yaw:0};
-      const activity=plannedPosition(spec,time,runAt,planned);
-      const carried=actor.track?.(time)??null;
+    for(const {index,spec,root,pose} of actors){
+      const {runAt,route,carried:sample}=tracks[index];
+      const carried=sample(time);
       if(carried){
         const {motion}=carried;
         if(waterLevel)motion.water=Math.max(0,waterLevel(carried.x,carried.z)-ground(carried.x,carried.z));
         root.position.set(carried.x,ground(carried.x,carried.z)+.015,carried.z);
         root.rotation.set(0,carried.yaw,0);
-        pose(time,activity.distance+motion.speed*motion.age,0,0,0,cameraFade(root,_camera,eye,actorBase),motion);
+        pose(time,0,0,0,0,cameraFade(root,camera,eye,actorBase),motion);
         continue;
       }
+      const planned=route(time);
       root.position.set(planned.x,ground(planned.x,planned.z)+.015,planned.z);
       root.rotation.set(0,planned.yaw,0);
       const stationary='x' in spec.route;
-      const run=activity.run;
-      const walk=stationary?0:1-run;
-      const chat='x' in spec.route&&spec.route.chat?1-run:0;
-      const distance=activity.distance;
-      pose(time,distance,walk,run,chat,cameraFade(root,_camera,eye,actorBase));
+      const run=planned.run;
+      const walk=stationary?0:(1-run)*(1-THREE.MathUtils.smoothstep(time-runAt,0,.55));
+      const chat='x' in spec.route&&spec.route.chat?1-THREE.MathUtils.smoothstep(time-runAt,0,.38):0;
+      const distance=planned.distance;
+      pose(time,distance,walk,run,chat,cameraFade(root,camera,eye,actorBase));
     }
   };
   return update;
@@ -238,7 +255,7 @@ export async function addPeople(
 function cameraFade(root:THREE.Object3D,camera:THREE.PerspectiveCamera|undefined,eye:THREE.Vector3,base:THREE.Vector3){
   if(!camera)return 1;
   root.getWorldPosition(base);
-  const low=base.y+.55*1.67,high=base.y+1.45*1.67;
+  const low=base.y+.55,high=base.y+1.45;
   const nearest=THREE.MathUtils.clamp(eye.y,low,high);
   const distance=Math.hypot(eye.x-base.x,eye.z-base.z,eye.y-nearest);
   return THREE.MathUtils.smoothstep(distance,.35,Math.max(1.2,camera.near*8));

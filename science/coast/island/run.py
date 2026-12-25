@@ -11,7 +11,7 @@ import subprocess
 import sys
 import time
 
-from bed import BOUNDS, make_bed
+from reference_grid import restore_grid
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[2]
@@ -24,6 +24,7 @@ def main():
         "--bathy", action="store_true", help="double the nearshore repair length at full resolution"
     )
     grids.add_argument("--low", action="store_true", help="use the half-resolution comparison grid")
+    parser.add_argument("--reference", action="store_true", help="use the archived input rasters instead of rebuilding from the source GeoTIFFs")
     parser.add_argument("--threads", type=int, default=6)
     parser.add_argument("--amplitude", type=float, default=8.0)
     args = parser.parse_args()
@@ -53,9 +54,13 @@ def main():
         ],
         check=True,
     )
-    meta = make_bed(w, h, work, 2000.0 if args.bathy else 1000.0)
+    if args.reference:
+        meta = restore_grid(work)
+    else:
+        from bed import make_bed
+        meta = make_bed(w, h, work, 2000.0 if args.bathy else 1000.0)
     print(json.dumps(meta["diagnostics"]), flush=True)
-    west, south, east, north = BOUNDS
+    west, south, east, north = meta["bounds"]
     scale = math.pi * 6371000.0 / 180.0
     dx = (east - west) * scale * math.cos(math.radians((south + north) / 2)) / w
     dy = (north - south) * scale / h

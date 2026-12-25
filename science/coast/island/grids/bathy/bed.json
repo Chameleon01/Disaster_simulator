@@ -1,0 +1,87 @@
+{
+  "crs": "EPSG:4326",
+  "bounds": [
+    115.72,
+    -9.095,
+    116.82,
+    -8.14
+  ],
+  "bounds_order": [
+    "west",
+    "south",
+    "east",
+    "north"
+  ],
+  "width": 1200,
+  "height": 1040,
+  "registration": "cell centers; north-to-south rows, west-to-east columns (row-major)",
+  "bed": {
+    "file": "bed.f32",
+    "dtype": "little-endian float32",
+    "units": "m",
+    "vertical_datum": "EGM2008",
+    "land_positive_sea_negative": true,
+    "statistics": {
+      "min_m": -2064.6533203125,
+      "max_m": 3681.838134765625,
+      "mean_m": -222.50486755371094
+    }
+  },
+  "mask": {
+    "file": "mask.u8",
+    "dtype": "uint8",
+    "values": {
+      "0": "ocean",
+      "1": "main Lombok component",
+      "2": "other land"
+    }
+  },
+  "sources": [
+    {
+      "name": "NOAA NCEI ETOPO 2022 15 arc-second Global Relief Model",
+      "file": "geo/.cache/etopo.tif",
+      "doi": "https://doi.org/10.25921/fd45-gt74"
+    },
+    {
+      "name": "Copernicus DEM GLO-30 DSM",
+      "files": [
+        "geo/.cache/Copernicus_DSM_COG_10_S09_00_E115_00_DEM.tif",
+        "geo/.cache/Copernicus_DSM_COG_10_S09_00_E116_00_DEM.tif",
+        "geo/.cache/Copernicus_DSM_COG_10_S10_00_E116_00_DEM.tif"
+      ],
+      "url": "https://registry.opendata.aws/copernicus-dem/"
+    },
+    {
+      "name": "ESA WorldCover 2021 v200",
+      "url": "https://doi.org/10.5281/zenodo.7254221",
+      "files": [
+        "geo/.cache/ESA_WorldCover_10m_2021_v200_S09E114_Map.tif",
+        "geo/.cache/ESA_WorldCover_10m_2021_v200_S12E114_Map.tif"
+      ]
+    }
+  ],
+  "choices": [
+    "Nearest WorldCover class 80 connected to the domain boundaries defines water. Missing classes use DSM > 1 m or ETOPO > 0 m for land. Land heights use nonnegative DSM, falling back to ETOPO.",
+    "Only water connected to the grid boundary is ocean; closed inland water holes are dry land. Main component is selected from an interior Lombok seed cell.",
+    "Marine ETOPO samples >= -2 m use the nearest marine anchor below -2 m multiplied by distance to land divided by 2000 m, clipped to [0.02,1]."
+  ],
+  "diagnostics": {
+    "ramp_m": 2000.0,
+    "cover_missing_cells": 195,
+    "dsm_missing_main_cells": 0,
+    "repaired_sea_cells": 44411,
+    "dsm_sources_found": 3,
+    "dsm_valid_cells": 1216280,
+    "land_cells": 474083,
+    "main_component_cells": 442480,
+    "components": 75,
+    "missing_ocean_fallback_cells": 0,
+    "land_zero_cells": 25,
+    "etopo_missing_cells": 0,
+    "main_island_area_km2_approx": 4553.1803476954665
+  },
+  "limitations": [
+    "DSM is 30 m class product, resampled to the requested grid; it is not a bare-earth DTM.",
+    "Nearshore ramp is a documented numerical repair, not higher-resolution sounding data."
+  ]
+}

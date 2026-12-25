@@ -43,7 +43,10 @@ def main():
                 args.url.rstrip("/") + "/?view=urban&city=lombok&t=480",
                 wait_until="domcontentloaded",
             )
-            expect(page.locator("#urbanData")).to_be_visible(timeout=45000)
+            page.locator("#loading.done").wait_for(state="attached", timeout=60000)
+            page.locator("#urbanData:not([hidden])").wait_for(state="attached", timeout=60000)
+            page.locator("#readings").click()
+            expect(page.locator("#urbanData")).to_be_visible(timeout=15000)
             for seconds in (480, 1000, 1600, 2400, 0, 800):
                 page.locator("#seek").evaluate(
                     "(el,t)=>{el.value=String(t);el.dispatchEvent(new Event('input',{bubbles:true}))}",
@@ -67,14 +70,17 @@ def main():
                     out.mkdir(exist_ok=True, parents=True)
                     page.wait_for_timeout(400)
                     page.screenshot(path=out / f"island-{seconds}.png")
+            page.locator("#explore").click()
             page.locator("#exitUrban").click()
             expect(page.locator("#urbanMetrics")).to_be_hidden()
+            if not page.locator("#explorer").is_visible():
+                page.locator("#explore").click()
             page.locator("#urban").click()
-            expect(page.locator("#urbanData")).to_be_visible(timeout=10000)
+            page.locator("#urbanData:not([hidden])").wait_for(state="attached", timeout=30000)
             print("Requests", hits, flush=True)
             for file in [
                 "manifest.json",
-                *(data["files"][k]["file"] for k in ["sea", "mask", "indices", "depth"]),
+                *(data["files"][k]["file"] for k in ["sea", "mask", "indices", "depth", "landFlow", "seaFlow"]),
             ]:
                 assert hits[file] == 1, hits
             assert not errors, errors
